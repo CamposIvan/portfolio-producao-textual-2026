@@ -105,7 +105,7 @@ export const ClassesView: React.FC<ClassesViewProps> = ({
     >
       {/* Class Switcher Tabs */}
       <div className="flex flex-wrap items-center justify-between gap-3">
-        <div className="flex flex-wrap gap-2 rounded-2xl border border-slate-200 bg-white p-1.5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+        <div className="editorial-card flex flex-wrap gap-2 rounded-2xl border p-1.5 shadow-sm">
           {TURMAS_META.map((t) => {
             const isActive = t.codigo === activeTurma;
             return (
