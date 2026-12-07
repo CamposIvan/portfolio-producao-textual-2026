@@ -9,6 +9,7 @@ import {
   Moon,
   Sun,
   Download,
+  Award,
 } from 'lucide-react';
 import { STUDENTS_DATA } from './data/studentsData';
 import { SCHOOL_INFO } from './data/orientadorData';
@@ -99,7 +100,7 @@ export function App() {
           ...st,
           status: entry.nivel ? ('avaliado' as const) : st.status,
           nivel: entry.nivel,
-          conceitoNivel: entry.nivel ? `Lançamento local (Nível ${entry.nivel})` : null,
+          conceitoNivel: entry.nivel ? `Lançamento online (Nível ${entry.nivel})` : null,
           analisePedagogica: entry.obs || null,
         };
       }
@@ -165,31 +166,53 @@ export function App() {
   ];
 
   return (
-    <div className="min-h-screen bg-slate-50 text-slate-900 transition-colors duration-300 dark:bg-slate-950 dark:text-slate-100">
-      {/* Institutional Hero Header */}
-      <header className="no-print relative overflow-hidden border-b border-slate-200/80 bg-gradient-to-br from-slate-900 via-indigo-950 to-emerald-950 text-white dark:border-slate-800">
-        <div className="pointer-events-none absolute inset-0 opacity-20">
-          <div className="absolute -top-24 -left-24 h-72 w-72 rounded-full bg-indigo-500 blur-3xl" />
-          <div className="absolute -right-24 -bottom-24 h-72 w-72 rounded-full bg-emerald-500 blur-3xl" />
+    <div className="min-h-screen bg-[#f5f0e6] text-[#172a34] transition-colors duration-300 dark:bg-[#0b1622] dark:text-slate-100">
+      {/* Paper-Cut Editorial Hero Header */}
+      <header className="no-print relative overflow-hidden border-b border-[#dfd5be] bg-gradient-to-b from-[#efe3cb] via-[#f7ecda] to-[#f5f0e6] dark:border-amber-500/15 dark:from-[#08101a] dark:via-[#0f2033] dark:to-[#0b1622]">
+        {/* Decorative Paper-Cut Horizon & Layered Hills */}
+        <div className="pointer-events-none absolute inset-0 overflow-hidden">
+          <div className="absolute -top-16 left-1/2 h-48 w-48 -translate-x-1/2 rounded-full bg-[#f3cd7a]/45 blur-2xl dark:bg-[#f6bd60]/20" />
+          <svg
+            viewBox="0 0 1440 220"
+            preserveAspectRatio="none"
+            className="absolute bottom-0 left-0 h-28 w-full opacity-55 dark:opacity-35 sm:h-36"
+          >
+            <path
+              d="M0,160 C240,80 420,190 720,125 C1010,65 1230,155 1440,105 L1440,220 L0,220 Z"
+              className="fill-[#d8c39d] dark:fill-[#162d44]"
+            />
+            <path
+              d="M0,185 C310,120 560,205 880,150 C1140,105 1300,175 1440,145 L1440,220 L0,220 Z"
+              className="fill-[#4e8975]/25 dark:fill-[#f6bd60]/15"
+            />
+            <path
+              d="M0,202 C360,165 760,215 1120,178 C1280,162 1380,188 1440,175 L1440,220 L0,220 Z"
+              className="fill-[#184e59]/15 dark:fill-[#0b1622]"
+            />
+          </svg>
         </div>
 
-        <div className="relative mx-auto max-w-7xl px-4 py-6 sm:px-6 lg:px-8">
+        <div className="relative mx-auto max-w-7xl px-4 py-6 sm:px-6 sm:py-8 lg:px-8">
           <div className="flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
-            <div className="flex items-start gap-3.5">
-              <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-white/10 ring-1 ring-white/20 backdrop-blur-md">
-                <GraduationCap className="h-6 w-6 text-emerald-300" />
+            <div className="flex items-start gap-4">
+              <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-[#184e59] text-[#f9ebd2] shadow-sm ring-1 ring-[#184e59]/20 dark:bg-[#f6bd60] dark:text-[#0b1622] dark:ring-amber-300/30">
+                <GraduationCap className="h-6 w-6" />
               </div>
               <div>
-                <div className="flex flex-wrap items-center gap-2 text-[11px] font-bold uppercase tracking-wider text-emerald-300">
+                <div className="flex flex-wrap items-center gap-2 text-[11px] font-bold uppercase tracking-wider text-[#184e59] dark:text-[#f6bd60]">
                   <span>{SCHOOL_INFO.nome}</span>
-                  <span className="text-white/30">•</span>
-                  <span className="text-indigo-200">{SCHOOL_INFO.diretoria}</span>
+                  <span className="opacity-40">•</span>
+                  <span className="text-[#4e8975] dark:text-amber-200/80">
+                    {SCHOOL_INFO.diretoria}
+                  </span>
                 </div>
-                <h1 className="mt-1 text-xl font-extrabold tracking-tight text-white sm:text-2xl lg:text-3xl">
+                <h1 className="font-editorial mt-1 text-3xl leading-tight tracking-tight text-[#122630] dark:text-[#fff9ee] sm:text-4xl">
                   Portfólio de Produção Textual — Ciclo Intermediário
                 </h1>
-                <p className="mt-1 text-xs text-slate-300 sm:text-sm">
-                  {SCHOOL_INFO.avaliacao} • {SCHOOL_INFO.ciclo}
+                <p className="mt-1 flex flex-wrap items-center gap-2 text-xs font-medium text-[#4c616c] dark:text-slate-300 sm:text-sm">
+                  <span>{SCHOOL_INFO.avaliacao}</span>
+                  <span className="opacity-40">•</span>
+                  <span>Ler • Escrever • Crescer</span>
                 </p>
               </div>
             </div>
@@ -197,20 +220,26 @@ export function App() {
             <div className="flex items-center gap-2.5 self-start md:self-center">
               <button
                 onClick={() => exportStudentsToCsv(mergedStudents)}
-                className="inline-flex items-center gap-1.5 rounded-xl bg-white/10 px-3.5 py-2 text-xs font-bold text-white ring-1 ring-white/20 backdrop-blur-sm transition hover:bg-white/20"
+                className="inline-flex items-center gap-1.5 rounded-xl border border-[#d6c9ae] bg-[#fffdf8]/90 px-3.5 py-2 text-xs font-bold text-[#184e59] shadow-sm backdrop-blur-sm transition hover:bg-white dark:border-amber-500/25 dark:bg-[#122334]/90 dark:text-[#f6bd60] dark:hover:bg-[#182e44]"
               >
-                <Download className="h-3.5 w-3.5 text-emerald-300" />
+                <Download className="h-3.5 w-3.5" />
                 Exportar CSV
               </button>
               <button
                 onClick={() => setDarkMode((d) => !d)}
                 aria-label="Alternar tema claro/escuro"
-                className="inline-flex items-center justify-center rounded-xl bg-white/10 p-2 text-white ring-1 ring-white/20 backdrop-blur-sm transition hover:bg-white/20"
+                className="inline-flex items-center gap-1.5 rounded-xl border border-[#d6c9ae] bg-[#fffdf8]/90 px-3 py-2 text-xs font-bold text-[#184e59] shadow-sm backdrop-blur-sm transition hover:bg-white dark:border-amber-500/25 dark:bg-[#122334]/90 dark:text-[#f6bd60] dark:hover:bg-[#182e44]"
               >
                 {darkMode ? (
-                  <Sun className="h-4 w-4 text-amber-300" />
+                  <>
+                    <Sun className="h-4 w-4 text-[#f6bd60]" />
+                    <span className="hidden sm:inline">Modo Claro</span>
+                  </>
                 ) : (
-                  <Moon className="h-4 w-4 text-indigo-200" />
+                  <>
+                    <Moon className="h-4 w-4 text-[#184e59]" />
+                    <span className="hidden sm:inline">Modo Escuro</span>
+                  </>
                 )}
               </button>
             </div>
@@ -219,7 +248,7 @@ export function App() {
       </header>
 
       {/* Sticky Navigation Bar */}
-      <nav className="no-print sticky top-0 z-30 border-b border-slate-200 bg-white/90 backdrop-blur-md dark:border-slate-800 dark:bg-slate-900/90">
+      <nav className="no-print sticky top-0 z-30 border-b border-[#e4dac4] bg-[#fffdf8]/88 backdrop-blur-md dark:border-amber-500/15 dark:bg-[#0e1c2b]/90">
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-2 overflow-x-auto px-4 py-2.5 sm:px-6 lg:px-8">
           <div className="flex items-center gap-1.5">
             {navItems.map((item) => {
@@ -230,15 +259,15 @@ export function App() {
                   onClick={() => setActiveTab(item.id)}
                   className={`relative inline-flex shrink-0 items-center gap-2 rounded-xl px-3.5 py-2 text-xs font-bold transition sm:text-sm ${
                     active
-                      ? 'text-indigo-700 dark:text-white'
-                      : 'text-slate-600 hover:bg-slate-100 hover:text-slate-900 dark:text-slate-400 dark:hover:bg-slate-800 dark:hover:text-white'
+                      ? 'text-[#fffdf8] dark:text-[#0b1622]'
+                      : 'text-[#4c616c] hover:bg-[#efe8d8] hover:text-[#172a34] dark:text-slate-300 dark:hover:bg-[#182e44] dark:hover:text-white'
                   }`}
                 >
                   {active && (
                     <motion.span
                       layoutId="mainNavPill"
                       transition={{ type: 'spring', stiffness: 420, damping: 32 }}
-                      className="absolute inset-0 rounded-xl bg-indigo-50 ring-1 ring-indigo-200 dark:bg-indigo-500/20 dark:ring-indigo-500/40"
+                      className="absolute inset-0 rounded-xl bg-[#184e59] shadow-sm dark:bg-[#f6bd60]"
                     />
                   )}
                   <item.icon className="relative z-10 h-4 w-4" />
@@ -248,8 +277,8 @@ export function App() {
             })}
           </div>
 
-          <div className="hidden items-center gap-2 text-xs font-semibold text-slate-500 dark:text-slate-400 lg:flex">
-            <span className="inline-block h-2 w-2 rounded-full bg-emerald-500" />
+          <div className="hidden items-center gap-2 text-xs font-semibold text-[#4c616c] dark:text-slate-300 lg:flex">
+            <span className="inline-block h-2 w-2 rounded-full bg-[#4e8975] dark:bg-[#f6bd60]" />
             128 estudantes • 79 produções digitalizadas
           </div>
         </div>
@@ -262,6 +291,7 @@ export function App() {
             <DashboardView
               key="dashboard"
               students={mergedStudents}
+              darkMode={darkMode}
               onSelectStudent={handleOpenSingleStudent}
               onNavigateClass={(turma) => {
                 setActiveTurma(turma);
@@ -294,10 +324,14 @@ export function App() {
         </AnimatePresence>
       </main>
 
-      {/* Footer */}
-      <footer className="no-print mt-10 border-t border-slate-200 bg-white py-6 text-center text-xs text-slate-500 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-400">
+      {/* Editorial Footer */}
+      <footer className="no-print mt-10 border-t border-[#e4dac4] bg-[#fffdf8]/80 py-6 text-center text-xs text-[#4c616c] dark:border-amber-500/15 dark:bg-[#0e1c2b] dark:text-slate-400">
         <div className="mx-auto max-w-7xl px-4">
-          <p className="font-semibold text-slate-700 dark:text-slate-300">
+          <div className="mx-auto mb-3 inline-flex items-center gap-2 rounded-full border border-[#dfd5be] bg-[#f5f0e6] px-4 py-1.5 text-xs font-semibold text-[#184e59] dark:border-amber-500/25 dark:bg-[#122334] dark:text-[#f6bd60]">
+            <Award className="h-3.5 w-3.5" />
+            <span>Avaliação formativa e acolhedora • Cada voz estudantil importa</span>
+          </div>
+          <p className="font-semibold text-[#172a34] dark:text-slate-200">
             {SCHOOL_INFO.nome} — {SCHOOL_INFO.coordenacao}
           </p>
           <p className="mt-1">
