@@ -24,7 +24,7 @@ import { exportStudentsToCsv } from './utils/exportCsv';
 
 type MainTab = 'dashboard' | 'turmas' | 'orientador' | 'transicao';
 
-const STORAGE_KEY_4A = 'portfolio_2026_manual_4a_v1';
+const STORAGE_KEY_4A = 'portfolio_2026_manual_4a_v2';
 
 interface Manual4AEntry {
   nivel: NivelProducao | null;
@@ -63,6 +63,9 @@ export function App() {
 
   useEffect(() => {
     let active = true;
+    const digitalizedIds = new Set(
+      STUDENTS_DATA.filter((s) => s.turma === '4A' && s.imageUrls.length > 0).map((s) => s.id)
+    );
     const loadCloud4A = async () => {
       try {
         const { data, error } = await supabase
@@ -72,6 +75,7 @@ export function App() {
         if (error || !data || !active) return;
         const cloudEntries: Record<string, Manual4AEntry> = {};
         for (const row of data) {
+          if (digitalizedIds.has(row.id)) continue;
           if (row.nivel !== null || row.analise_pedagogica) {
             cloudEntries[row.id] = {
               nivel: row.nivel as NivelProducao | null,
@@ -94,7 +98,7 @@ export function App() {
 
   const mergedStudents = useMemo(() => {
     return STUDENTS_DATA.map((st) => {
-      if (st.turma === '4A' && manual4A[st.id]) {
+      if (st.turma === '4A' && st.imageUrls.length === 0 && manual4A[st.id]) {
         const entry = manual4A[st.id];
         return {
           ...st,
@@ -108,6 +112,11 @@ export function App() {
     });
   }, [manual4A]);
 
+  const totalDigitalizadas = useMemo(
+    () => mergedStudents.filter((s) => s.status === 'avaliado').length,
+    [mergedStudents]
+  );
+
   const handleUpdateManual4A = (
     studentId: string,
     nivel: NivelProducao | null,
@@ -120,7 +129,7 @@ export function App() {
     supabase
       .from('portfolio_producoes_2026')
       .update({
-        status: nivel ? 'avaliado' : 'pendente_digitalizacao',
+        status: nivel ? 'avaliado' : 'ausente',
         nivel,
         conceito_nivel: nivel ? `Lançamento online (Nível ${nivel})` : null,
         analise_pedagogica: obs || null,
@@ -132,16 +141,20 @@ export function App() {
 
   const handleResetManual4A = () => {
     setManual4A({});
+    const nonDigitalizedIds = STUDENTS_DATA.filter(
+      (s) => s.turma === '4A' && s.imageUrls.length === 0
+    ).map((s) => s.id);
+    if (nonDigitalizedIds.length === 0) return;
     supabase
       .from('portfolio_producoes_2026')
       .update({
-        status: 'pendente_digitalizacao',
+        status: 'ausente',
         nivel: null,
         conceito_nivel: null,
         analise_pedagogica: null,
         updated_at: new Date().toISOString(),
       })
-      .eq('turma', '4A')
+      .in('id', nonDigitalizedIds)
       .then(() => {});
   };
 
@@ -207,7 +220,7 @@ export function App() {
                   </span>
                 </div>
                 <h1 className="font-editorial mt-1 text-3xl leading-tight tracking-tight text-[#122630] dark:text-[#fff9ee] sm:text-4xl">
-                  Portfólio de Produção Textual — Ciclo Intermediário
+                  Portfólio de Produção Textual — Anos Iniciais — 3º, 4º e 5º Anos
                 </h1>
                 <p className="mt-1 flex flex-wrap items-center gap-2 text-xs font-medium text-[#4c616c] dark:text-slate-300 sm:text-sm">
                   <span>{SCHOOL_INFO.avaliacao}</span>
@@ -279,7 +292,7 @@ export function App() {
 
           <div className="hidden items-center gap-2 text-xs font-semibold text-[#4c616c] dark:text-slate-300 lg:flex">
             <span className="inline-block h-2 w-2 rounded-full bg-[#4e8975] dark:bg-[#f6bd60]" />
-            128 estudantes • 79 produções digitalizadas
+            {mergedStudents.length} estudantes • {totalDigitalizadas} produções avaliadas
           </div>
         </div>
       </nav>
