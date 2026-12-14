@@ -35,6 +35,7 @@ import {
 import type { StudentRecord, TurmaCodigo } from '../types/portfolio';
 import {
   CRITERIOS_3ANO_LABELS,
+  CRITERIOS_4ANO_LABELS,
   CRITERIOS_5ANO_LABELS,
   NIVEIS_INFO,
   TURMAS_META,
@@ -72,6 +73,15 @@ const SHORT_3ANO_LABELS: Record<string, string> = {
   ep6_desfecho_feliz: 'Volta para casa',
 };
 
+const SHORT_4ANO_LABELS: Record<string, string> = {
+  r1_brincadeira: 'Brincadeira/tema',
+  r2_onde_quando: 'Onde e quando',
+  r3_quem: 'Participantes',
+  r4_sequencia: 'Sequência 1ª p.',
+  r5_sentimentos: 'Sentimentos',
+  r6_desfecho: 'Desfecho',
+};
+
 const SHORT_5ANO_LABELS: Record<string, string> = {
   c1_estrutura_carta: 'Estrutura carta',
   c2_identificacao_contexto: 'Remetente/escola',
@@ -87,7 +97,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
   onSelectStudent,
   onNavigateClass,
 }) => {
-  const [radarMode, setRadarMode] = useState<'5ano' | '3ano'>('5ano');
+  const [radarMode, setRadarMode] = useState<'5ano' | '4ano' | '3ano'>('5ano');
   const [criterioView, setCriterioView] = useState<'ranking' | 'radar'>('ranking');
 
   const levelPalette = darkMode ? DARK_LEVEL_COLORS : LIGHT_LEVEL_COLORS;
@@ -134,7 +144,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
 
   // Chart 2: Class Comparison + Consolidation Trend
   const classComparisonData = useMemo(() => {
-    const codes: TurmaCodigo[] = ['3A', '5A', '5B'];
+    const codes: TurmaCodigo[] = ['3A', '4A', '5A', '5B'];
     return codes.map((code) => {
       const meta = TURMAS_META.find((t) => t.codigo === code)!;
       const turmaEval = evaluated.filter((s) => s.turma === code);
@@ -161,35 +171,30 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
 
   // Chart 3: Competency Criteria (Ranked + Radar)
   const criteriaData = useMemo(() => {
-    if (radarMode === '3ano') {
-      const group = evaluated.filter((s) => s.ano === 3 && s.criteriosAtendidos);
-      const total = group.length || 1;
-      return Object.entries(CRITERIOS_3ANO_LABELS)
-        .map(([key, label]) => {
-          const count = group.filter(
-            (s) => (s.criteriosAtendidos as unknown as Record<string, boolean>)?.[key]
-          ).length;
-          return {
-            key,
-            shortLabel: SHORT_3ANO_LABELS[key] || label,
-            fullLabel: label.replace(/^\d+\.\s*/, ''),
-            percentual: Math.round((count / total) * 100),
-            alunos: count,
-            total: group.length,
-          };
-        })
-        .sort((a, b) => b.percentual - a.percentual);
-    }
-    const group = evaluated.filter((s) => s.ano === 5 && s.criteriosAtendidos);
+    const targetAno = radarMode === '3ano' ? 3 : radarMode === '4ano' ? 4 : 5;
+    const labelsMap =
+      radarMode === '3ano'
+        ? CRITERIOS_3ANO_LABELS
+        : radarMode === '4ano'
+          ? CRITERIOS_4ANO_LABELS
+          : CRITERIOS_5ANO_LABELS;
+    const shortMap =
+      radarMode === '3ano'
+        ? SHORT_3ANO_LABELS
+        : radarMode === '4ano'
+          ? SHORT_4ANO_LABELS
+          : SHORT_5ANO_LABELS;
+
+    const group = evaluated.filter((s) => s.ano === targetAno && s.criteriosAtendidos);
     const total = group.length || 1;
-    return Object.entries(CRITERIOS_5ANO_LABELS)
+    return Object.entries(labelsMap)
       .map(([key, label]) => {
         const count = group.filter(
           (s) => (s.criteriosAtendidos as unknown as Record<string, boolean>)?.[key]
         ).length;
         return {
           key,
-          shortLabel: SHORT_5ANO_LABELS[key] || label,
+          shortLabel: shortMap[key] || label,
           fullLabel: label.replace(/^\d+\.\s*/, ''),
           percentual: Math.round((count / total) * 100),
           alunos: count,
@@ -199,7 +204,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
       .sort((a, b) => b.percentual - a.percentual);
   }, [evaluated, radarMode]);
 
-  // Chart 4: Citizen Solutions (5th grade) & Episodes (3rd grade)
+  // Chart 4: Citizen Solutions (5th grade), Themes (4th grade) & Episodes (3rd grade)
   const solutionsData = useMemo(() => {
     const group5 = evaluated.filter((s) => s.ano === 5);
     const total5 = group5.length || 1;
@@ -214,6 +219,23 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
         name,
         total,
         pct: Math.round((total / total5) * 100),
+      }))
+      .sort((a, b) => b.total - a.total);
+  }, [evaluated]);
+
+  const relatos4Data = useMemo(() => {
+    const group4 = evaluated.filter((s) => s.ano === 4);
+    const total4 = group4.length || 1;
+    const counts: Record<string, number> = {};
+    group4.forEach((s) => {
+      const tema = s.temaRelato?.trim() || 'Brincadeiras e vivências pessoais';
+      counts[tema] = (counts[tema] || 0) + 1;
+    });
+    return Object.entries(counts)
+      .map(([name, total]) => ({
+        name,
+        total,
+        pct: Math.round((total / total4) * 100),
       }))
       .sort((a, b) => b.total - a.total);
   }, [evaluated]);
@@ -239,12 +261,12 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
         .filter((s) => s.turma === turma && s.trechoDestaque && s.trechoDestaque.length > 22)
         .sort((a, b) => (b.pontuacaoRubrica ?? 0) - (a.pontuacaoRubrica ?? 0))
         .slice(0, limit);
-    return [...pick('3A', 2), ...pick('5A', 2), ...pick('5B', 2)];
+    return [...pick('3A', 2), ...pick('4A', 2), ...pick('5A', 2), ...pick('5B', 2)];
   }, [evaluated]);
 
   const kpiCards = [
     {
-      label: 'Estudantes no Ciclo',
+      label: 'Estudantes — Anos Iniciais',
       value: kpis.totalAlunos,
       trend: `↑ ${kpis.totalAvaliados} textos analisados`,
       icon: Users,
@@ -424,7 +446,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
                 Distribuição Geral por Níveis (SEDUC-SP)
               </h3>
               <p className="text-xs text-[#4c616c] dark:text-slate-400">
-                Visão acolhedora das 79 produções digitalizadas (3ºA, 5ºA e 5ºB)
+                Visão acolhedora das {kpis.totalAvaliados} produções digitalizadas (3ºA, 4ºA, 5ºA e 5ºB)
               </p>
             </div>
           </div>
@@ -553,21 +575,21 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
                   dataKey="Nível 5"
                   fill={levelPalette[5]}
                   radius={[6, 6, 0, 0]}
-                  barSize={24}
+                  barSize={18}
                 />
                 <Bar
                   yAxisId="left"
                   dataKey="Nível 4"
                   fill={levelPalette[4]}
                   radius={[6, 6, 0, 0]}
-                  barSize={24}
+                  barSize={18}
                 />
                 <Bar
                   yAxisId="left"
                   dataKey="Níveis 2–3"
                   fill={levelPalette[3]}
                   radius={[6, 6, 0, 0]}
-                  barSize={24}
+                  barSize={18}
                 />
                 <Line
                   yAxisId="right"
@@ -582,7 +604,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
             </ResponsiveContainer>
           </div>
 
-          <div className="mt-3 grid grid-cols-3 gap-2.5 border-t border-[#efe8d8] pt-3 dark:border-slate-800">
+          <div className="mt-3 grid grid-cols-2 gap-2.5 border-t border-[#efe8d8] pt-3 sm:grid-cols-4 dark:border-slate-800">
             {classComparisonData.map((c) => (
               <div
                 key={c.codigo}
@@ -627,6 +649,16 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
                   }`}
                 >
                   5º Anos
+                </button>
+                <button
+                  onClick={() => setRadarMode('4ano')}
+                  className={`rounded-lg px-2.5 py-1 text-xs font-bold transition ${
+                    radarMode === '4ano'
+                      ? 'bg-[#184e59] text-white shadow-sm dark:bg-[#f6bd60] dark:text-[#0b1622]'
+                      : 'text-[#4c616c] dark:text-slate-400'
+                  }`}
+                >
+                  4º Ano
                 </button>
                 <button
                   onClick={() => setRadarMode('3ano')}
@@ -731,7 +763,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
           )}
         </div>
 
-        {/* Chart 4: Citizen Solutions / 3rd Grade Episodes Ranked Bars */}
+        {/* Chart 4: Citizen Solutions / 4th Grade Experiences / 3rd Grade Episodes Ranked Bars */}
         <div className="editorial-card rounded-2xl border p-5 shadow-sm lg:col-span-6">
           <div className="mb-4 flex items-center justify-between gap-2">
             <div>
@@ -740,6 +772,11 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
                   <>
                     <ShieldCheck className="h-4 w-4 text-[#184e59] dark:text-[#f6bd60]" />
                     Soluções Cidadãs Reivindicadas (5ºA + 5ºB)
+                  </>
+                ) : radarMode === '4ano' ? (
+                  <>
+                    <BookOpen className="h-4 w-4 text-[#047857] dark:text-[#f6bd60]" />
+                    Experiências & Brincadeiras Relatadas (4ºA)
                   </>
                 ) : (
                   <>
@@ -751,13 +788,20 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
               <p className="text-xs text-[#4c616c] dark:text-slate-400">
                 {radarMode === '5ano'
                   ? 'Providências mais propostas pelos estudantes nas cartas ao prefeito'
-                  : 'Frequência de cada episódio na reescrita dos estudantes'}
+                  : radarMode === '4ano'
+                    ? 'Temáticas vividas pelos estudantes do 4º Ano A nos relatos pessoais'
+                    : 'Frequência de cada episódio na reescrita dos estudantes'}
               </p>
             </div>
           </div>
 
           <div className="space-y-3">
-            {(radarMode === '5ano' ? solutionsData : episodes3Data).map((item, idx) => (
+            {(radarMode === '5ano'
+              ? solutionsData
+              : radarMode === '4ano'
+                ? relatos4Data
+                : episodes3Data
+            ).map((item, idx) => (
               <div key={item.name} className="space-y-1">
                 <div className="flex items-center justify-between gap-2 text-xs">
                   <div className="flex min-w-0 items-center gap-2">
@@ -770,7 +814,8 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
                   </div>
                   <div className="flex shrink-0 items-center gap-2">
                     <span className="text-[11px] text-[#4c616c] dark:text-slate-400">
-                      {item.total} cartas
+                      {item.total}{' '}
+                      {radarMode === '5ano' ? 'cartas' : radarMode === '4ano' ? 'relatos' : 'textos'}
                     </span>
                     <span className="min-w-[36px] text-right font-extrabold text-[#184e59] dark:text-[#f6bd60]">
                       {item.pct}%
@@ -806,7 +851,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
           </div>
         </div>
 
-        <div className="grid grid-cols-1 gap-3 md:grid-cols-2 xl:grid-cols-3">
+        <div className="grid grid-cols-1 gap-3 md:grid-cols-2 xl:grid-cols-4">
           {featuredVoices.map((st) => (
             <button
               key={st.id}

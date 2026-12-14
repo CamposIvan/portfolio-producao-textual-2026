@@ -51,7 +51,7 @@ export const OrientadorView: React.FC = () => {
         <div className="mb-3 flex items-center gap-2">
           <BookOpenCheck className="h-5 w-5 text-indigo-600 dark:text-indigo-400" />
           <h3 className="text-lg font-bold text-slate-900 dark:text-white">
-            Propostas Oficiais de Produção Textual (Ciclo Intermediário)
+            Propostas Oficiais de Produção Textual (Anos Iniciais — 3º, 4º e 5º Anos)
           </h3>
         </div>
         <div className="grid grid-cols-1 gap-4 lg:grid-cols-3">

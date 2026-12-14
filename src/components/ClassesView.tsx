@@ -257,14 +257,14 @@ export const ClassesView: React.FC<ClassesViewProps> = ({
             </div>
           )}
 
-          {/* Special Banner for 4ºA Quick Entry */}
-          {activeTurma === '4A' && (
+          {/* Optional Quick Entry for Absent 4ºA Students */}
+          {activeTurma === '4A' && turmaStats.semEntrega > 0 && (
             <div className="mt-4 flex flex-wrap items-center justify-between gap-3 rounded-xl border border-emerald-200 bg-emerald-50/70 px-4 py-3 dark:border-emerald-500/25 dark:bg-emerald-950/30">
               <div className="text-xs text-emerald-900 dark:text-emerald-200">
-                <strong>Turma sem PDFs digitalizados na pasta Downloads:</strong> Todos os 33
-                estudantes estão cadastrados no Mapa Classe. Você pode ativar o{' '}
-                <strong>Modo de Lançamento Rápido</strong> para registrar níveis (1–5) e observações
-                diretamente no navegador (salvo automaticamente no dispositivo).
+                <strong>4º Ano A — Relatos Pessoais digitalizados:</strong> {turmaStats.avaliados} produções
+                analisadas e disponíveis para leitura. Caso deseje registrar observações para os{' '}
+                {turmaStats.semEntrega} estudantes sem folha entregue nesta aplicação, ative o{' '}
+                <strong>Modo de Lançamento Rápido</strong>.
               </div>
               <div className="flex items-center gap-2">
                 <button
@@ -278,11 +278,11 @@ export const ClassesView: React.FC<ClassesViewProps> = ({
                   <Edit3 className="h-3.5 w-3.5" />
                   {quickEdit4A ? 'Concluir Lançamento' : 'Lançamento Rápido'}
                 </button>
-                {turmaStats.avaliados > 0 && onResetManual4A && (
+                {onResetManual4A && (
                   <button
                     onClick={onResetManual4A}
                     className="inline-flex items-center gap-1 rounded-lg bg-white px-2.5 py-1.5 text-xs font-semibold text-slate-600 ring-1 ring-slate-200 hover:bg-slate-100 dark:bg-slate-800 dark:text-slate-300 dark:ring-slate-700"
-                    title="Limpar lançamentos locais do 4º Ano A"
+                    title="Limpar lançamentos locais de estudantes sem foto do 4º Ano A"
                   >
                     <RotateCcw className="h-3.5 w-3.5" />
                     Limpar
@@ -506,14 +506,14 @@ export const ClassesView: React.FC<ClassesViewProps> = ({
                 </div>
 
                 <div className="mt-4 flex items-center justify-between border-t border-slate-100 pt-3 text-xs dark:border-slate-800">
-                  {st.pdfUrl ? (
+                  {st.pdfUrl || st.imageUrls.length > 0 ? (
                     <span className="inline-flex items-center gap-1.5 font-semibold text-indigo-600 dark:text-indigo-400">
                       <Eye className="h-3.5 w-3.5" />
-                      Ver manuscrito ({st.paginas} pág.)
+                      Ver manuscrito ({st.paginas || st.imageUrls.length} pág.)
                     </span>
                   ) : (
                     <span className="inline-flex items-center gap-1 text-slate-400">
-                      <FileText className="h-3.5 w-3.5" /> Sem PDF
+                      <FileText className="h-3.5 w-3.5" /> Sem arquivo
                     </span>
                   )}
 
@@ -582,7 +582,7 @@ export const ClassesView: React.FC<ClassesViewProps> = ({
                         {st.analisePedagogica || 'Sem registro digitalizado'}
                       </td>
                       <td className="px-4 py-3 text-right">
-                        {st.pdfUrl ? (
+                        {st.pdfUrl || st.imageUrls.length > 0 ? (
                           <span className="inline-flex items-center gap-1 font-bold text-indigo-600 dark:text-indigo-400">
                             <Eye className="h-3.5 w-3.5" /> Abrir
                           </span>

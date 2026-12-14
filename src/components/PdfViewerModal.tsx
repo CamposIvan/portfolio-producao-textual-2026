@@ -21,6 +21,7 @@ import {
 import type { StudentRecord } from '../types/portfolio';
 import {
   CRITERIOS_3ANO_LABELS,
+  CRITERIOS_4ANO_LABELS,
   CRITERIOS_5ANO_LABELS,
   NIVEIS_INFO,
 } from '../data/orientadorData';
@@ -81,7 +82,11 @@ export const PdfViewerModal: React.FC<PdfViewerModalProps> = ({
   const activeImgUrl = images[currentPage - 1] || null;
   const nivelInfo = NIVEIS_INFO.find((n) => n.nivel === student.nivel);
   const criteriosLabels =
-    student.ano === 3 ? CRITERIOS_3ANO_LABELS : CRITERIOS_5ANO_LABELS;
+    student.ano === 3
+      ? CRITERIOS_3ANO_LABELS
+      : student.ano === 4
+        ? CRITERIOS_4ANO_LABELS
+        : CRITERIOS_5ANO_LABELS;
   const criteriosEntries = student.criteriosAtendidos
     ? Object.entries(student.criteriosAtendidos)
     : [];
@@ -365,6 +370,14 @@ export const PdfViewerModal: React.FC<PdfViewerModalProps> = ({
                         </div>
                       )}
                     </div>
+
+                    {student.temaRelato && (
+                      <div className="mt-2.5">
+                        <span className="inline-flex items-center rounded-full bg-emerald-500/12 px-2.5 py-0.5 text-[11px] font-semibold text-emerald-700 dark:bg-emerald-500/20 dark:text-emerald-300">
+                          Tema do relato: {student.temaRelato}
+                        </span>
+                      </div>
+                    )}
 
                     {student.trechoDestaque && (
                       <div className="mt-3 flex gap-2.5 rounded-lg border border-indigo-200/70 bg-indigo-50/60 p-3 dark:border-indigo-500/20 dark:bg-indigo-950/30">

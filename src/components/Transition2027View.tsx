@@ -29,6 +29,7 @@ export const Transition2027View: React.FC<Transition2027ViewProps> = ({
       n3: evals.filter((s) => s.nivel === 3),
       n12: evals.filter((s) => (s.nivel ?? 0) <= 2),
       ausentes3: students.filter((s) => s.turma === '3A' && s.status === 'ausente'),
+      ausentes4: students.filter((s) => s.turma === '4A' && s.status === 'ausente'),
       ausentes5: students.filter(
         (s) => (s.turma === '5A' || s.turma === '5B') && s.status === 'ausente'
       ),
@@ -54,8 +55,8 @@ export const Transition2027View: React.FC<Transition2027ViewProps> = ({
             Síntese de Transição & Agrupamentos Produtivos
           </h2>
           <p className="mt-1 max-w-2xl text-xs leading-relaxed text-slate-600 dark:text-slate-300 sm:text-sm">
-            Subsídios da 5ª Sondagem Final para o acolhimento pedagógico em 2027 — tanto na
-            passagem do 3º para o 4º ano quanto na transição dos 5º anos para os Anos Finais.
+            Subsídios da 5ª Sondagem Final para o acolhimento pedagógico em 2027 nos Anos Iniciais e
+            Anos Finais — abrangendo a passagem 3º → 4º ano, 4º → 5º ano e 5º → 6º ano.
           </p>
         </div>
 
@@ -78,7 +79,7 @@ export const Transition2027View: React.FC<Transition2027ViewProps> = ({
       </div>
 
       {/* Transition Cards */}
-      <div className="grid grid-cols-1 gap-5 lg:grid-cols-2">
+      <div className="grid grid-cols-1 gap-5 lg:grid-cols-3">
         <div className="rounded-2xl border border-rose-200/80 bg-white p-5 shadow-sm dark:border-rose-500/20 dark:bg-slate-900">
           <div className="flex items-center gap-2 text-rose-700 dark:text-rose-300">
             <BookMarked className="h-5 w-5" />
@@ -114,6 +115,45 @@ export const Transition2027View: React.FC<Transition2027ViewProps> = ({
                 <strong>Revisão Compartilhada:</strong> duplas produtivas para leitura em voz alta e
                 ajuste de segmentação e regularidades ortográficas (M antes de P/B, dígrafos e
                 finais em U/L).
+              </span>
+            </li>
+          </ul>
+        </div>
+
+        <div className="rounded-2xl border border-emerald-200/80 bg-white p-5 shadow-sm dark:border-emerald-500/20 dark:bg-slate-900">
+          <div className="flex items-center gap-2 text-emerald-700 dark:text-emerald-300">
+            <BookMarked className="h-5 w-5" />
+            <h3 className="text-base font-extrabold">
+              Transição 4º Ano A <ArrowRight className="inline h-4 w-4" /> 5º Ano (2027)
+            </h3>
+          </div>
+          <p className="mt-2 text-xs leading-relaxed text-slate-600 dark:text-slate-300">
+            Os relatos pessoais do 4º Ano A evidenciam forte protagonismo autoral, voz em 1ª pessoa e
+            envolvimento afetivo com as experiências vividas. Para o salto ao 5º Ano e aos gêneros da
+            vida pública (como a <em>Carta de Reclamação</em>), recomenda-se trabalhar:
+          </p>
+          <ul className="mt-3 space-y-2 text-xs text-slate-700 dark:text-slate-300">
+            <li className="flex items-start gap-2">
+              <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-emerald-500" />
+              <span>
+                <strong>Do Relato ao Argumento:</strong> aproveitar a habilidade de contextualizar
+                fatos vividos para estruturar justificativas, causas e pedidos formais em situações do
+                cotidiano escolar.
+              </span>
+            </li>
+            <li className="flex items-start gap-2">
+              <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-emerald-500" />
+              <span>
+                <strong>Organização em Parágrafos & Pontuação:</strong> orientar a divisão entre
+                introdução (onde/quando/com quem), desenvolvimento e desfecho reflexivo, refinando o
+                uso de vírgulas e ponto final.
+              </span>
+            </li>
+            <li className="flex items-start gap-2">
+              <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-emerald-500" />
+              <span>
+                <strong>Coesão e Revisão Ortográfica:</strong> substituir repetições de “e” / “aí”
+                por conectivos temporais e explicativos e ampliar o repertório ortográfico regular.
               </span>
             </li>
           </ul>
@@ -178,7 +218,7 @@ export const Transition2027View: React.FC<Transition2027ViewProps> = ({
           {
             title: 'Grupo C — Mediação Focalizada (N1–N2 e Ausentes)',
             desc: 'Estudantes em consolidação da estrutura frasal/sequência narrativa ou sem produção digitalizada nesta aplicação.',
-            list: [...groups.n12, ...groups.ausentes3, ...groups.ausentes5],
+            list: [...groups.n12, ...groups.ausentes3, ...groups.ausentes4, ...groups.ausentes5],
             badgeClass:
               'bg-orange-50 text-orange-800 border-orange-200 dark:bg-orange-950/30 dark:text-orange-200 dark:border-orange-500/20',
           },
