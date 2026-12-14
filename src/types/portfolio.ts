@@ -13,6 +13,15 @@ export interface Criterios3Ano {
   ep6_desfecho_feliz: boolean;
 }
 
+export interface Criterios4Ano {
+  r1_brincadeira: boolean;
+  r2_onde_quando: boolean;
+  r3_quem: boolean;
+  r4_sequencia: boolean;
+  r5_sentimentos: boolean;
+  r6_desfecho: boolean;
+}
+
 export interface Criterios5Ano {
   c1_estrutura_carta: boolean;
   c2_identificacao_contexto: boolean;
@@ -22,7 +31,7 @@ export interface Criterios5Ano {
   c6_tom_respeitoso: boolean;
 }
 
-export type CriteriosAtendidos = Criterios3Ano | Criterios5Ano;
+export type CriteriosAtendidos = Criterios3Ano | Criterios4Ano | Criterios5Ano;
 
 export interface StudentRecord {
   id: string;
@@ -40,6 +49,7 @@ export interface StudentRecord {
   pontuacaoRubrica: number | null;
   criteriosAtendidos: CriteriosAtendidos | null;
   solucoesSugeridas?: string[];
+  temaRelato?: string;
   transcricaoAproximada: string | null;
   trechoDestaque: string | null;
   analisePedagogica: string | null;
