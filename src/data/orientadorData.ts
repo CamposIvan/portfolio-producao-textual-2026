@@ -4,7 +4,7 @@ export const SCHOOL_INFO = {
   nome: 'E.E. PEI Prof.ª Marisa de Mello',
   diretoria: 'URE / Diretoria de Ensino Leste 4 — SEDUC/SP',
   avaliacao: '5ª Sondagem Final de Produção Textual — 2026',
-  ciclo: 'Ciclo Intermediário dos Anos Iniciais (3º, 4º e 5º Ano)',
+  ciclo: 'Anos Iniciais — 3º, 4º e 5º Anos',
   coordenacao: 'CGPG Ivan Campos de Sousa Junior',
   autorOrientador: 'Edimilson Ribeiro — Subsecretaria Pedagógica (SUPED / COAIN)',
 };
@@ -15,7 +15,7 @@ export const TURMAS_META: TurmaMeta[] = [
     nome: '3º Ano A',
     professora: 'Prof.ª Fernanda',
     ano: 3,
-    cicloLabel: 'Transição para o 4º Ano',
+    cicloLabel: 'Anos Iniciais — 3º Ano',
     genero: 'Reescrita de Final de Conto Tradicional',
     propostaTitulo: 'Os Sete Corvos (Irmãos Grimm)',
     propostaResumo:
@@ -29,7 +29,7 @@ export const TURMAS_META: TurmaMeta[] = [
     nome: '4º Ano A',
     professora: 'Prof.ª Priscila',
     ano: 4,
-    cicloLabel: 'Ciclo Intermediário',
+    cicloLabel: 'Anos Iniciais — 4º Ano',
     genero: 'Relato Pessoal de Experiência Vivida',
     propostaTitulo: 'Uma brincadeira ou um jogo com amigos',
     propostaResumo:
@@ -43,7 +43,7 @@ export const TURMAS_META: TurmaMeta[] = [
     nome: '5º Ano A',
     professora: 'Prof.ª Karine',
     ano: 5,
-    cicloLabel: 'Conclusão dos Anos Iniciais',
+    cicloLabel: 'Anos Iniciais — 5º Ano',
     genero: 'Carta de Reclamação',
     propostaTitulo: 'Falta de segurança na travessia em frente à escola',
     propostaResumo:
@@ -57,7 +57,7 @@ export const TURMAS_META: TurmaMeta[] = [
     nome: '5º Ano B',
     professora: 'Prof.ª Danielle',
     ano: 5,
-    cicloLabel: 'Conclusão dos Anos Iniciais',
+    cicloLabel: 'Anos Iniciais — 5º Ano',
     genero: 'Carta de Reclamação',
     propostaTitulo: 'Falta de segurança na travessia em frente à escola',
     propostaResumo:
@@ -166,6 +166,15 @@ export const CRITERIOS_3ANO_LABELS: Record<string, string> = {
   ep4_chegada_corvos: '4. Chegada dos corvos e estranhamento',
   ep5_reconhece_anel: '5. Reconhecimento do anel pelos corvos',
   ep6_desfecho_feliz: '6. Quebra do feitiço e volta para casa',
+};
+
+export const CRITERIOS_4ANO_LABELS: Record<string, string> = {
+  r1_brincadeira: '1. Identificação da brincadeira ou experiência',
+  r2_onde_quando: '2. Localização no espaço e/ou no tempo',
+  r3_quem: '3. Pessoas e amigos participantes',
+  r4_sequencia: '4. Sequência temporal dos fatos em 1ª pessoa',
+  r5_sentimentos: '5. Expressão de sentimentos e apreciações',
+  r6_desfecho: '6. Desfecho / encerramento da experiência',
 };
 
 export const CRITERIOS_5ANO_LABELS: Record<string, string> = {

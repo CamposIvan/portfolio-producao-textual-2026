@@ -1199,20 +1199,37 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "professora": "Prof.ª Priscila",
     "ano": 4,
     "nomeCompleto": "ALEXIA ASHELEN VALDEZ GARECA",
-    "status": "pendente_digitalizacao",
-    "pdfUrl": null,
-    "paginas": 0,
-    "nivel": null,
-    "conceitoNivel": null,
-    "pontuacaoRubrica": null,
-    "criteriosAtendidos": null,
+    "status": "avaliado",
+    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/4a/alexia-ashelen-valdez-gareca.pdf",
+    "paginas": 1,
+    "nivel": 5,
+    "conceitoNivel": "Domínio do gênero e expressividade",
+    "pontuacaoRubrica": 95,
+    "criteriosAtendidos": {
+      "r1_brincadeira": true,
+      "r2_onde_quando": true,
+      "r3_quem": true,
+      "r4_sequencia": true,
+      "r5_sentimentos": true,
+      "r6_desfecho": true
+    },
     "solucoesSugeridas": [],
-    "transcricaoAproximada": null,
-    "trechoDestaque": null,
-    "analisePedagogica": null,
-    "pontosFortes": [],
-    "sugestaoIntervencao": [],
-    "imageUrls": []
+    "transcricaoAproximada": "O dia com as minhas amigas 29/11/2026\nNo domingo pasado eu e a Elisa fomos convidadas para o aniversario do avô da Yara, quando eu jegei no hoteu do avô da Yara, eu esperei a Elisa jegar, nois rapidamente nois trocamos de ropa para nois ir na pisina, eu a Elisa e a Yara fomos brincar de volem na pisina eu e minhas amiga saimos da pisina para come churasco, depois nois brincamos no paque, e depois eu fiquei um boco triste, porque a Elisa tinha que ir imbrora, e so eu e a Yara bricamos, eu e a Yara fomos brimkar de volem, nois duas fomos brincar com terra, mas agente sujou o chão com terra, mais eu e ela limpamos o chão, depois eu fui embora, eu amei ir lá, eu chegei camsada.",
+    "trechoDestaque": "depois eu fiquei um boco triste, porque a Elisa tinha que ir imbrora... mas agente sujou o chão com terra, mais eu e ela limpamos o chão, depois eu fui embora, eu amei ir lá",
+    "analisePedagogica": "Alexia produziu um relato completo, afetivo e com ótima progressão cronológica, articulando todas as etapas do encontro com suas amigas no aniversário. Destaca-se a expressão genuína de sentimentos variados ao longo do dia — tristeza na despedida da amiga, responsabilidade ao limpar o chão e alegria pelo passeio. A escrita revela forte relação com a oralidade, o que é natural nesta fase e oferece ótimas oportunidades de revisão.",
+    "pontosFortes": [
+      "Sequência temporal clara e contínua do início ao fim do dia.",
+      "Expressividade emocional autêntica (tristeza pela saída da amiga, satisfação e cansaço feliz ao final).",
+      "Presença de título, data e de todos os elementos essenciais do gênero relato pessoal."
+    ],
+    "sugestaoIntervencao": [
+      "Explorar a passagem da fala para a escrita padrão em expressões como 'nois' ('nós'), 'agente' ('a gente') e na grafia de dígrafos ('cheguei', 'churrasco', 'pouco').",
+      "Orientar a divisão do relato em parágrafos para separar os diferentes momentos do dia."
+    ],
+    "imageUrls": [
+      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/4a/alexia-ashelen-valdez-gareca-p1.jpg"
+    ],
+    "temaRelato": "Passeio / Viagem / Aniversário"
   },
   {
     "id": "4a-02-alicia-gonzaga-dos-santos",
@@ -1221,20 +1238,36 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "professora": "Prof.ª Priscila",
     "ano": 4,
     "nomeCompleto": "ALICIA GONZAGA DOS SANTOS",
-    "status": "pendente_digitalizacao",
-    "pdfUrl": null,
-    "paginas": 0,
-    "nivel": null,
-    "conceitoNivel": null,
-    "pontuacaoRubrica": null,
-    "criteriosAtendidos": null,
+    "status": "avaliado",
+    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/4a/alicia-gonzaga-dos-santos.pdf",
+    "paginas": 1,
+    "nivel": 5,
+    "conceitoNivel": "Domínio do gênero e expressividade",
+    "pontuacaoRubrica": 97,
+    "criteriosAtendidos": {
+      "r1_brincadeira": true,
+      "r2_onde_quando": true,
+      "r3_quem": true,
+      "r4_sequencia": true,
+      "r5_sentimentos": true,
+      "r6_desfecho": true
+    },
     "solucoesSugeridas": [],
-    "transcricaoAproximada": null,
-    "trechoDestaque": null,
-    "analisePedagogica": null,
-    "pontosFortes": [],
-    "sugestaoIntervencao": [],
-    "imageUrls": []
+    "transcricaoAproximada": "No dia 16/02/2026 foi a minha festa de aniversário e o tema foi cores. No dia eu acordei muito animada! Fiz as minhas sacolinhas para entregar os presentes. Eu e minha mãe estava fazendo o salão para receber as meninas. Enquanto isso eu estava fazendo sacolinha com minha amiga Maria Clara, foi muito legal. Depois eu tomei banho e me arrumei, toda a decoração da festa era muito linda! As minhas amigas foram chegando, a Maria já tava na minha casa, chegou Isabelle, Maria Sophia, Luiza, Chiara, Maya, Duda, tava muito legal. A minha festa tinha doce, salgado, começou com dança das cadeiras, foi bem legal. Depois dançamos músicas, cada uma tinha trazido um presente da sua cor, entregamos os presentes. Depois comemos muito. Na tarde brincamos de chá [...], depois fizemos rima e jogamos vôlei e queimada e cantamos parabéns para mim e foi um dos dias mais legais da minha vida! Minhas amigas foram embora, na minha festa eu arrumei tudo e tinha muita coisa para arrumar, brinquei com minha amiga, ela foi embora. Fim.",
+    "trechoDestaque": "No dia eu acordei muito animada! (...) cantamos parabéns para mim e foi um dos dias mais legais da minha vida!",
+    "analisePedagogica": "Alicia apresenta um relato pessoal extenso, vibrante e muito bem estruturado, atendendo a todos os critérios do gênero com expressividade e riqueza de detalhes. A aluna situa perfeitamente a data, os preparativos, a lista de amigas, a sequência variada de brincadeiras e expressa suas emoções com entusiasmo genuíno. O desfecho encerra a narrativa de forma natural, mantendo o leitor envolvido até o fim.",
+    "pontosFortes": [
+      "Domínio completo do gênero relato pessoal, com ótima sequência cronológica e voz autoral envolvente.",
+      "Uso expressivo de sentimentos e exclamações para transmitir a alegria da comemoração.",
+      "Detalhamento cuidadoso dos participantes e das brincadeiras realizadas."
+    ],
+    "sugestaoIntervencao": [
+      "Orientar a divisão do texto em parágrafos temáticos (preparativos, chegada das amigas, brincadeiras e encerramento) para dar ainda mais leveza visual à leitura."
+    ],
+    "imageUrls": [
+      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/4a/alicia-gonzaga-dos-santos-p1.jpg"
+    ],
+    "temaRelato": "Passeio / Viagem / Aniversário"
   },
   {
     "id": "4a-03-andre-felipe-rodrigues-cazuze",
@@ -1243,20 +1276,37 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "professora": "Prof.ª Priscila",
     "ano": 4,
     "nomeCompleto": "ANDRÉ FELIPE RODRIGUES CAZUZÉ",
-    "status": "pendente_digitalizacao",
-    "pdfUrl": null,
-    "paginas": 0,
-    "nivel": null,
-    "conceitoNivel": null,
-    "pontuacaoRubrica": null,
-    "criteriosAtendidos": null,
+    "status": "avaliado",
+    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/4a/andre-felipe-rodrigues-cazuze.pdf",
+    "paginas": 1,
+    "nivel": 5,
+    "conceitoNivel": "Domínio do gênero e expressividade",
+    "pontuacaoRubrica": 95,
+    "criteriosAtendidos": {
+      "r1_brincadeira": true,
+      "r2_onde_quando": true,
+      "r3_quem": true,
+      "r4_sequencia": true,
+      "r5_sentimentos": true,
+      "r6_desfecho": true
+    },
     "solucoesSugeridas": [],
-    "transcricaoAproximada": null,
-    "trechoDestaque": null,
-    "analisePedagogica": null,
-    "pontosFortes": [],
-    "sugestaoIntervencao": [],
-    "imageUrls": []
+    "transcricaoAproximada": "Nesse dia fui em um parque aquático em outro bairro, eu estava com meu pai, irmão, mãe, tia, tio, primo e prima. A gente entrou na piscina gelada, tomamos banho de chuva, brincamos com a minigun de água, e o melhor de tudo tinha um balde de água enorme cheio de água gelada e solta, tinha toboágua e também tinha uma sessão especial, pega-pega. Depois eu comi bala recheada de chocolate e carambola e fui embora para a casa muito acelerado e feliz. Tomei banho e joguei videogame aliviado.",
+    "trechoDestaque": "Fui embora para a casa muito acelerado e feliz. Tomei banho e joguei videogame aliviado.",
+    "analisePedagogica": "André escreve um relato pessoal dinâmico e muito expressivo, transmitindo com perfeição a energia de um passeio em família ao parque aquático. Mesmo em parágrafo único, o texto atende integralmente aos critérios do gênero, destacando sensações físicas, sequência clara de acontecimentos e um desfecho autêntico sobre como se sentiu ao voltar para casa.",
+    "pontosFortes": [
+      "Descrições sensoriais vívidas ('piscina gelada', 'balde de água enorme', 'muito acelerado e feliz', 'aliviado').",
+      "Sequência completa desde a chegada ao parque até o retorno e relaxamento em casa.",
+      "Uso natural de vírgulas em enumerações de familiares e atividades."
+    ],
+    "sugestaoIntervencao": [
+      "Praticar a segmentação em parágrafos para separar a chegada, as atrações do parque e a volta para casa.",
+      "Revisar pontualmente o uso de inicial maiúscula no começo do texto e grafias como 'a gente' e 'toboágua'."
+    ],
+    "imageUrls": [
+      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/4a/andre-felipe-rodrigues-cazuze-p1.jpg"
+    ],
+    "temaRelato": "Passeio / Viagem / Aniversário"
   },
   {
     "id": "4a-04-bernardo-dos-anjos-accula",
@@ -1265,20 +1315,37 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "professora": "Prof.ª Priscila",
     "ano": 4,
     "nomeCompleto": "BERNARDO DOS ANJOS ACCULA",
-    "status": "pendente_digitalizacao",
-    "pdfUrl": null,
-    "paginas": 0,
-    "nivel": null,
-    "conceitoNivel": null,
-    "pontuacaoRubrica": null,
-    "criteriosAtendidos": null,
+    "status": "avaliado",
+    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/4a/bernardo-dos-anjos-accula.pdf",
+    "paginas": 1,
+    "nivel": 5,
+    "conceitoNivel": "Domínio do gênero e expressividade",
+    "pontuacaoRubrica": 96,
+    "criteriosAtendidos": {
+      "r1_brincadeira": true,
+      "r2_onde_quando": true,
+      "r3_quem": true,
+      "r4_sequencia": true,
+      "r5_sentimentos": true,
+      "r6_desfecho": true
+    },
     "solucoesSugeridas": [],
-    "transcricaoAproximada": null,
-    "trechoDestaque": null,
-    "analisePedagogica": null,
-    "pontosFortes": [],
-    "sugestaoIntervencao": [],
-    "imageUrls": []
+    "transcricaoAproximada": "Dia 15 de novembro, um domingo. O meu amigo foi para minha casa às 10 da manhã. Quando ele chegou, para beber água e depois assistimos TV. Depois de um tempo fomos na piscina com meu irmão e meus amigos, ele foi para brincar de boia e descansar, para jogar bola, fomos sair da piscina jogando bola e às 16 horas do dia a gente subiu para almoçar lasanha. Depois fomos para o quarto descansar, após uma digestão ficamos assistindo shorts, brincamos, passou tempo e descemos de novo, só que meu primo foi na minha casa jogar bola com a gente, jogamos bola e fomos na piscina, só que chegou a hora de ir para a casa dele, mas eu me diverti muito. Eu fiquei muito feliz. Fim.",
+    "trechoDestaque": "Chegou a hora de ir para a casa dele, mas eu me diverti muito. Eu fiquei muito feliz.",
+    "analisePedagogica": "Bernardo produz um relato pessoal rico em detalhes e muito bem situado no tempo e no espaço, acompanhando a visita do amigo desde as 10h da manhã até a despedida. Sua narrativa apresenta sequência cronológica clara, diversidade de brincadeiras e explicitação genuína dos sentimentos ao final do dia.",
+    "pontosFortes": [
+      "Excelente marcação temporal ao longo de todo o dia (data, dia da semana e horários).",
+      "Sequência narrativa completa com início, desenvolvimento de várias atividades e desfecho afetivo.",
+      "Uso expressivo da primeira pessoa destacando a alegria compartilhada com amigos e familiares."
+    ],
+    "sugestaoIntervencao": [
+      "Trabalhar a divisão do texto em parágrafos e o uso de pontuação final para organizar as diferentes etapas do dia.",
+      "Revisar de forma leve pequenas grafias como 'a gente' (separado) e 'de novo'."
+    ],
+    "imageUrls": [
+      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/4a/bernardo-dos-anjos-accula-p1.jpg"
+    ],
+    "temaRelato": "Brincadeiras em casa com amigos e família"
   },
   {
     "id": "4a-05-bernardo-oliveira-lima",
@@ -1287,20 +1354,35 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "professora": "Prof.ª Priscila",
     "ano": 4,
     "nomeCompleto": "BERNARDO OLIVEIRA LIMA",
-    "status": "pendente_digitalizacao",
-    "pdfUrl": null,
-    "paginas": 0,
-    "nivel": null,
-    "conceitoNivel": null,
-    "pontuacaoRubrica": null,
-    "criteriosAtendidos": null,
+    "status": "avaliado",
+    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/4a/bernardo-oliveira-lima.pdf",
+    "paginas": 1,
+    "nivel": 4,
+    "conceitoNivel": "Boa compreensão e coerência",
+    "pontuacaoRubrica": 86,
+    "criteriosAtendidos": {
+      "r1_brincadeira": true,
+      "r2_onde_quando": true,
+      "r3_quem": true,
+      "r4_sequencia": true,
+      "r5_sentimentos": false,
+      "r6_desfecho": false
+    },
     "solucoesSugeridas": [],
-    "transcricaoAproximada": null,
-    "trechoDestaque": null,
-    "analisePedagogica": null,
-    "pontosFortes": [],
-    "sugestaoIntervencao": [],
-    "imageUrls": []
+    "transcricaoAproximada": "Hoje eu foi para casa do Pedro F. com a família do Pedro F no dia 13 de novembro. Primeiro nós estava jogando futebol e depois nós estava jogando vídeo game, depois nós fomos para o McDonald's e comer hambúrguer e batata e torta de maçã. E depois a gente jogando bola no quintal na casa do vô do Pedro F, eu dei um chapéu de letra e uma caneta e fiz um golaço de cobertura. E depois jogamos.",
+    "trechoDestaque": "eu dei um chapéu de letra e uma caneta e fiz um golaço de cobertura.",
+    "analisePedagogica": "Bernardo produz um relato coerente e empolgante em 1ª pessoa, situando com clareza a data, os lugares (casa do amigo, lanchonete e casa do avô) e as companhias. O encadeamento das atividades com 'primeiro' e 'depois' dá ótimo ritmo à história, com destaque para a descrição vibrante dos lances no futebol. Para completar ainda mais o texto, vale incluir como se sentiu com o passeio e encerrar contando como o dia terminou.",
+    "pontosFortes": [
+      "Boa ordenação temporal dos momentos do passeio e das brincadeiras.",
+      "Vocabulário expressivo e específico do futebol ao descrever as jogadas ('chapéu de letra', 'caneta', 'golaço de cobertura')."
+    ],
+    "sugestaoIntervencao": [
+      "Estimular a escrita de um desfecho para a última frase ('e depois jogamos...') contando como foi a despedida e como se sentiu ao final do dia."
+    ],
+    "imageUrls": [
+      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/4a/bernardo-oliveira-lima-p1.jpg"
+    ],
+    "temaRelato": "Futebol / Queimada / Esportes"
   },
   {
     "id": "4a-06-chiara-regina-dias-da-silva-tardioli",
@@ -1309,20 +1391,36 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "professora": "Prof.ª Priscila",
     "ano": 4,
     "nomeCompleto": "CHIARA REGINA DIAS DA SILVA TARDIOLI",
-    "status": "pendente_digitalizacao",
-    "pdfUrl": null,
-    "paginas": 0,
-    "nivel": null,
-    "conceitoNivel": null,
-    "pontuacaoRubrica": null,
-    "criteriosAtendidos": null,
+    "status": "avaliado",
+    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/4a/chiara-regina-dias-da-silva-tardioli.pdf",
+    "paginas": 1,
+    "nivel": 5,
+    "conceitoNivel": "Domínio do gênero e expressividade",
+    "pontuacaoRubrica": 96,
+    "criteriosAtendidos": {
+      "r1_brincadeira": true,
+      "r2_onde_quando": true,
+      "r3_quem": true,
+      "r4_sequencia": true,
+      "r5_sentimentos": true,
+      "r6_desfecho": true
+    },
     "solucoesSugeridas": [],
-    "transcricaoAproximada": null,
-    "trechoDestaque": null,
-    "analisePedagogica": null,
-    "pontosFortes": [],
-    "sugestaoIntervencao": [],
-    "imageUrls": []
+    "transcricaoAproximada": "No Museu Catavento. A gente foi no Museu Catavento no dia 05/03/2026. Primeiro a nossa sala se dividiu em 2 grupos, o meu grupo foi primeiro no submarino, era um jogo bem divertido. Depois fomos no banheiro e fomos pra sala de DNA / células, vimos todas as bactérias e microrganismos e fomos pra área de animais, tinha animais dentro de potes, tinha borboleta, depois o moço conversou com a gente sobre todos aqueles animais. Nós demos um tour pelo museu, antes de chegar no borboletário, passamos no banheiro de novo. E chegando lá no borboletário tinha borboleta bebê e a borboleta adulta, a moça mostrou um bicho-pau pra gente tocar. Depois fomos embora pro ônibus. Quando chegamos na escola fomos ao parque e depois ficamos na sala até chegar a hora de ir embora. Quando cheguei em casa tomei banho, comi e dormi.",
+    "trechoDestaque": "o meu grupo foi primeiro no submarino, era um jogo bem divertido. (...) a moça mostrou um bicho-pau pra gente tocar.",
+    "analisePedagogica": "Chiara constrói um relato exemplar, organizado em título e parágrafos bem definidos que acompanham cronologicamente todo o passeio escolar ao Museu Catavento. Ela utiliza marcadores temporais variados ('primeiro', 'depois', 'antes de chegar', 'quando chegamos'), registra suas percepções sobre o jogo do submarino e fecha o texto com o retorno à escola e à rotina em casa. A pontuação e a legibilidade da letra cursiva facilitam muito a leitura.",
+    "pontosFortes": [
+      "Excelente organização textual com título, paragrafação e conectivos temporais.",
+      "Riqueza de observações sobre os espaços visitados e as experiências vividas em grupo.",
+      "Desfecho completo articulando o retorno à escola e o fim do dia em casa."
+    ],
+    "sugestaoIntervencao": [
+      "Valorizar a autonomia narrativa e propor que explore ainda mais suas emoções pessoais ao longo dos passeios (por exemplo, o que sentiu ao tocar no bicho-pau)."
+    ],
+    "imageUrls": [
+      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/4a/chiara-regina-dias-da-silva-tardioli-p1.jpg"
+    ],
+    "temaRelato": "Passeio / Viagem / Aniversário"
   },
   {
     "id": "4a-07-davi-gabriel-da-silva-canton",
@@ -1331,20 +1429,36 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "professora": "Prof.ª Priscila",
     "ano": 4,
     "nomeCompleto": "DAVI GABRIEL DA SILVA CANTON",
-    "status": "pendente_digitalizacao",
-    "pdfUrl": null,
-    "paginas": 0,
-    "nivel": null,
-    "conceitoNivel": null,
-    "pontuacaoRubrica": null,
-    "criteriosAtendidos": null,
+    "status": "avaliado",
+    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/4a/davi-gabriel-da-silva-canton.pdf",
+    "paginas": 1,
+    "nivel": 4,
+    "conceitoNivel": "Boa compreensão e coerência",
+    "pontuacaoRubrica": 89,
+    "criteriosAtendidos": {
+      "r1_brincadeira": true,
+      "r2_onde_quando": true,
+      "r3_quem": true,
+      "r4_sequencia": true,
+      "r5_sentimentos": false,
+      "r6_desfecho": true
+    },
     "solucoesSugeridas": [],
-    "transcricaoAproximada": null,
-    "trechoDestaque": null,
-    "analisePedagogica": null,
-    "pontosFortes": [],
-    "sugestaoIntervencao": [],
-    "imageUrls": []
+    "transcricaoAproximada": "Nesse dia era meu aniversário, eu fazia 8 anos. Eu acordei, meu pai tava arrumando o salão para minha festa, aí eu tava comendo tudo antes da festa. Aí com o tempo chegou todos: mãe, tio, amigos, etc. Aí eu e meus amigos brincamos no pula-pula e nos enjoou e fomos para o futebol. Nós brincamos e comemos. No fim da festa dei tchau para todos e dormi. E fim.",
+    "trechoDestaque": "Nesse dia era meu aniversário, eu fazia 8 anos (...) eu e meus amigos brincamos no pula-pula e nos enjoou e fomos para o futebol.",
+    "analisePedagogica": "Davi produz um relato pessoal muito coerente, espontâneo e bem encadeado em 1ª pessoa, narrando desde o acordar e os preparativos até a despedida ao final da festa. Todos os elementos centrais de tempo, espaço, participantes e sequência de ações estão bem presentes, com desfecho claro. A escrita se tornará ainda mais expressiva ao incluir explicitamente como ele se sentiu nesse dia especial.",
+    "pontosFortes": [
+      "Excelente progressão temporal do início ao fim da festa de aniversário.",
+      "Presença bem-humorada de detalhes cotidianos (comer antes da festa, enjoar do pula-pula e ir jogar futebol)."
+    ],
+    "sugestaoIntervencao": [
+      "Convidar o aluno a acrescentar uma frase contando como se sentiu ao comemorar os 8 anos com a família e os amigos.",
+      "Trabalhar gradualmente a substituição de repetições de 'aí' por outros conectivos e pontos finais."
+    ],
+    "imageUrls": [
+      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/4a/davi-gabriel-da-silva-canton-p1.jpg"
+    ],
+    "temaRelato": "Passeio / Viagem / Aniversário"
   },
   {
     "id": "4a-08-elisa-jeronymo-ferreira",
@@ -1353,20 +1467,35 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "professora": "Prof.ª Priscila",
     "ano": 4,
     "nomeCompleto": "ELISA JERONYMO FERREIRA",
-    "status": "pendente_digitalizacao",
-    "pdfUrl": null,
-    "paginas": 0,
-    "nivel": null,
-    "conceitoNivel": null,
-    "pontuacaoRubrica": null,
-    "criteriosAtendidos": null,
+    "status": "avaliado",
+    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/4a/elisa-jeronymo-ferreira.pdf",
+    "paginas": 1,
+    "nivel": 5,
+    "conceitoNivel": "Domínio do gênero e expressividade",
+    "pontuacaoRubrica": 96,
+    "criteriosAtendidos": {
+      "r1_brincadeira": true,
+      "r2_onde_quando": true,
+      "r3_quem": true,
+      "r4_sequencia": true,
+      "r5_sentimentos": true,
+      "r6_desfecho": true
+    },
     "solucoesSugeridas": [],
-    "transcricaoAproximada": null,
-    "trechoDestaque": null,
-    "analisePedagogica": null,
-    "pontosFortes": [],
-    "sugestaoIntervencao": [],
-    "imageUrls": []
+    "transcricaoAproximada": "No domingo, eu fui na casa da vó da Yara minha amiga, comemorar o aniversário do vô dela. Comemos churrasco e nadamos na piscina, depois brincamos no parquinho, brincamos também na sala de jogos e nos divertimos bastante. Aí quase esqueci das pessoas que eu vi: eu vi a mãe da Yara, a vó dela e o vô, e a Alexia. Eu e as meninas fomos pro quarto se trocar para brincar na piscina, depois chegou a hora de ir embora. Eu e minha dinda e minha mãe e prima fomos comprar meu presente de Dia das Crianças. Depois fomos no Playcenter, eu e minha prima fomos no brinquedo barco que te deixa para baixo, depois fomos no elevador e por último fomos no barco viking, fomos comer hambúrguer, elas foram embora e eu e minha mãe fomos na escalada [escolada], pegamos um brinquedo, pegamos um dinossauro com nome T-rex, por fim fomos para casa. Eu fiquei feliz e as meninas também. Fim.",
+    "trechoDestaque": "nos divertimos bastante (...) Eu fiquei feliz e as meninas também.",
+    "analisePedagogica": "Elisa demonstra amplo domínio do gênero relato pessoal ao narrar dois momentos marcantes vividos com amigas e familiares, mantendo sempre a 1ª pessoa e uma sequência clara de acontecimentos. Ela se preocupa com o leitor ao retomar quem estava presente e conclui o texto destacando não só a volta para casa, mas também o sentimento de alegria compartilhado com as meninas. O uso de conectivos como 'depois', 'por último' e 'por fim' estrutura muito bem a produção.",
+    "pontosFortes": [
+      "Narrativa rica, detalhada e com excelente uso de marcadores temporais para organizar as ações.",
+      "Expressão clara de sentimentos positivos e conclusão bem definida."
+    ],
+    "sugestaoIntervencao": [
+      "Orientar a separação das duas experiências em parágrafos ainda mais nítidos, reforçando o uso do ponto final entre ideias."
+    ],
+    "imageUrls": [
+      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/4a/elisa-jeronymo-ferreira-p1.jpg"
+    ],
+    "temaRelato": "Passeio / Viagem / Aniversário"
   },
   {
     "id": "4a-09-emanuelly-aparecida-mendes-da-silva",
@@ -1375,20 +1504,37 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "professora": "Prof.ª Priscila",
     "ano": 4,
     "nomeCompleto": "EMANUELLY APARECIDA MENDES DA SILVA",
-    "status": "pendente_digitalizacao",
-    "pdfUrl": null,
-    "paginas": 0,
-    "nivel": null,
-    "conceitoNivel": null,
-    "pontuacaoRubrica": null,
-    "criteriosAtendidos": null,
+    "status": "avaliado",
+    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/4a/emanuelly-aparecida-mendes-da-silva.pdf",
+    "paginas": 1,
+    "nivel": 4,
+    "conceitoNivel": "Boa compreensão e coerência",
+    "pontuacaoRubrica": 80,
+    "criteriosAtendidos": {
+      "r1_brincadeira": true,
+      "r2_onde_quando": false,
+      "r3_quem": true,
+      "r4_sequencia": false,
+      "r5_sentimentos": true,
+      "r6_desfecho": true
+    },
     "solucoesSugeridas": [],
-    "transcricaoAproximada": null,
-    "trechoDestaque": null,
-    "analisePedagogica": null,
-    "pontosFortes": [],
-    "sugestaoIntervencao": [],
-    "imageUrls": []
+    "transcricaoAproximada": "Pique-esconde. Eu brinquei de pique-esconde com meu amigo e com a minha mãe. Essa brincadeira é muito legal, eu gosto dela porque ela é uma das minhas brincadeiras preferidas. Pique-esconde só meu amigo montou(?) e também legal eu acho essa brincadeira com minha mãe... Eu vou falar sobre essa brincadeira: essa brincadeira você precisa de esconder e uma pessoa conta, mas essa brincadeira é divertida, você pode brincar, é um pouco difícil mas é bem legal. Mas agora vou falar sobre as regras: não ir embora, não roubar, não pode, não ficar por longe, não falar onde seu amiguinho está, vai encontrar do time que você vai e contar do primeiro. Você pode brincar com a sua família. Eu falo para todo mundo: essa foi a minha brincadeira, se você quiser brincar, muito obrigada por ler isso tudo. Fim.",
+    "trechoDestaque": "Essa foi a minha brincadeira, se você quiser brincar, muito obrigada por ler isso tudo.",
+    "analisePedagogica": "Emanuelly demonstra grande entusiasmo e envolvimento ao escrever um texto longo sobre sua brincadeira favorita, interagindo diretamente com o leitor e explicando regras e sentimentos. Embora o texto se aproxime mais da descrição de regras do que da sequência temporal de um episódio datado e localizado, sua coerência temática e o fechamento afetivo evidenciam boa compreensão da proposta.",
+    "pontosFortes": [
+      "Manutenção clara do tema do início ao fim, com introdução, desenvolvimento e encerramento cordial ao leitor.",
+      "Expressão sincera de preferência, alegria e envolvimento afetivo com amigos e família.",
+      "Organização cuidadosa das regras da brincadeira em formato de lista."
+    ],
+    "sugestaoIntervencao": [
+      "Propor que conte um dia específico em que brincou de pique-esconde (onde estava, quando aconteceu e o que ocorreu do começo ao fim da partida).",
+      "Apoiar a revisão ortográfica com foco em trocas de consoantes surdas/sonoras (como p/b, f/v, c/g) e marcação de nasalidade."
+    ],
+    "imageUrls": [
+      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/4a/emanuelly-aparecida-mendes-da-silva-p1.jpg"
+    ],
+    "temaRelato": "Pega-pega / Esconde-esconde"
   },
   {
     "id": "4a-10-felipe-mota-abreu",
@@ -1397,20 +1543,37 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "professora": "Prof.ª Priscila",
     "ano": 4,
     "nomeCompleto": "FELIPE MOTA ABREU",
-    "status": "pendente_digitalizacao",
-    "pdfUrl": null,
-    "paginas": 0,
-    "nivel": null,
-    "conceitoNivel": null,
-    "pontuacaoRubrica": null,
-    "criteriosAtendidos": null,
+    "status": "avaliado",
+    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/4a/felipe-mota-abreu.pdf",
+    "paginas": 1,
+    "nivel": 5,
+    "conceitoNivel": "Domínio do gênero e expressividade",
+    "pontuacaoRubrica": 95,
+    "criteriosAtendidos": {
+      "r1_brincadeira": true,
+      "r2_onde_quando": true,
+      "r3_quem": true,
+      "r4_sequencia": true,
+      "r5_sentimentos": true,
+      "r6_desfecho": true
+    },
     "solucoesSugeridas": [],
-    "transcricaoAproximada": null,
-    "trechoDestaque": null,
-    "analisePedagogica": null,
-    "pontosFortes": [],
-    "sugestaoIntervencao": [],
-    "imageUrls": []
+    "transcricaoAproximada": "Na quinta eu e meus amigos estávamos brincando de Pega Pega No almoço, então logo depois fomos Para Recreação A Recreação era do lado da quadra uma área que tem uma rampa. Logo depois de varias partidas de pega pega nós decidimos jogar futebol então fomos procurar a Professora de Educação Física. Quando encontramos ela, nós pedimos a bola, e ela deu, então fomos correndo para jogar bola, e eu fiz um gol. Eu comemorei tanto que eu fiquei roco. Na aula de inglês [fizemos/jogamos] uma votação de matar ai eu olhei [o meu papel...] [trecho muito claro/sobreposto pela impressão do verso] [...] fala cidade [dorme...] tinha o papel pode ter um assassino tem anjo e varios inocentes fala cidade dorme [...] e fala mentira e [...] matar ai ele aponta para a pessoa então você [chama o anjo ou] ele aponta então você fala cidade acorda então você fala quem morreu e então acabou o dia e eu fui embora.",
+    "trechoDestaque": "Quando encontramos ela, nós pedimos a bola, e ela deu, então fomos correndo para jogar bola, e eu fiz um gol. Eu comemorei tanto que eu fiquei roco.",
+    "analisePedagogica": "Felipe elaborou um relato dinâmico e muito bem estruturado em parágrafos, narrando em sequência diferentes brincadeiras vividas na escola ao longo de uma quinta-feira (pega-pega, futebol e Cidade Dorme). Sua narrativa combina ações objetivas, descrição espacial da área de recreação e emoção vibrante ao comemorar o gol. Mesmo com trechos de lápis bem clarinho na segunda metade da folha, percebe-se domínio claro do gênero.",
+    "pontosFortes": [
+      "Organização do texto em parágrafos acompanhando a transição entre os momentos do dia.",
+      "Uso adequado de marcadores temporais ('Na quinta', 'logo depois', 'Quando encontramos') e detalhamento das regras do jogo final.",
+      "Expressão viva de emoção no relato do gol comemorado."
+    ],
+    "sugestaoIntervencao": [
+      "Na parte final sobre o jogo 'Cidade Dorme', exercitar o uso de pontuação (vírgulas e pontos finais) para evitar a repetição de 'então' e 'aí'.",
+      "Incentivar o traçado mais firme do lápis para facilitar a leitura das produções."
+    ],
+    "imageUrls": [
+      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/4a/felipe-mota-abreu-p1.jpg"
+    ],
+    "temaRelato": "Futebol / Queimada / Esportes"
   },
   {
     "id": "4a-11-hellena-de-souza-oliveira",
@@ -1419,20 +1582,35 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "professora": "Prof.ª Priscila",
     "ano": 4,
     "nomeCompleto": "HELLENA DE SOUZA OLIVEIRA",
-    "status": "pendente_digitalizacao",
-    "pdfUrl": null,
-    "paginas": 0,
-    "nivel": null,
-    "conceitoNivel": null,
-    "pontuacaoRubrica": null,
-    "criteriosAtendidos": null,
+    "status": "avaliado",
+    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/4a/hellena-de-souza-oliveira.pdf",
+    "paginas": 1,
+    "nivel": 5,
+    "conceitoNivel": "Domínio do gênero e expressividade",
+    "pontuacaoRubrica": 95,
+    "criteriosAtendidos": {
+      "r1_brincadeira": true,
+      "r2_onde_quando": true,
+      "r3_quem": true,
+      "r4_sequencia": true,
+      "r5_sentimentos": true,
+      "r6_desfecho": true
+    },
     "solucoesSugeridas": [],
-    "transcricaoAproximada": null,
-    "trechoDestaque": null,
-    "analisePedagogica": null,
-    "pontosFortes": [],
-    "sugestaoIntervencao": [],
-    "imageUrls": []
+    "transcricaoAproximada": "BRINCADEIRA, CONTATO, E PASSEIO! Um dia eu estava na perua, voltando para casa da escola, até que eu tive a ideia de brincar da brincadeira contato, as minhas duas amigas mesmas que estavam perto toparam, e essa brincadeira ficou marcada na minha vida porque teve muitas risadas e piadas divertidas e outras coisas legais. Ah, e além disso isso foi numa sexta-feira, e de sexta no transporte enquanto a gente brincava a tia e o tio do transporte davam balinha e pirulito. E nesse dia teve passeio para o Parque do Carmo, foi super hiper mega divertido e nós fizemos piquenique, escorregão, brincadeiras e gincanas. E desafios com limão.",
+    "trechoDestaque": "essa brincadeira ficou marcada na minha vida porque teve muitas risadas e piadas divertidas",
+    "analisePedagogica": "Hellena demonstra grande domínio do gênero e sensibilidade ao relatar por que a brincadeira na volta da escola ficou marcada em sua memória, articulando também o contexto da sexta-feira e do passeio ao Parque do Carmo. O texto conta com título sugestivo, parágrafos organizados, voz autoral cativante e expressão intensa dos sentimentos vividos com as amigas. A leitura é fluida, afetuosa e bem estruturada.",
+    "pontosFortes": [
+      "Excelente expressividade afetiva e justificativa clara do que tornou a experiência marcante.",
+      "Uso adequado de título, paragrafação e pontuação para organizar os momentos do relato."
+    ],
+    "sugestaoIntervencao": [
+      "Sugerir o acréscimo de uma frase final de encerramento sobre a volta do passeio para arredondar ainda mais o desfecho do último parágrafo."
+    ],
+    "imageUrls": [
+      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/4a/hellena-de-souza-oliveira-p1.jpg"
+    ],
+    "temaRelato": "Brincadeiras com amigos na escola ou rua"
   },
   {
     "id": "4a-12-heloisa-moreira-da-costa",
@@ -1441,20 +1619,37 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "professora": "Prof.ª Priscila",
     "ano": 4,
     "nomeCompleto": "HELOÍSA MOREIRA DA COSTA",
-    "status": "pendente_digitalizacao",
-    "pdfUrl": null,
-    "paginas": 0,
-    "nivel": null,
-    "conceitoNivel": null,
-    "pontuacaoRubrica": null,
-    "criteriosAtendidos": null,
+    "status": "avaliado",
+    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/4a/heloisa-moreira-da-costa.pdf",
+    "paginas": 1,
+    "nivel": 5,
+    "conceitoNivel": "Domínio do gênero e expressividade",
+    "pontuacaoRubrica": 96,
+    "criteriosAtendidos": {
+      "r1_brincadeira": true,
+      "r2_onde_quando": true,
+      "r3_quem": true,
+      "r4_sequencia": true,
+      "r5_sentimentos": true,
+      "r6_desfecho": true
+    },
     "solucoesSugeridas": [],
-    "transcricaoAproximada": null,
-    "trechoDestaque": null,
-    "analisePedagogica": null,
-    "pontosFortes": [],
-    "sugestaoIntervencao": [],
-    "imageUrls": []
+    "transcricaoAproximada": "Eu e minha família estávamos em casa jantando, depois que terminamos de jantar a minha irmã pegou um saquinho de molho japonês e falou: - Vamos brincar de esconder o saquinho! E minha família aceitou. Aí começamos a brincar, primeiro a minha irmã, depois eu, meu pai e minha mãe e foi muito divertido. Depois assistimos uma série em família, escovamos os dentes, assistimos mais um pouco e nossos pais contaram histórias pra gente e nossos pais deram boa noite e eu e minha irmã dormimos tranquilamente.",
+    "trechoDestaque": "A minha irmã pegou um saquinho de molho japonês e falou: - Vamos brincar de esconder o saquinho! E minha família aceitou.",
+    "analisePedagogica": "Heloísa produz um relato pessoal encantador e completo sobre uma brincadeira espontânea em família após o jantar. A inserção do discurso direto com travessão, a progressão temporal precisa e o desfecho tranquilo revelam excelente domínio do gênero e sensibilidade narrativa.",
+    "pontosFortes": [
+      "Uso acertado do discurso direto com dois-pontos e travessão para introduzir a fala da irmã.",
+      "Sequência cronológica muito clara com todos os elementos da rubrica contemplados.",
+      "Expressividade acolhedora ao descrever a diversão coletiva e a tranquilidade ao final da noite."
+    ],
+    "sugestaoIntervencao": [
+      "Trabalhar a divisão em parágrafos e o uso de pontos finais para evitar períodos muito extensos ligados por 'aí' e 'depois'.",
+      "Revisar pontualmente a concordância verbal ('nossos pais deram boa noite', 'dormimos tranquilamente')."
+    ],
+    "imageUrls": [
+      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/4a/heloisa-moreira-da-costa-p1.jpg"
+    ],
+    "temaRelato": "Pega-pega / Esconde-esconde"
   },
   {
     "id": "4a-13-henrique-de-messas-ramos",
@@ -1463,20 +1658,37 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "professora": "Prof.ª Priscila",
     "ano": 4,
     "nomeCompleto": "HENRIQUE DE MESSAS RAMOS",
-    "status": "pendente_digitalizacao",
-    "pdfUrl": null,
-    "paginas": 0,
-    "nivel": null,
-    "conceitoNivel": null,
-    "pontuacaoRubrica": null,
-    "criteriosAtendidos": null,
+    "status": "avaliado",
+    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/4a/henrique-de-messas-ramos.pdf",
+    "paginas": 1,
+    "nivel": 4,
+    "conceitoNivel": "Boa compreensão e coerência",
+    "pontuacaoRubrica": 89,
+    "criteriosAtendidos": {
+      "r1_brincadeira": true,
+      "r2_onde_quando": true,
+      "r3_quem": true,
+      "r4_sequencia": true,
+      "r5_sentimentos": false,
+      "r6_desfecho": true
+    },
     "solucoesSugeridas": [],
-    "transcricaoAproximada": null,
-    "trechoDestaque": null,
-    "analisePedagogica": null,
-    "pontosFortes": [],
-    "sugestaoIntervencao": [],
-    "imageUrls": []
+    "transcricaoAproximada": "No primeiro ano eu fui no aniversario do meu amigo Isaque e foi no condominio dele e depois agente e mais um monte de amigos fazer gincana de segurar o ovo com uma colher na boca e tinha premios uma mola de brinquedo um copo e isso e eu não ganhei nenhuma gincana mais meu irmão também não e eu brinquei de pega-pega e eu também levei uma carta pokemon e no fim do dia eu foi embora pra casa",
+    "trechoDestaque": "agente e mais um monte de amigos fazer gincana de segurar o ovo com uma colher na boca e tinha premios uma mola de brinquedo um copo",
+    "analisePedagogica": "Henrique recorda com nitidez e coerência uma festa de aniversário vivida no 1º ano, detalhando as brincadeiras (gincana do ovo na colher, pega-pega e carta Pokémon), os participantes e os prêmios em disputa. O texto tem boa sequência cronológica e fechamento claro ao voltar para casa. Apenas faltou explicitar como ele se sentiu durante a festa ou ao não ganhar os prêmios da gincana.",
+    "pontosFortes": [
+      "Ótima memória temporal e espacial, situando a experiência no 1º ano e no condomínio do amigo.",
+      "Detalhamento concreto das brincadeiras e dos prêmios da gincana.",
+      "Narrativa em primeira pessoa coerente e de fácil compreensão."
+    ],
+    "sugestaoIntervencao": [
+      "Estimular o estudante a incluir como se sentiu nas situações narradas (por exemplo, se achou divertido mesmo sem ganhar o prêmio).",
+      "Trabalhar a concordância verbal ('nós fizemos', 'eu fui') e o uso da pontuação para diminuir a sequência contínua de 'e'."
+    ],
+    "imageUrls": [
+      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/4a/henrique-de-messas-ramos-p1.jpg"
+    ],
+    "temaRelato": "Passeio / Viagem / Aniversário"
   },
   {
     "id": "4a-14-isabelle-saori-borges-perregil",
@@ -1485,20 +1697,37 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "professora": "Prof.ª Priscila",
     "ano": 4,
     "nomeCompleto": "ISABELLE SAORI BORGES PERREGIL",
-    "status": "pendente_digitalizacao",
-    "pdfUrl": null,
-    "paginas": 0,
-    "nivel": null,
-    "conceitoNivel": null,
-    "pontuacaoRubrica": null,
-    "criteriosAtendidos": null,
+    "status": "avaliado",
+    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/4a/isabelle-saori-borges-perregil.pdf",
+    "paginas": 1,
+    "nivel": 4,
+    "conceitoNivel": "Boa compreensão e coerência",
+    "pontuacaoRubrica": 86,
+    "criteriosAtendidos": {
+      "r1_brincadeira": true,
+      "r2_onde_quando": true,
+      "r3_quem": true,
+      "r4_sequencia": true,
+      "r5_sentimentos": true,
+      "r6_desfecho": true
+    },
     "solucoesSugeridas": [],
-    "transcricaoAproximada": null,
-    "trechoDestaque": null,
-    "analisePedagogica": null,
-    "pontosFortes": [],
-    "sugestaoIntervencao": [],
-    "imageUrls": []
+    "transcricaoAproximada": "uno eu estava jogando na minha casa com meus primos. duranti o jogo comesamos a falar piadas e dar risada, me senti acolida felis e animada acabamo de jogar e acabou com a gente comendo pão de queijo.\nfim",
+    "trechoDestaque": "duranti o jogo comesamos a falar piadas e dar risada, me senti acolida felis e animada acabamo de jogar e acabou com a gente comendo pão de queijo.",
+    "analisePedagogica": "Isabelle escreveu um relato curto, porém muito acolhedor e bem estruturado, trazendo todos os elementos do gênero em poucas linhas: o jogo (Uno), o local, os primos, o clima descontraído de piadas e risadas, os sentimentos vivenciados ('acolhida, feliz e animada') e um desfecho afetivo com pão de queijo. A escrita cursiva é bonita e legível, podendo ser expandida em produções futuras com mais detalhes sobre a partida.",
+    "pontosFortes": [
+      "Excelente expressão de sentimentos ('acolhida, feliz e animada'), demonstrando vocabulário sensível.",
+      "Unidade temática e coerência entre começo, desenvolvimento e desfecho.",
+      "Uso adequado de pontuação básica e boa legibilidade da letra cursiva."
+    ],
+    "sugestaoIntervencao": [
+      "Incentivar a ampliação do relato com um pouco mais de detalhes sobre o jogo em si (quem ganhou, momentos engraçados das piadas).",
+      "Revisar pequenas trocas ortográficas ('durante', 'começamos', 'acolhida', 'feliz', 'acabamos')."
+    ],
+    "imageUrls": [
+      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/4a/isabelle-saori-borges-perregil-p1.jpg"
+    ],
+    "temaRelato": "Jogos eletrônicos / Tabuleiro"
   },
   {
     "id": "4a-15-isaque-araujo-de-oliveira",
@@ -1507,20 +1736,37 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "professora": "Prof.ª Priscila",
     "ano": 4,
     "nomeCompleto": "ISAQUE ARAUJO DE OLIVEIRA",
-    "status": "pendente_digitalizacao",
-    "pdfUrl": null,
-    "paginas": 0,
-    "nivel": null,
-    "conceitoNivel": null,
-    "pontuacaoRubrica": null,
-    "criteriosAtendidos": null,
+    "status": "avaliado",
+    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/4a/isaque-araujo-de-oliveira.pdf",
+    "paginas": 1,
+    "nivel": 5,
+    "conceitoNivel": "Domínio do gênero e expressividade",
+    "pontuacaoRubrica": 97,
+    "criteriosAtendidos": {
+      "r1_brincadeira": true,
+      "r2_onde_quando": true,
+      "r3_quem": true,
+      "r4_sequencia": true,
+      "r5_sentimentos": true,
+      "r6_desfecho": true
+    },
     "solucoesSugeridas": [],
-    "transcricaoAproximada": null,
-    "trechoDestaque": null,
-    "analisePedagogica": null,
-    "pontosFortes": [],
-    "sugestaoIntervencao": [],
-    "imageUrls": []
+    "transcricaoAproximada": "dia: 15/11/2026,\nDomingo Passado Fui Na Casa do meu melhor Amigo, Depois que eu cheguei na Casa dele eu e meu Amigo Comemos \"Nugurts\" e fomos na Picina Por umas 1 Hora e depois fomos jogar bola Por umas 1 Hora e 30 minutos e fomos de novo e deu umas Três vezes Apos isso tudo nós comemos lasanha que o Pai dele Preparou, enchi A Pança e fomos jogar Video game Para fazer a digestão da laza Para digestão. Nós descemos Para A quadra no meio do dia, no final do dia minha mãe chegou e me Buscou, e foi o fim. Cheguei muito cansado, mais eu me senti muito grato de ter ido lá.\nFim.",
+    "trechoDestaque": "Cheguei muito cansado, mais eu me senti muito grato de ter ido lá.",
+    "analisePedagogica": "Isaque produziu um relato pessoal excelente, repleto de ritmo, humor espontâneo ('enchi a pança', jogar videogame para fazer a digestão) e noção precisa de duração e sequência temporal. A narrativa integra perfeitamente as várias atividades do dia — piscina, futebol, videogame e quadra — culminando em um desfecho tocante em que expressa gratidão pela experiência vivida com o amigo.",
+    "pontosFortes": [
+      "Construção temporal exemplar, com indicação de data, duração aproximada das atividades e passagem do dia.",
+      "Voz autoral marcante, bem-humorada e sensível, fechando com sentimento de gratidão.",
+      "Presença consistente de pontuação e uso intencional de aspas."
+    ],
+    "sugestaoIntervencao": [
+      "Trabalhar a divisão em parágrafos para dar ainda mais respiro visual às diferentes etapas do dia.",
+      "Revisar pontualmente o uso de maiúsculas no meio das frases e a grafia de 'nuggets', 'piscina', 'lasanha' e 'mas'."
+    ],
+    "imageUrls": [
+      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/4a/isaque-araujo-de-oliveira-p1.jpg"
+    ],
+    "temaRelato": "Futebol / Queimada / Esportes"
   },
   {
     "id": "4a-16-lavinia-oliveira-de-farias",
@@ -1529,20 +1775,35 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "professora": "Prof.ª Priscila",
     "ano": 4,
     "nomeCompleto": "LAVÍNIA OLIVEIRA DE FARIAS",
-    "status": "pendente_digitalizacao",
-    "pdfUrl": null,
-    "paginas": 0,
-    "nivel": null,
-    "conceitoNivel": null,
-    "pontuacaoRubrica": null,
-    "criteriosAtendidos": null,
+    "status": "avaliado",
+    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/4a/lavinia-oliveira-de-farias.pdf",
+    "paginas": 1,
+    "nivel": 5,
+    "conceitoNivel": "Domínio do gênero e expressividade",
+    "pontuacaoRubrica": 95,
+    "criteriosAtendidos": {
+      "r1_brincadeira": true,
+      "r2_onde_quando": true,
+      "r3_quem": true,
+      "r4_sequencia": true,
+      "r5_sentimentos": true,
+      "r6_desfecho": true
+    },
     "solucoesSugeridas": [],
-    "transcricaoAproximada": null,
-    "trechoDestaque": null,
-    "analisePedagogica": null,
-    "pontosFortes": [],
-    "sugestaoIntervencao": [],
-    "imageUrls": []
+    "transcricaoAproximada": "Tema: Projeto dia da copa 2026 / na escola. Bom o jogo era da África do Sul e México e aí a professora Priscila desligou a luz e juntamos as mesas por fileiras e eu fiquei do lado da Thauany e aí a gente ficou feliz. Eu torci pra África do Sul e a Thauany pro México, e aí a pro ligou a TV e aí nós assistimos o comecinho, e aí fomos pro lanche da tarde e lá as meninas do 3º ano estavam maquiando as pessoas da escola com tema do Brasil, e aí depois do lanche a gente voltou pra sala e aí a gente assistiu só o começo do jogo, e depois fomos dançar a música 'a seleção chegou', aí fomos embora pra casa e na perua tinha gente assistindo jogo e aí quem ganhou? MÉXICO.",
+    "trechoDestaque": "eu fiquei do lado da Thauany e aí a gente ficou feliz. Eu torci pra África do Sul e a Thauany pro México (...) e aí quem ganhou? MÉXICO.",
+    "analisePedagogica": "Lavínia escreve um relato envolvente e cheio de vida sobre a atividade escolar do Dia da Copa, articulando com naturalidade quem estava presente, o espaço da escola, os momentos do evento e o sentimento de alegria compartilhado com a amiga. A sequência de acontecimentos é clara e culmina com um recurso expressivo muito criativo na pergunta final em caixa alta para revelar o vencedor. A leitura flui muito bem e revela forte senso de narrativa.",
+    "pontosFortes": [
+      "Narrativa viva, com ótima interação com o leitor no desfecho ('e aí quem ganhou? MÉXICO').",
+      "Presença completa dos elementos do relato, incluindo participantes, momentos da rotina escolar e sentimentos."
+    ],
+    "sugestaoIntervencao": [
+      "Praticar a segmentação em frases menores e parágrafos, substituindo alguns 'e aí' por pontos finais e novos marcadores de tempo."
+    ],
+    "imageUrls": [
+      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/4a/lavinia-oliveira-de-farias-p1.jpg"
+    ],
+    "temaRelato": "Brincadeiras com amigos na escola ou rua"
   },
   {
     "id": "4a-17-leo-silva-sena",
@@ -1551,20 +1812,37 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "professora": "Prof.ª Priscila",
     "ano": 4,
     "nomeCompleto": "LEO SILVA SENA",
-    "status": "pendente_digitalizacao",
-    "pdfUrl": null,
-    "paginas": 0,
-    "nivel": null,
-    "conceitoNivel": null,
-    "pontuacaoRubrica": null,
-    "criteriosAtendidos": null,
+    "status": "avaliado",
+    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/4a/leo-silva-sena.pdf",
+    "paginas": 1,
+    "nivel": 4,
+    "conceitoNivel": "Boa compreensão e coerência",
+    "pontuacaoRubrica": 86,
+    "criteriosAtendidos": {
+      "r1_brincadeira": true,
+      "r2_onde_quando": true,
+      "r3_quem": true,
+      "r4_sequencia": true,
+      "r5_sentimentos": true,
+      "r6_desfecho": true
+    },
     "solucoesSugeridas": [],
-    "transcricaoAproximada": null,
-    "trechoDestaque": null,
-    "analisePedagogica": null,
-    "pontosFortes": [],
-    "sugestaoIntervencao": [],
-    "imageUrls": []
+    "transcricaoAproximada": "A brincadeira que mais gosto é pique-esconde, porque eu brinco com a minha prima. Eu tenho costume de me esconder dentro de uma caixa de papelão, que minha vó me deu. Quando minha prima me encontrava eu saía correndo para bater na parede para vencer o jogo, e quando é minha prima para esconder ela se esconde onde é meu lugar de esconder, pois é fácil e eu posso achar ela em todo lugar, mas ela se esconde em lugar fácil e difícil para brincar, mas é o meu lugar melhor para se divertir na minha vó, sempre brincando com a minha família, brincadeira de criança. - Meu dia favorito com minha prima.",
+    "trechoDestaque": "Eu tenho costume de me esconder dentro de uma caixa de papelão, que minha vó me deu.",
+    "analisePedagogica": "Leo relata com muito carinho suas brincadeiras de pique-esconde com a prima e a família na casa da avó, trazendo um detalhe encantador sobre a caixa de papelão. O texto apresenta boa coerência, explicação clara da dinâmica da brincadeira e manifestação explícita de afeto e diversão, faltando apenas situar um episódio específico em um momento definido.",
+    "pontosFortes": [
+      "Detalhamento afetivo e concreto da brincadeira e do esconderijo favorito.",
+      "Explicação compreensível da sequência de ações entre quem procura e quem se esconde.",
+      "Fechamento expressivo valorizando a convivência familiar ('meu dia favorito com minha prima')."
+    ],
+    "sugestaoIntervencao": [
+      "Incentivar a localização temporal do episódio ('em um sábado à tarde') e o uso de pontuação para separar as ideias longas.",
+      "Apoiar a grafia padrão de palavras como 'pique-esconde', 'esconde', 'difícil' e 'brincadeira'."
+    ],
+    "imageUrls": [
+      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/4a/leo-silva-sena-p1.jpg"
+    ],
+    "temaRelato": "Pega-pega / Esconde-esconde"
   },
   {
     "id": "4a-18-luiz-felype-nascimento-da-silva",
@@ -1573,20 +1851,37 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "professora": "Prof.ª Priscila",
     "ano": 4,
     "nomeCompleto": "LUIZ FELYPE NASCIMENTO DA SILVA",
-    "status": "pendente_digitalizacao",
-    "pdfUrl": null,
-    "paginas": 0,
-    "nivel": null,
-    "conceitoNivel": null,
-    "pontuacaoRubrica": null,
-    "criteriosAtendidos": null,
+    "status": "avaliado",
+    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/4a/luiz-felype-nascimento-da-silva.pdf",
+    "paginas": 1,
+    "nivel": 5,
+    "conceitoNivel": "Domínio do gênero e expressividade",
+    "pontuacaoRubrica": 95,
+    "criteriosAtendidos": {
+      "r1_brincadeira": true,
+      "r2_onde_quando": true,
+      "r3_quem": true,
+      "r4_sequencia": true,
+      "r5_sentimentos": true,
+      "r6_desfecho": true
+    },
     "solucoesSugeridas": [],
-    "transcricaoAproximada": null,
-    "trechoDestaque": null,
-    "analisePedagogica": null,
-    "pontosFortes": [],
-    "sugestaoIntervencao": [],
-    "imageUrls": []
+    "transcricaoAproximada": "Há um meses atras eu tinha ido no parque porque ia acontece um evento e lá eu ví um amigo meu aí eu fui vê como que ele tava aí logo em seguida a gente foi brinca de caros aí a gente foi comer ele comeu um milho e eu uma batata frita e depois vomos brinca de novo e logo em seguida vomos descansar porque agente estava muito cansado aí chegou a tarde agente comou varios hamburgees e a gente ficou conversando muito junto com as nossas mães e depois nós brincamos de pega-pega e chegou a noite e eu fui para minha casa e a ele pra casa dele mais eu fui para casa felismente.",
+    "trechoDestaque": "a gente ficou conversando muito junto com as nossas mães e depois nós brincamos de pega-pega e chegou a noite e eu fui para minha casa... mais eu fui para casa felismente.",
+    "analisePedagogica": "Luiz apresenta um relato pessoal completo e muito coerente sobre um dia de brincadeiras no parque com um amigo e suas mães. A narrativa avança de forma bem marcada no tempo (chegada, manhã/tarde, noite) até um desfecho afetivo que evidencia sua alegria. O uso de parágrafo único e marcas de oralidade ('aí') não prejudica a compreensão nem o cumprimento pleno da proposta.",
+    "pontosFortes": [
+      "Excelente sequência temporal cobrindo todo o período no parque até a volta para casa.",
+      "Presença equilibrada de todos os elementos do relato: brincadeiras, refeições, participantes, cansaço e satisfação final.",
+      "Escrita legível e com boa segmentação das palavras."
+    ],
+    "sugestaoIntervencao": [
+      "Estimular a substituição gradual de conectivos repetidos ('aí', 'e') por pontos finais e novos parágrafos entre os períodos do dia.",
+      "Revisar a grafia de termos como 'carros', 'fomos', 'comeu', 'mas' e 'felizmente'."
+    ],
+    "imageUrls": [
+      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/4a/luiz-felype-nascimento-da-silva-p1.jpg"
+    ],
+    "temaRelato": "Brincadeiras com amigos na escola ou rua"
   },
   {
     "id": "4a-19-manuela-moreira-limeira",
@@ -1595,20 +1890,37 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "professora": "Prof.ª Priscila",
     "ano": 4,
     "nomeCompleto": "MANUELA MOREIRA LIMEIRA",
-    "status": "pendente_digitalizacao",
-    "pdfUrl": null,
-    "paginas": 0,
-    "nivel": null,
-    "conceitoNivel": null,
-    "pontuacaoRubrica": null,
-    "criteriosAtendidos": null,
+    "status": "avaliado",
+    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/4a/manuela-moreira-limeira.pdf",
+    "paginas": 1,
+    "nivel": 5,
+    "conceitoNivel": "Domínio do gênero e expressividade",
+    "pontuacaoRubrica": 98,
+    "criteriosAtendidos": {
+      "r1_brincadeira": true,
+      "r2_onde_quando": true,
+      "r3_quem": true,
+      "r4_sequencia": true,
+      "r5_sentimentos": true,
+      "r6_desfecho": true
+    },
     "solucoesSugeridas": [],
-    "transcricaoAproximada": null,
-    "trechoDestaque": null,
-    "analisePedagogica": null,
-    "pontosFortes": [],
-    "sugestaoIntervencao": [],
-    "imageUrls": []
+    "transcricaoAproximada": "O dia incrível começou no dia 15 de julho de 2026, foi o dia de meu aniversário, foi em Belém do Pará. Eu estava de férias em viagem em Belém. Começou que no começo do dia fui num restaurante, eu comi arroz e frango. Logo em seguida fui comer o clássico açaí do Pará. Aí eu e minha família voltamos para casa que estávamos alugados. Depois comecei a me arrumar, usei um vestido branco com coração rosa e um tênis rosa com branco. Eu estava com meu pai, minha mãe, minha avó e meu irmão. Fui para o local que era um bufê, eu comi pizza e ganhei muitos presentes, abri os presentes e logo em seguida fui brincar, depois cantei parabéns, comi bolo. Por fim brinquei no pula-pula e fui embora. Eu gostei muito, me diverti muito e saí triste porque acabou e feliz pelo dia, foi um dos melhores dias da minha vida.",
+    "trechoDestaque": "Saí triste porque acabou e feliz pelo dia, foi um dos melhores dias da minha vida.",
+    "analisePedagogica": "Manuela demonstra excelente domínio do gênero relato pessoal, conduzindo o leitor por todo o dia do seu aniversário em viagem com riqueza de detalhes sensoriais e afetivos. A organização temporal com conectivos variados e o parágrafo final reflexivo sobre seus sentimentos revelam grande expressividade e maturidade textual.",
+    "pontosFortes": [
+      "Uso muito eficiente de marcadores temporais ('no começo do dia', 'logo em seguida', 'depois', 'por fim').",
+      "Estruturação clara em parágrafos, separando a narrativa dos acontecimentos da reflexão final.",
+      "Expressividade marcante ao traduzir sentimentos mistos de alegria pela festa e saudade ao término."
+    ],
+    "sugestaoIntervencao": [
+      "Ajustar pontualmente a concordância e a grafia de termos como 'bufê' e 'a casa que tínhamos alugado'.",
+      "Explorar o uso de vírgulas em enumerações e pequenas pausas entre as ações."
+    ],
+    "imageUrls": [
+      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/4a/manuela-moreira-limeira-p1.jpg"
+    ],
+    "temaRelato": "Passeio / Viagem / Aniversário"
   },
   {
     "id": "4a-20-maria-clara-de-lima-venancio",
@@ -1617,20 +1929,37 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "professora": "Prof.ª Priscila",
     "ano": 4,
     "nomeCompleto": "MARIA CLARA DE LIMA VENÂNCIO",
-    "status": "pendente_digitalizacao",
-    "pdfUrl": null,
-    "paginas": 0,
-    "nivel": null,
-    "conceitoNivel": null,
-    "pontuacaoRubrica": null,
-    "criteriosAtendidos": null,
+    "status": "avaliado",
+    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/4a/maria-clara-de-lima-venancio.pdf",
+    "paginas": 1,
+    "nivel": 4,
+    "conceitoNivel": "Boa compreensão e coerência",
+    "pontuacaoRubrica": 90,
+    "criteriosAtendidos": {
+      "r1_brincadeira": true,
+      "r2_onde_quando": true,
+      "r3_quem": true,
+      "r4_sequencia": true,
+      "r5_sentimentos": false,
+      "r6_desfecho": true
+    },
     "solucoesSugeridas": [],
-    "transcricaoAproximada": null,
-    "trechoDestaque": null,
-    "analisePedagogica": null,
-    "pontosFortes": [],
-    "sugestaoIntervencao": [],
-    "imageUrls": []
+    "transcricaoAproximada": "Um dia no sábado dia 21 de novembro estava muito calor, aí eu e meu amigo Ryan ficamos brincando até suar. Quando chegou a noite choveu muito e nós fomos tomar banho de chuva. Aí eu olho pro lado e pra cima, eu vi uma casa alta e do lado um cano saindo muita água, então ficamos brincando lá. Aí o moço da casa viu nós brincando, então ele falou que era para nós ficar no meio do portão, aí ele jogou um galão de água em nós 2, aí nós pedimos mais e mais, aí ele jogou um balde e um outro galão de água e o resto de água da piscina em nós 2. Aí fomos brincar molhados e fomos embora. Fim.",
+    "trechoDestaque": "Aí ele jogou um galão de água em nós 2, aí nós pedimos mais e mais.",
+    "analisePedagogica": "Maria Clara conta com muita vivacidade e senso de aventura uma tarde e noite de brincadeira na chuva com seu amigo Ryan. O relato apresenta excelente contextualização temporal, sequência de ações bem encadeada e desfecho claro, podendo ficar ainda mais completo ao nomear explicitamente os sentimentos vividos na cena.",
+    "pontosFortes": [
+      "Contextualização precisa da data e das condições do tempo que motivaram a brincadeira.",
+      "Narrativa dinâmica em primeira pessoa com ótima progressão dos acontecimentos.",
+      "Desfecho objetivo e coerente com a situação narrada."
+    ],
+    "sugestaoIntervencao": [
+      "Estimular a explicitação dos sentimentos ('como me senti durante e depois do banho de chuva') além das ações.",
+      "Substituir gradualmente repetições de 'aí' por conectivos variados ('então', 'depois', 'em seguida') e inserir pontuação entre os períodos."
+    ],
+    "imageUrls": [
+      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/4a/maria-clara-de-lima-venancio-p1.jpg"
+    ],
+    "temaRelato": "Brincadeiras com amigos na escola ou rua"
   },
   {
     "id": "4a-21-maria-luiza-ferreira-perlin",
@@ -1639,20 +1968,37 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "professora": "Prof.ª Priscila",
     "ano": 4,
     "nomeCompleto": "MARIA LUIZA FERREIRA PERLIN",
-    "status": "pendente_digitalizacao",
-    "pdfUrl": null,
-    "paginas": 0,
-    "nivel": null,
-    "conceitoNivel": null,
-    "pontuacaoRubrica": null,
-    "criteriosAtendidos": null,
+    "status": "avaliado",
+    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/4a/maria-luiza-ferreira-perlin.pdf",
+    "paginas": 1,
+    "nivel": 4,
+    "conceitoNivel": "Boa compreensão e coerência",
+    "pontuacaoRubrica": 88,
+    "criteriosAtendidos": {
+      "r1_brincadeira": true,
+      "r2_onde_quando": true,
+      "r3_quem": true,
+      "r4_sequencia": true,
+      "r5_sentimentos": true,
+      "r6_desfecho": true
+    },
     "solucoesSugeridas": [],
-    "transcricaoAproximada": null,
-    "trechoDestaque": null,
-    "analisePedagogica": null,
-    "pontosFortes": [],
-    "sugestaoIntervencao": [],
-    "imageUrls": []
+    "transcricaoAproximada": "corre cotia\ncorre cotia é uma Brincadeira eu ja brinquei com minhas Primas no Parque durante a brincadeira tem um lanchinho. eu fiquei feliz e o dia terminou com varias outra Brincadeira eu amei esse dia foi muito legal No fim eu dormi na casa da Minha Prima",
+    "trechoDestaque": "eu fiquei feliz e o dia terminou com varias outra Brincadeira eu amei esse dia foi muito legal No fim eu dormi na casa da Minha Prima",
+    "analisePedagogica": "Maria Luiza produziu um relato breve, porém muito claro, coerente e completo em seus elementos essenciais: identifica a brincadeira, o local, as primas participantes, a pausa para o lanchinho, os sentimentos positivos e o desfecho na casa da prima. A letra cursiva é bem cuidada e de fácil leitura. Por ser um texto bem conciso, há espaço para ampliar o detalhamento de como a brincadeira aconteceu.",
+    "pontosFortes": [
+      "Presença de todos os elementos solicitados no roteiro de forma objetiva e afetiva.",
+      "Uso de letra cursiva organizada e legível, com título pertinente.",
+      "Desfecho bem marcado ('No fim eu dormi na casa da minha prima')."
+    ],
+    "sugestaoIntervencao": [
+      "Convidar a estudante a expandir a narrativa contando detalhes de uma partida de 'corre cotia' (quem correu atrás de quem, o que lancharam, como se divertiram).",
+      "Reforçar o uso de maiúsculas apenas em início de frase e nomes próprios, além da pontuação entre as frases."
+    ],
+    "imageUrls": [
+      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/4a/maria-luiza-ferreira-perlin-p1.jpg"
+    ],
+    "temaRelato": "Brincadeiras com amigos na escola ou rua"
   },
   {
     "id": "4a-22-marina-pereira-da-silva",
@@ -1661,20 +2007,37 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "professora": "Prof.ª Priscila",
     "ano": 4,
     "nomeCompleto": "MARINA PEREIRA DA SILVA",
-    "status": "pendente_digitalizacao",
-    "pdfUrl": null,
-    "paginas": 0,
-    "nivel": null,
-    "conceitoNivel": null,
-    "pontuacaoRubrica": null,
-    "criteriosAtendidos": null,
+    "status": "avaliado",
+    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/4a/marina-pereira-da-silva.pdf",
+    "paginas": 1,
+    "nivel": 4,
+    "conceitoNivel": "Boa compreensão e coerência",
+    "pontuacaoRubrica": 87,
+    "criteriosAtendidos": {
+      "r1_brincadeira": true,
+      "r2_onde_quando": true,
+      "r3_quem": true,
+      "r4_sequencia": false,
+      "r5_sentimentos": true,
+      "r6_desfecho": false
+    },
     "solucoesSugeridas": [],
-    "transcricaoAproximada": null,
-    "trechoDestaque": null,
-    "analisePedagogica": null,
-    "pontosFortes": [],
-    "sugestaoIntervencao": [],
-    "imageUrls": []
+    "transcricaoAproximada": "TEMA. SIMON DISSE.\nA brincadeira Simon disse é uma brincadeira muito legal eu brincava a 1 ano atras e continuo bricando, a gente tem que o bedeserr a pessoa que é o Simon. Bricava dia, tarde e noite ela era muito legal de brincar é muito facil de brinca, a gente sortíava uma pessoa. Todo mundo da sala bincava e ainda brinca todo mundo adora a brincadeira Simon disse e o desenho do Simon é muito legal para criança 2 a 10 a brincadeira foi inventada a travez do desenho e a diverção como ele fala de um geito carinhoso e divertido.",
+    "trechoDestaque": "Todo mundo da sala bincava e ainda brinca todo mundo adora a brincadeira Simon disse",
+    "analisePedagogica": "Marina escreve com entusiasmo e clareza sobre a brincadeira 'Simon disse', situando sua experiência na escola com os colegas de sala e destacando o quanto todos gostam da atividade. O texto é coerente e expressa bem a afetividade envolvida na brincadeira, embora assuma um tom mais descritivo sobre como o jogo funciona do que a narrativa de um episódio específico com começo, meio e desfecho.",
+    "pontosFortes": [
+      "Clareza ao apresentar a brincadeira, o espaço escolar ('todo mundo da sala') e o funcionamento básico do jogo.",
+      "Forte carga afetiva e apreciação positiva ao longo de todo o texto.",
+      "Boa legibilidade da escrita em caixa alta."
+    ],
+    "sugestaoIntervencao": [
+      "Propor que a estudante escolha um dia específico em que brincou de 'Simon disse' na sala para narrar o que aconteceu em sequência até o final da brincadeira.",
+      "Apoiar a revisão ortográfica de palavras como 'obedecer', 'brincava', 'através', 'diversão' e 'jeito'."
+    ],
+    "imageUrls": [
+      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/4a/marina-pereira-da-silva-p1.jpg"
+    ],
+    "temaRelato": "Brincadeiras com amigos na escola ou rua"
   },
   {
     "id": "4a-23-melyssa-victoria-dos-santos-lima",
@@ -1683,20 +2046,36 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "professora": "Prof.ª Priscila",
     "ano": 4,
     "nomeCompleto": "MELYSSA VICTÓRIA DOS SANTOS LIMA",
-    "status": "pendente_digitalizacao",
-    "pdfUrl": null,
-    "paginas": 0,
-    "nivel": null,
-    "conceitoNivel": null,
-    "pontuacaoRubrica": null,
-    "criteriosAtendidos": null,
+    "status": "avaliado",
+    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/4a/melyssa-victoria-dos-santos-lima.pdf",
+    "paginas": 1,
+    "nivel": 3,
+    "conceitoNivel": "Compreensão razoável em desenvolvimento",
+    "pontuacaoRubrica": 66,
+    "criteriosAtendidos": {
+      "r1_brincadeira": true,
+      "r2_onde_quando": true,
+      "r3_quem": true,
+      "r4_sequencia": false,
+      "r5_sentimentos": false,
+      "r6_desfecho": false
+    },
     "solucoesSugeridas": [],
-    "transcricaoAproximada": null,
-    "trechoDestaque": null,
-    "analisePedagogica": null,
-    "pontosFortes": [],
-    "sugestaoIntervencao": [],
-    "imageUrls": []
+    "transcricaoAproximada": "No parque aquático\nPrimeiro dia antes de ir pro parque aquático: Eu acordei muito [antes/ansiosa] para ir no parque aquático uma hora [para/minha] [mãe/manhã] [arrumar...] para o [...] com meu [...] uma [boa] casa.\nNo dia: No dia as [agora/horas] nossa casa na meu pai com amigo [tava na] minha Isaque [...]",
+    "trechoDestaque": "Primeiro dia antes de ir pro parque aquático: Eu acordei muito [antes/ansiosa] para ir no parque aquático",
+    "analisePedagogica": "Melyssa demonstra compreender a proposta do relato pessoal ao escolher uma ida ao parque aquático, dar título ao texto e organizar a escrita em dois momentos temporais ('Primeiro dia antes...' e 'No dia:'), mencionando o pai e o amigo Isaque. Contudo, o texto fica interrompido antes de desenvolver as brincadeiras no parque, os sentimentos e o desfecho, além de apresentar traçado muito claro e palavras de difícil decifração.",
+    "pontosFortes": [
+      "Escrita alfabética em letra cursiva com título adequado ao tema escolhido.",
+      "Tentativa intencional de organizar o texto em blocos temporais ('antes de ir' e 'no dia')."
+    ],
+    "sugestaoIntervencao": [
+      "Retomar oralmente com a estudante o que aconteceu no passeio ao parque aquático para ajudá-la a completar a sequência da história por escrito.",
+      "Praticar a escrita com pressão mais firme do lápis e apoio na revisão da segmentação e legibilidade das palavras."
+    ],
+    "imageUrls": [
+      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/4a/melyssa-victoria-dos-santos-lima-p1.jpg"
+    ],
+    "temaRelato": "Passeio / Viagem / Aniversário"
   },
   {
     "id": "4a-24-nicolle-bernardo-saffiotte",
@@ -1705,7 +2084,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "professora": "Prof.ª Priscila",
     "ano": 4,
     "nomeCompleto": "NICOLLE BERNARDO SAFFIOTTE",
-    "status": "pendente_digitalizacao",
+    "status": "ausente",
     "pdfUrl": null,
     "paginas": 0,
     "nivel": null,
@@ -1727,20 +2106,35 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "professora": "Prof.ª Priscila",
     "ano": 4,
     "nomeCompleto": "NOAH LUCAS VIANA LACERDA",
-    "status": "pendente_digitalizacao",
-    "pdfUrl": null,
-    "paginas": 0,
-    "nivel": null,
-    "conceitoNivel": null,
-    "pontuacaoRubrica": null,
-    "criteriosAtendidos": null,
+    "status": "avaliado",
+    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/4a/noah-lucas-viana-lacerda.pdf",
+    "paginas": 1,
+    "nivel": 5,
+    "conceitoNivel": "Domínio do gênero e expressividade",
+    "pontuacaoRubrica": 94,
+    "criteriosAtendidos": {
+      "r1_brincadeira": true,
+      "r2_onde_quando": true,
+      "r3_quem": true,
+      "r4_sequencia": true,
+      "r5_sentimentos": true,
+      "r6_desfecho": true
+    },
     "solucoesSugeridas": [],
-    "transcricaoAproximada": null,
-    "trechoDestaque": null,
-    "analisePedagogica": null,
-    "pontosFortes": [],
-    "sugestaoIntervencao": [],
-    "imageUrls": []
+    "transcricaoAproximada": "No domingo de setembro eu fui no Pop Haus [Por Haus] de Santo Amaro, tava eu e a minha mãe, a minha mãe me contou de última hora mas fomos. Nós pegamos o Uber e partimos, passamos em frente ao Parque Ibirapuera e vi estações de monotrilho e várias outras coisas e eu cheguei, era muito grande lá e eu fui me trocar. Eu fui no brinquedo mais alto, funcionava assim: dentro era coisa de cama elástica e fora era só coisa de parque aquático, o escorregador era muito grande, era verde e roxo e eu fui, depois fui no castelo que tinha desafios e depois fui no aquático, era maior do que eu pensava e conheci vários amigos e desci no maior escorregador e fui muito rápido e depois uma pausa e por fim fomos embora e passando por um monte de lugar inclusive na empresa do TikTok e foi isso.",
+    "trechoDestaque": "era maior do que eu pensava e conheci vários amigos e desci no maior escorregador e fui muito rápido",
+    "analisePedagogica": "Noah constrói um relato completo, dinâmico e cheio de entusiasmo sobre o passeio surpresa com a mãe, trazendo informações precisas do trajeto, da estrutura dos brinquedos e dos novos amigos que conheceu. Sua escrita em 1ª pessoa transmite claramente o encantamento e a surpresa diante do tamanho e da velocidade das atrações, fechando a narrativa com o retorno pelo caminho. É uma produção muito expressiva e envolvente.",
+    "pontosFortes": [
+      "Ótima capacidade descritiva do trajeto e do funcionamento dos brinquedos (cama elástica, escorregador e castelo).",
+      "Sequência narrativa completa do início surpresa até o encerramento do passeio."
+    ],
+    "sugestaoIntervencao": [
+      "Trabalhar o uso de vírgulas, pontos finais e divisão em parágrafos para dar pausas à leitura de um texto tão rico em detalhes."
+    ],
+    "imageUrls": [
+      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/4a/noah-lucas-viana-lacerda-p1.jpg"
+    ],
+    "temaRelato": "Passeio / Viagem / Aniversário"
   },
   {
     "id": "4a-26-pedro-francisco-morelli-delgado",
@@ -1749,7 +2143,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "professora": "Prof.ª Priscila",
     "ano": 4,
     "nomeCompleto": "PEDRO FRANCISCO MORELLI DELGADO",
-    "status": "pendente_digitalizacao",
+    "status": "ausente",
     "pdfUrl": null,
     "paginas": 0,
     "nivel": null,
@@ -1771,20 +2165,36 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "professora": "Prof.ª Priscila",
     "ano": 4,
     "nomeCompleto": "PEDRO HENRIQUE SOUZA DIAS",
-    "status": "pendente_digitalizacao",
-    "pdfUrl": null,
-    "paginas": 0,
-    "nivel": null,
-    "conceitoNivel": null,
-    "pontuacaoRubrica": null,
-    "criteriosAtendidos": null,
+    "status": "avaliado",
+    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/4a/pedro-henrique-souza-dias.pdf",
+    "paginas": 1,
+    "nivel": 3,
+    "conceitoNivel": "Compreensão razoável em desenvolvimento",
+    "pontuacaoRubrica": 74,
+    "criteriosAtendidos": {
+      "r1_brincadeira": true,
+      "r2_onde_quando": true,
+      "r3_quem": false,
+      "r4_sequencia": false,
+      "r5_sentimentos": false,
+      "r6_desfecho": false
+    },
     "solucoesSugeridas": [],
-    "transcricaoAproximada": null,
-    "trechoDestaque": null,
-    "analisePedagogica": null,
-    "pontosFortes": [],
-    "sugestaoIntervencao": [],
-    "imageUrls": []
+    "transcricaoAproximada": "UNO. Gosto do Uno. Bloqueio carta faz que próximo pessoa é bloqueada, reverse faz que a ordem muda, zero e o sete bate na mesa, quem for o último compra duas carta. Foi casa da vó.",
+    "trechoDestaque": "Gosto do Uno (...) foi casa da vó.",
+    "analisePedagogica": "Pedro Henrique demonstra clareza ao escolher o jogo favorito (Uno) e explicar com precisão como funcionam as cartas especiais, situando a experiência na casa da avó. O texto é compreensível e direto, com vocabulário adequado ao contexto do jogo. Como próximo passo, pode ampliar a escrita transformando a explicação das regras em uma narrativa sobre uma partida específica vivida com familiares.",
+    "pontosFortes": [
+      "Identifica claramente o jogo escolhido e o local onde ocorreu.",
+      "Explica com objetividade as regras de ação do baralho de Uno."
+    ],
+    "sugestaoIntervencao": [
+      "Incentivar o registro de quem participou da partida, o que aconteceu em sequência e como foi o final do jogo.",
+      "Estimular o uso de pontuação simples para separar as ideias sobre cada carta."
+    ],
+    "imageUrls": [
+      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/4a/pedro-henrique-souza-dias-p1.jpg"
+    ],
+    "temaRelato": "Jogos eletrônicos / Tabuleiro"
   },
   {
     "id": "4a-28-pedro-vitor-da-silva-de-fonte",
@@ -1793,20 +2203,37 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "professora": "Prof.ª Priscila",
     "ano": 4,
     "nomeCompleto": "PEDRO VITOR DA SILVA DE FONTE",
-    "status": "pendente_digitalizacao",
-    "pdfUrl": null,
-    "paginas": 0,
-    "nivel": null,
-    "conceitoNivel": null,
-    "pontuacaoRubrica": null,
-    "criteriosAtendidos": null,
+    "status": "avaliado",
+    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/4a/pedro-vitor-da-silva-de-fonte.pdf",
+    "paginas": 1,
+    "nivel": 5,
+    "conceitoNivel": "Domínio do gênero e expressividade",
+    "pontuacaoRubrica": 96,
+    "criteriosAtendidos": {
+      "r1_brincadeira": true,
+      "r2_onde_quando": true,
+      "r3_quem": true,
+      "r4_sequencia": true,
+      "r5_sentimentos": true,
+      "r6_desfecho": true
+    },
     "solucoesSugeridas": [],
-    "transcricaoAproximada": null,
-    "trechoDestaque": null,
-    "analisePedagogica": null,
-    "pontosFortes": [],
-    "sugestaoIntervencao": [],
-    "imageUrls": []
+    "transcricaoAproximada": "O dia que eu fui pro Ceará. Um dia eu fui para o Ceará. Estava eu, o meu pai, a minha mãe, o meu irmão mais velho, os meus tios, meu/minha primo(a), quase toda minha família. Lá tinha muita coisa daora, tinha até animal, ex: vaca, cabra, ovelha. A gente brincava de pega-pega, esconde-esconde, lá também tinha lenda e mais brincadeiras, a nossa bisavó contou algumas histórias que ela já ouviu da mãe dela e do vô. Eu e os meus primos empinamos pipa e nosso tio cortou um monte e a gente pegou um total de 5 pipas, três foi eu, um meu primo e um minha prima. Mais tarde a gente jogou junto FIFA e mais alguns jogos, por fim a minha vó fez torta de frango e carne e uma lasanha à bolonhesa e na sobremesa um bolo de cenoura com cobertura de chocolate, estava muito bom tudo. FIM",
+    "trechoDestaque": "A nossa bisavó contou algumas histórias que ela já ouviu da mãe dela e do vô.",
+    "analisePedagogica": "Pedro Vitor elabora um relato pessoal memorável e muito bem estruturado sobre sua viagem em família ao Ceará, integrando brincadeiras tradicionais, histórias da bisavó, jogos eletrônicos e momentos à mesa. Todos os elementos do gênero estão presentes com fluidez, sequência temporal clara e grande expressividade.",
+    "pontosFortes": [
+      "Narrativa envolvente com título, ambientação familiar rica e grande variedade de episódios.",
+      "Uso adequado de conectivos temporais ('mais tarde', 'por fim') para encadear as ações.",
+      "Valorização dos vínculos afetivos intergeracionais e expressão positiva da experiência ('tinha muita coisa daora', 'estava muito bom tudo')."
+    ],
+    "sugestaoIntervencao": [
+      "Organizar o texto em parágrafos para separar os diferentes momentos da viagem (brincadeiras, pipas, refeição final).",
+      "Refinar pontualmente grafias como 'a gente' (separado), 'lasanha à bolonhesa' e a concordância nominal."
+    ],
+    "imageUrls": [
+      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/4a/pedro-vitor-da-silva-de-fonte-p1.jpg"
+    ],
+    "temaRelato": "Passeio / Viagem / Aniversário"
   },
   {
     "id": "4a-29-ryan-miguel-marques-spaulonci",
@@ -1815,7 +2242,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "professora": "Prof.ª Priscila",
     "ano": 4,
     "nomeCompleto": "RYAN MIGUEL MARQUES SPAULONCI",
-    "status": "pendente_digitalizacao",
+    "status": "ausente",
     "pdfUrl": null,
     "paginas": 0,
     "nivel": null,
@@ -1837,20 +2264,37 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "professora": "Prof.ª Priscila",
     "ano": 4,
     "nomeCompleto": "SOFIA PEREIRA DA SILVA",
-    "status": "pendente_digitalizacao",
-    "pdfUrl": null,
-    "paginas": 0,
-    "nivel": null,
-    "conceitoNivel": null,
-    "pontuacaoRubrica": null,
-    "criteriosAtendidos": null,
+    "status": "avaliado",
+    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/4a/sofia-pereira-da-silva.pdf",
+    "paginas": 1,
+    "nivel": 5,
+    "conceitoNivel": "Domínio do gênero e expressividade",
+    "pontuacaoRubrica": 95,
+    "criteriosAtendidos": {
+      "r1_brincadeira": true,
+      "r2_onde_quando": true,
+      "r3_quem": true,
+      "r4_sequencia": true,
+      "r5_sentimentos": true,
+      "r6_desfecho": true
+    },
     "solucoesSugeridas": [],
-    "transcricaoAproximada": null,
-    "trechoDestaque": null,
-    "analisePedagogica": null,
-    "pontosFortes": [],
-    "sugestaoIntervencao": [],
-    "imageUrls": []
+    "transcricaoAproximada": "No domingo passado fui fazer um jogo de dobradura para ver quem fazia melhor. Estava na cozinha esperando as folhas para mim e minha mãe. Minha mãe estava sentada esperando eu e foi quando começou: ela fez um barquinho, eu fiz um passarinho chinês. Na segunda rodada eu fiz um vai-vai e ela também. No final da brincadeira fiquei muito feliz, em seguida fui assistir 'Tipo Irmãs', parei na metade do filme e fui dormir muito feliz.",
+    "trechoDestaque": "No final da brincadeira fiquei muito feliz, em seguida fui assistir Tipo Irmãs, parei na metade do filme e fui dormir muito feliz.",
+    "analisePedagogica": "Sofia constrói um relato pessoal leve, coerente e completo, contemplando todos os elementos essenciais do gênero em primeira pessoa. A sequência das rodadas do jogo de dobradura com a mãe na cozinha, aliada à explicitação do bem-estar ao final da noite, torna a leitura muito envolvente.",
+    "pontosFortes": [
+      "Presença de todos os critérios do relato: jogo, tempo e lugar, participante, sequência das rodadas, sentimentos e desfecho.",
+      "Boa segmentação em parágrafos acompanhando os momentos da experiência.",
+      "Vocabulário claro e descrição concreta das dobraduras feitas em cada rodada."
+    ],
+    "sugestaoIntervencao": [
+      "Aprimorar o uso de letras maiúsculas no início dos períodos e após pontos finais.",
+      "Revisar pontualmente o uso do pronome após preposição ('esperando por mim') e a grafia de 'passarinho'."
+    ],
+    "imageUrls": [
+      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/4a/sofia-pereira-da-silva-p1.jpg"
+    ],
+    "temaRelato": "Jogos eletrônicos / Tabuleiro"
   },
   {
     "id": "4a-31-thauany-gomes-dos-santos",
@@ -1859,20 +2303,37 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "professora": "Prof.ª Priscila",
     "ano": 4,
     "nomeCompleto": "THAUANY GOMES DOS SANTOS",
-    "status": "pendente_digitalizacao",
-    "pdfUrl": null,
-    "paginas": 0,
-    "nivel": null,
-    "conceitoNivel": null,
-    "pontuacaoRubrica": null,
-    "criteriosAtendidos": null,
+    "status": "avaliado",
+    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/4a/thauany-gomes-dos-santos.pdf",
+    "paginas": 1,
+    "nivel": 5,
+    "conceitoNivel": "Domínio do gênero e expressividade",
+    "pontuacaoRubrica": 96,
+    "criteriosAtendidos": {
+      "r1_brincadeira": true,
+      "r2_onde_quando": true,
+      "r3_quem": true,
+      "r4_sequencia": true,
+      "r5_sentimentos": true,
+      "r6_desfecho": true
+    },
     "solucoesSugeridas": [],
-    "transcricaoAproximada": null,
-    "trechoDestaque": null,
-    "analisePedagogica": null,
-    "pontosFortes": [],
-    "sugestaoIntervencao": [],
-    "imageUrls": []
+    "transcricaoAproximada": "CHACARA\nQuando eu fui para a chacara era num sabado eu tinha ido com meu pai e minha mãe a gente tinha combinado de ir numa sexta só que infelizmente o tio do meu pai tinha falecido, então tivemos que resolver algumas coisas sobre isso e então o passeio foi adiado para o sabado, mais foi muito legal quando agente chegou lá tinha um casal de cachorros muito fofos. Era tudo aberto cheio de árvores e natureza, lá também tinha espaços de jogo, brinquedoteca, espaço pa aniversario e fazendinha lá também tinha até uma estatua do Cristo Redentor verção mini lá foi construido em cima de um morro. Na fazendinha tinha peru, galinha, coelho, tartaruga, ganso e cavalo, eu até dei umas voltinhas no cavalo lá também tinha picina climatizada e infantil, lá dava almoço, janta e café da manhã que era uma delicia e dono dela era muito gente boa, o nome do lugar e (Sitio do Duduka)\nFim",
+    "trechoDestaque": "Era tudo aberto cheio de árvores e natureza, lá também tinha espaços de jogo, brinquedoteca, espaço pa aniversario e fazendinha... eu até dei umas voltinhas no cavalo",
+    "analisePedagogica": "Thauany construiu um relato pessoal muito rico e envolvente, contextualizando o adiamento do passeio e descrevendo com riqueza de detalhes os ambientes, os animais e as vivências na chácara. O texto apresenta excelente fluência narrativa em primeira pessoa, com apreciação positiva clara e um encerramento bem definido. Os pequenos desvios ortográficos (como 'verção', 'picina' e 'mais' por 'mas') são esperados para a etapa e não comprometem em nada a compreensão.",
+    "pontosFortes": [
+      "Contextualização temporal e explicação da mudança de planos logo na abertura.",
+      "Riqueza descritiva dos espaços, animais e atividades vivenciadas no passeio.",
+      "Uso expressivo da primeira pessoa, transmitindo entusiasmo e carinho pela experiência."
+    ],
+    "sugestaoIntervencao": [
+      "Trabalhar a segmentação do texto em parágrafos (planejamento, chegada e exploração dos espaços, refeições e encerramento) e a pontuação de frases longas.",
+      "Revisar pontualmente a grafia de palavras frequentes como 'mas', 'piscina', 'versão' e 'a gente'."
+    ],
+    "imageUrls": [
+      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/4a/thauany-gomes-dos-santos-p1.jpg"
+    ],
+    "temaRelato": "Passeio / Viagem / Aniversário"
   },
   {
     "id": "4a-32-yara-augusto-silva",
@@ -1881,20 +2342,37 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "professora": "Prof.ª Priscila",
     "ano": 4,
     "nomeCompleto": "YARA AUGUSTO SILVA",
-    "status": "pendente_digitalizacao",
-    "pdfUrl": null,
-    "paginas": 0,
-    "nivel": null,
-    "conceitoNivel": null,
-    "pontuacaoRubrica": null,
-    "criteriosAtendidos": null,
+    "status": "avaliado",
+    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/4a/yara-augusto-silva.pdf",
+    "paginas": 1,
+    "nivel": 4,
+    "conceitoNivel": "Boa compreensão e coerência",
+    "pontuacaoRubrica": 88,
+    "criteriosAtendidos": {
+      "r1_brincadeira": true,
+      "r2_onde_quando": true,
+      "r3_quem": true,
+      "r4_sequencia": true,
+      "r5_sentimentos": true,
+      "r6_desfecho": false
+    },
     "solucoesSugeridas": [],
-    "transcricaoAproximada": null,
-    "trechoDestaque": null,
-    "analisePedagogica": null,
-    "pontosFortes": [],
-    "sugestaoIntervencao": [],
-    "imageUrls": []
+    "transcricaoAproximada": "TROCA TIRO: Eu e Miguelito nós mudamos a letra do animadinhos morto-vivo e começou assim: o Miguelito queria brincar comigo e eu falei 'tá' e começou. Eu falei: vai começar a brincadeira troca-tiro, você tem que escutar o que eu digo. Quando eu falava 'morto' a gente atirava e 'vivo' abaixava. ESCODE-ESCODE: No esconde-esconde eu sou a melhor, eu tenho vantagem porque eu sou pequena, magra, também já se escondi na chaminé, churrasqueira, sótão e mais. PEGUA-PEGUA: Eu sou muito rápida e ninguém é mais rápido do que eu, sou tão rápida que ninguém me convida pra brincar, nem tem mais graça brincar de pega-pega.",
+    "trechoDestaque": "No esconde-esconde eu sou a melhor, eu tenho vantagem porque eu sou pequena, magra.",
+    "analisePedagogica": "Yara apresenta um texto criativo, bem-humorado e cheio de voz autoral, organizando suas vivências com subtítulos e até uma ilustração de apoio. Ela narra com vivacidade a adaptação da brincadeira com Miguelito e compartilha suas habilidades no esconde-esconde e pega-pega, faltando apenas situar melhor o momento e concluir a narrativa inicial com um desfecho.",
+    "pontosFortes": [
+      "Forte expressividade, humor e voz pessoal em primeira pessoa.",
+      "Organização temática em seções ('Troca Tiro', 'Esconde-esconde', 'Pega-pega') com inclusão de diálogo.",
+      "Descrição clara das regras adaptadas e dos espaços curiosos de esconderijo."
+    ],
+    "sugestaoIntervencao": [
+      "Incentivar a escolha de um episódio específico para desenvolver do início ao fim com desfecho ('como terminou aquele dia').",
+      "Trabalhar gradualmente a ortografia de palavras frequentes do cotidiano infantil (como 'brincar', 'comigo', 'começou', 'esconde-esconde') e a pontuação de falas."
+    ],
+    "imageUrls": [
+      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/4a/yara-augusto-silva-p1.jpg"
+    ],
+    "temaRelato": "Pega-pega / Esconde-esconde"
   },
   {
     "id": "4a-33-yasmin-veloso-souza-dantas",
@@ -1903,20 +2381,35 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "professora": "Prof.ª Priscila",
     "ano": 4,
     "nomeCompleto": "YASMIN VELOSO SOUZA DANTAS",
-    "status": "pendente_digitalizacao",
-    "pdfUrl": null,
-    "paginas": 0,
-    "nivel": null,
-    "conceitoNivel": null,
-    "pontuacaoRubrica": null,
-    "criteriosAtendidos": null,
+    "status": "avaliado",
+    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/4a/yasmin-veloso-souza-dantas.pdf",
+    "paginas": 1,
+    "nivel": 4,
+    "conceitoNivel": "Boa compreensão e coerência",
+    "pontuacaoRubrica": 86,
+    "criteriosAtendidos": {
+      "r1_brincadeira": true,
+      "r2_onde_quando": true,
+      "r3_quem": true,
+      "r4_sequencia": true,
+      "r5_sentimentos": true,
+      "r6_desfecho": false
+    },
     "solucoesSugeridas": [],
-    "transcricaoAproximada": null,
-    "trechoDestaque": null,
-    "analisePedagogica": null,
-    "pontosFortes": [],
-    "sugestaoIntervencao": [],
-    "imageUrls": []
+    "transcricaoAproximada": "No sábado dia 14 eu fui no parque à noite com o meu pai, me diverti muito, fui na montanha russa, fui na sorveteria, comi sorvete, fui no mercado, comprei carne. No domingo dia 22 eu fui na casa da minha tia, fui na piscina com os meus primos, tomei banho, almocei carne, arroz e salada picada. No Natal eu acho que vou para casa da minha tia em Caieiras para dar o presente para meu primo Antony e meu pai vai se vestir de Papai Noel para ele e para mim. Irei ganhar presente da minha tia e do meu padrinho, vou brincar com o Thor, o cachorro da minha prima mais velha.",
+    "trechoDestaque": "No sábado dia 14 eu fui no parque à noite com o meu pai, me diverti muito",
+    "analisePedagogica": "Yasmin escreve com letra legível e organiza muito bem seu texto em parágrafos que marcam diferentes dias e situações em família, demonstrando boa coerência e uso da 1ª pessoa. Ela indica claramente locais, datas, companhias e expressa alegria ao contar sobre a ida ao parque com o pai. Para fortalecer ainda mais o gênero relato pessoal, pode escolher um desses episódios para detalhar mais a sequência e concluir com um desfecho.",
+    "pontosFortes": [
+      "Ótima organização visual em parágrafos distintos por data/momento.",
+      "Clareza ao situar locais, familiares envolvidos e o sentimento de diversão."
+    ],
+    "sugestaoIntervencao": [
+      "Propor que escolha um único episódio vivido (como o parque com o pai ou a piscina com os primos) para contar mais detalhes do que aconteceu e como terminou."
+    ],
+    "imageUrls": [
+      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/4a/yasmin-veloso-souza-dantas-p1.jpg"
+    ],
+    "temaRelato": "Passeio / Viagem / Aniversário"
   },
   {
     "id": "5a-01-alice-dos-santos-siqueira",
