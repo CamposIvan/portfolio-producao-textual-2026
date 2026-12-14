@@ -24,6 +24,21 @@ export const Transition2027View: React.FC<Transition2027ViewProps> = ({
 }) => {
   const groups = useMemo(() => {
     const evals = students.filter((s) => s.nivel !== null);
+    const evals3 = evals.filter((s) => s.turma === '3A');
+    const evals4 = evals.filter((s) => s.turma === '4A');
+    const evals5 = evals.filter((s) => s.turma === '5A' || s.turma === '5B');
+    const pct3N45 = evals3.length
+      ? Math.round((evals3.filter((s) => (s.nivel ?? 0) >= 4).length / evals3.length) * 100)
+      : 0;
+    const pct4N45 = evals4.length
+      ? Math.round((evals4.filter((s) => (s.nivel ?? 0) >= 4).length / evals4.length) * 100)
+      : 0;
+    const pct5N45 = evals5.length
+      ? ((evals5.filter((s) => (s.nivel ?? 0) >= 4).length / evals5.length) * 100)
+          .toFixed(1)
+          .replace('.', ',')
+      : '0,0';
+
     return {
       n45: evals.filter((s) => (s.nivel ?? 0) >= 4),
       n3: evals.filter((s) => s.nivel === 3),
@@ -33,6 +48,12 @@ export const Transition2027View: React.FC<Transition2027ViewProps> = ({
       ausentes5: students.filter(
         (s) => (s.turma === '5A' || s.turma === '5B') && s.status === 'ausente'
       ),
+      evals3Count: evals3.length,
+      pct3N45,
+      evals4Count: evals4.length,
+      pct4N45,
+      evals5Count: evals5.length,
+      pct5N45,
     };
   }, [students]);
 
@@ -88,8 +109,8 @@ export const Transition2027View: React.FC<Transition2027ViewProps> = ({
             </h3>
           </div>
           <p className="mt-2 text-xs leading-relaxed text-slate-600 dark:text-slate-300">
-            Os 30 estudantes avaliados do 3º Ano A demonstraram excelente compreensão do enredo de{' '}
-            <em>“Os Sete Corvos”</em> (90% nos Níveis 4 e 5). Para 2027, o foco no gênero{' '}
+            Os {groups.evals3Count} estudantes avaliados do 3º Ano A demonstraram excelente compreensão do enredo de{' '}
+            <em>“Os Sete Corvos”</em> ({groups.pct3N45}% nos Níveis 4 e 5). Para 2027, o foco no gênero{' '}
             <strong>Relato Pessoal</strong> e nas oficinas de escrita deve priorizar:
           </p>
           <ul className="mt-3 space-y-2 text-xs text-slate-700 dark:text-slate-300">
@@ -128,8 +149,8 @@ export const Transition2027View: React.FC<Transition2027ViewProps> = ({
             </h3>
           </div>
           <p className="mt-2 text-xs leading-relaxed text-slate-600 dark:text-slate-300">
-            Os relatos pessoais do 4º Ano A evidenciam forte protagonismo autoral, voz em 1ª pessoa e
-            envolvimento afetivo com as experiências vividas. Para o salto ao 5º Ano e aos gêneros da
+            Os {groups.evals4Count} relatos pessoais analisados no 4º Ano A evidenciam forte protagonismo autoral, voz em 1ª pessoa e
+            envolvimento afetivo com as experiências vividas ({groups.pct4N45}% em N4–N5). Para o salto ao 5º Ano e aos gêneros da
             vida pública (como a <em>Carta de Reclamação</em>), recomenda-se trabalhar:
           </p>
           <ul className="mt-3 space-y-2 text-xs text-slate-700 dark:text-slate-300">
@@ -168,8 +189,8 @@ export const Transition2027View: React.FC<Transition2027ViewProps> = ({
           </div>
           <p className="mt-2 text-xs leading-relaxed text-slate-600 dark:text-slate-300">
             Conforme destaca o Documento Orientador (p. 4), o registro dos saberes construídos no 5º
-            ano apoia o acolhimento pela equipe dos Anos Finais. Nas 49 cartas analisadas (5ºA e
-            5ºB), destaca-se forte protagonismo cidadão e argumentação coerente (87,8% em N4–N5):
+            ano apoia o acolhimento pela equipe dos Anos Finais. Nas {groups.evals5Count} cartas analisadas (5ºA e
+            5ºB), destaca-se forte protagonismo cidadão e argumentação coerente ({groups.pct5N45}% em N4–N5):
           </p>
           <ul className="mt-3 space-y-2 text-xs text-slate-700 dark:text-slate-300">
             <li className="flex items-start gap-2">
