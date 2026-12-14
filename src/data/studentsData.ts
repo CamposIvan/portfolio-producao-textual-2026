@@ -2418,20 +2418,38 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "professora": "Prof.ª Karine",
     "ano": 5,
     "nomeCompleto": "ALICE DOS SANTOS SIQUEIRA",
-    "status": "ausente",
-    "pdfUrl": null,
-    "paginas": 0,
-    "nivel": null,
-    "conceitoNivel": null,
-    "pontuacaoRubrica": null,
-    "criteriosAtendidos": null,
-    "solucoesSugeridas": [],
-    "transcricaoAproximada": null,
-    "trechoDestaque": null,
-    "analisePedagogica": null,
-    "pontosFortes": [],
-    "sugestaoIntervencao": [],
-    "imageUrls": []
+    "status": "avaliado",
+    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/5a/alice-dos-santos-siqueira.pdf",
+    "paginas": 1,
+    "nivel": 4,
+    "conceitoNivel": "Boa compreensão e argumentação",
+    "pontuacaoRubrica": 85,
+    "criteriosAtendidos": {
+      "c1_estrutura_carta": true,
+      "c2_identificacao_contexto": true,
+      "c3_explica_problema": true,
+      "c4_argumenta_risco": false,
+      "c5_pede_sugere_solucao": true,
+      "c6_tom_respeitoso": true
+    },
+    "solucoesSugeridas": [
+      "Faixa de pedestres"
+    ],
+    "transcricaoAproximada": "São Paulo\nOlá querido prefeito\neu queria relatar sobre a falta de faixa de pedestre na escola de atravessar. Sugerimos que faça uma faixa de pedestre na escola PEI Marisa de Mello.\nAssinatura: Alice",
+    "trechoDestaque": "Sugerimos que faça uma faixa de pedestre na escola PEI Marisa de Mello.",
+    "analisePedagogica": "Alice compreende muito bem a finalidade comunicativa da carta de reclamação, incluindo local, saudação cordial ao prefeito, identificação da escola PEI Marisa de Mello, exposição da falta de faixa para travessia e pedido educado de solução, encerrando com assinatura.",
+    "pontosFortes": [
+      "Presença dos elementos estruturais da carta (local, saudação, pedido e assinatura).",
+      "Identificação clara da escola PEI Marisa de Mello e da necessidade de faixa de pedestres.",
+      "Tom cordial e propositivo ao dirigir-se ao prefeito."
+    ],
+    "sugestaoIntervencao": [
+      "Ampliar a argumentação explicando os riscos de acidentes causados pela falta de sinalização.",
+      "Revisar a grafia completa da palavra 'pedestre' e o uso de pontuação e data no cabeçalho."
+    ],
+    "imageUrls": [
+      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/5a/alice-dos-santos-siqueira-p1.jpg"
+    ]
   },
   {
     "id": "5a-02-arthur-salvador-cezario-silva",
@@ -2440,20 +2458,39 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "professora": "Prof.ª Karine",
     "ano": 5,
     "nomeCompleto": "ARTHUR SALVADOR CEZARIO SILVA",
-    "status": "ausente",
-    "pdfUrl": null,
-    "paginas": 0,
-    "nivel": null,
-    "conceitoNivel": null,
-    "pontuacaoRubrica": null,
-    "criteriosAtendidos": null,
-    "solucoesSugeridas": [],
-    "transcricaoAproximada": null,
-    "trechoDestaque": null,
-    "analisePedagogica": null,
-    "pontosFortes": [],
-    "sugestaoIntervencao": [],
-    "imageUrls": []
+    "status": "avaliado",
+    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/5a/arthur-salvador-cezario-silva.pdf",
+    "paginas": 1,
+    "nivel": 4,
+    "conceitoNivel": "Boa compreensão e argumentação",
+    "pontuacaoRubrica": 88,
+    "criteriosAtendidos": {
+      "c1_estrutura_carta": true,
+      "c2_identificacao_contexto": true,
+      "c3_explica_problema": true,
+      "c4_argumenta_risco": false,
+      "c5_pede_sugere_solucao": true,
+      "c6_tom_respeitoso": true
+    },
+    "solucoesSugeridas": [
+      "Faixa de pedestres",
+      "Semáforo"
+    ],
+    "transcricaoAproximada": "Olá prezado prefeito\nvenho por meio dessa carta falar minha insatisfação sobre a falta de segurança na travessia para a escola.\nEu solicito uma faixa de pedestres e também um sinal.\nEsperarei pela resposta.\nAgradecido,\nArthur Salvador",
+    "trechoDestaque": "Venho por meio dessa carta falar minha insatisfação sobre a falta de segurança na travessia para a escola. Eu solicito uma faixa de pedestres e também um sinal.",
+    "analisePedagogica": "Arthur Salvador redige uma carta clara, objetiva e com ótimo registro formal ('venho por meio dessa carta falar minha insatisfação'), apontando a falta de segurança na travessia escolar, solicitando duas providências concretas (faixa de pedestres e semáforo) e finalizando com expectativa de resposta e agradecimento.",
+    "pontosFortes": [
+      "Uso de vocabulário formal adequado ao gênero carta de reclamação.",
+      "Proposição de duas soluções complementares: faixa de pedestres e sinal (semáforo).",
+      "Fechamento educado com expectativa de retorno ('Esperarei pela resposta / Agradecido')."
+    ],
+    "sugestaoIntervencao": [
+      "Incluir local, data e o nome da escola para situar completamente o destinatário e detalhar os riscos enfrentados pelos alunos.",
+      "Revisar pontualmente grafias como 'prezado', 'travessia', 'também' e 'esperarei'."
+    ],
+    "imageUrls": [
+      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/5a/arthur-salvador-cezario-silva-p1.jpg"
+    ]
   },
   {
     "id": "5a-03-brenda-augusto-silva",
@@ -2616,20 +2653,37 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "professora": "Prof.ª Karine",
     "ano": 5,
     "nomeCompleto": "FABRICIO ARAMIS SPADARI DE OLIVEIRA",
-    "status": "ausente",
-    "pdfUrl": null,
-    "paginas": 0,
-    "nivel": null,
-    "conceitoNivel": null,
-    "pontuacaoRubrica": null,
-    "criteriosAtendidos": null,
-    "solucoesSugeridas": [],
-    "transcricaoAproximada": null,
-    "trechoDestaque": null,
-    "analisePedagogica": null,
-    "pontosFortes": [],
-    "sugestaoIntervencao": [],
-    "imageUrls": []
+    "status": "avaliado",
+    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/5a/fabricio-aramis-spadari-de-oliveira.pdf",
+    "paginas": 1,
+    "nivel": 5,
+    "conceitoNivel": "Domínio do gênero e argumentação consistente",
+    "pontuacaoRubrica": 93,
+    "criteriosAtendidos": {
+      "c1_estrutura_carta": true,
+      "c2_identificacao_contexto": true,
+      "c3_explica_problema": true,
+      "c4_argumenta_risco": true,
+      "c5_pede_sugere_solucao": true,
+      "c6_tom_respeitoso": true
+    },
+    "solucoesSugeridas": [
+      "Faixa de pedestres"
+    ],
+    "transcricaoAproximada": "SÃO PAULO, 26 DE NOVEMBRO DE 2026\nOLÁ, PREZADO PRESIDENTE DE SÃO PAULO.\nSOU O FABRÍCIO, TENHO 11 ANOS E ESTUDO NA ESCOLA PEI MARISA DE MELLO. GOSTARIA DE RECLAMAR SOBRE A FALTA DE FAIXA DE PEDESTRE EM FRENTE À MINHA ESCOLA.\nPEÇO QUE VOCÊS DA PREFEITURA VENHAM ARRUMAR ISSO, PORQUE É MUITO PERIGOSO PRA TODO MUNDO!\nATENCIOSAMENTE: FABRÍCIO",
+    "trechoDestaque": "Peço que vocês da Prefeitura venham arrumar isso, porque é muito perigoso pra todo mundo!",
+    "analisePedagogica": "Fabrício estrutura sua carta com excelência, organizando cabeçalho com local e data, parágrafos bem demarcados, apresentação pessoal completa (nome, idade e escola), exposição objetiva do problema, justificativa baseada no perigo para todos e despedida formal com 'Atenciosamente'.",
+    "pontosFortes": [
+      "Organização visual exemplar em parágrafos com cabeçalho, corpo, pedido e despedida formal.",
+      "Identificação completa do remetente e da Escola PEI Marisa de Mello.",
+      "Articulação clara entre o pedido à Prefeitura e o argumento de perigo coletivo."
+    ],
+    "sugestaoIntervencao": [
+      "Ajustar no vocativo inicial o cargo da autoridade municipal ('Prezado Prefeito de São Paulo', em vez de 'Presidente'), mantendo a ótima referência à Prefeitura já feita no texto."
+    ],
+    "imageUrls": [
+      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/5a/fabricio-aramis-spadari-de-oliveira-p1.jpg"
+    ]
   },
   {
     "id": "5a-08-guilherme-santos-cassiano",
@@ -2995,20 +3049,37 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "professora": "Prof.ª Karine",
     "ano": 5,
     "nomeCompleto": "MARIA HELENA SOARES CONCEICAO",
-    "status": "ausente",
-    "pdfUrl": null,
-    "paginas": 0,
-    "nivel": null,
-    "conceitoNivel": null,
-    "pontuacaoRubrica": null,
-    "criteriosAtendidos": null,
-    "solucoesSugeridas": [],
-    "transcricaoAproximada": null,
-    "trechoDestaque": null,
-    "analisePedagogica": null,
-    "pontosFortes": [],
-    "sugestaoIntervencao": [],
-    "imageUrls": []
+    "status": "avaliado",
+    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/5a/maria-helena-soares-conceicao.pdf",
+    "paginas": 1,
+    "nivel": 3,
+    "conceitoNivel": "Compreensão razoável",
+    "pontuacaoRubrica": 74,
+    "criteriosAtendidos": {
+      "c1_estrutura_carta": true,
+      "c2_identificacao_contexto": true,
+      "c3_explica_problema": false,
+      "c4_argumenta_risco": false,
+      "c5_pede_sugere_solucao": true,
+      "c6_tom_respeitoso": true
+    },
+    "solucoesSugeridas": [
+      "Faixa de pedestres"
+    ],
+    "transcricaoAproximada": "SÃO PAULO, 7 DE DEZEMBRO\nOLÁ MEU NOME É Maria Helena\nPREFEITO EU SOLICITO PINTAR A NOSSA RUA DA ESCOLA MARISA DE MELLO POR FAVOR\nASSINADO:\nMaria Helena",
+    "trechoDestaque": "Prefeito, eu solicito pintar a nossa rua da Escola Marisa de Mello, por favor.",
+    "analisePedagogica": "Maria Helena demonstra compreender o propósito social da carta ao registrar local e data, identificar-se, dirigir-se respeitosamente ao prefeito e solicitar a pintura da sinalização na rua da Escola Marisa de Mello, finalizando com assinatura. Por ser um texto bastante sintético, o próximo passo é expandir a explicação do problema e dos riscos na travessia.",
+    "pontosFortes": [
+      "Presença da estrutura básica da carta com data, identificação, vocativo, pedido cortês e assinatura.",
+      "Contextualização nominal da Escola Marisa de Mello e tom respeitoso ('solicito... por favor')."
+    ],
+    "sugestaoIntervencao": [
+      "Apoiar a ampliação do corpo da carta para explicar por que a falta de pintura na rua coloca os estudantes em risco.",
+      "Revisar a grafia de palavras com S/SS e C ('solicito', 'nossa', 'assinado') e incentivar traçado um pouco mais firme do lápis."
+    ],
+    "imageUrls": [
+      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/5a/maria-helena-soares-conceicao-p1.jpg"
+    ]
   },
   {
     "id": "5a-18-maria-isis-nobre-custodio",
@@ -3381,20 +3452,37 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "professora": "Prof.ª Karine",
     "ano": 5,
     "nomeCompleto": "VITOR GABRIEL DE SOUSA LUZ",
-    "status": "ausente",
-    "pdfUrl": null,
-    "paginas": 0,
-    "nivel": null,
-    "conceitoNivel": null,
-    "pontuacaoRubrica": null,
-    "criteriosAtendidos": null,
-    "solucoesSugeridas": [],
-    "transcricaoAproximada": null,
-    "trechoDestaque": null,
-    "analisePedagogica": null,
-    "pontosFortes": [],
-    "sugestaoIntervencao": [],
-    "imageUrls": []
+    "status": "avaliado",
+    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/5a/vitor-gabriel-de-sousa-luz.pdf",
+    "paginas": 1,
+    "nivel": 5,
+    "conceitoNivel": "Domínio do gênero e argumentação consistente",
+    "pontuacaoRubrica": 94,
+    "criteriosAtendidos": {
+      "c1_estrutura_carta": true,
+      "c2_identificacao_contexto": true,
+      "c3_explica_problema": true,
+      "c4_argumenta_risco": true,
+      "c5_pede_sugere_solucao": true,
+      "c6_tom_respeitoso": true
+    },
+    "solucoesSugeridas": [
+      "Faixa de pedestres"
+    ],
+    "transcricaoAproximada": "SÃO PAULO, 26 DE NOVEMBRO DE 2026\nOLÁ, PREFEITO DA CIDADE DE SÃO PAULO.\nNOTEI QUE NÃO TEM FAIXA DE PEDESTRE EM FRENTE À MINHA ESCOLA. SOU O VITOR DA ESCOLA PEI MARISA, E VENHO POR MEIO DESTA EXPRESSAR A MINHA PREOCUPAÇÃO.\nPOR ISSO SOLICITO QUE TOMEM PROVIDÊNCIAS, POIS É UM ASSUNTO MUITO SÉRIO QUE COMPROMETE A SAÚDE.\nAss: VITOR",
+    "trechoDestaque": "Por isso solicito que tomem providências, pois é um assunto muito sério que compromete a saúde.",
+    "analisePedagogica": "Vitor produz uma carta de reclamação consistente, formal e muito bem organizada em parágrafos, contendo local, data, vocativo ao prefeito, identificação como estudante da PEI Marisa, descrição clara da ausência de faixa de pedestres e argumentação pertinente sobre a gravidade do risco à integridade e saúde de todos.",
+    "pontosFortes": [
+      "Domínio da estrutura epistolar e de expressões formais ('venho por meio desta expressar a minha preocupação').",
+      "Encadeamento lógico entre constatação do problema, solicitação de providências e argumento de gravidade ('pois é um assunto muito sério').",
+      "Boa organização em parágrafos e pontuação consistente."
+    ],
+    "sugestaoIntervencao": [
+      "Estimular o detalhamento de exemplos do cotidiano do trânsito no horário de entrada e saída para enriquecer ainda mais a argumentação."
+    ],
+    "imageUrls": [
+      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/5a/vitor-gabriel-de-sousa-luz-p1.jpg"
+    ]
   },
   {
     "id": "5a-29-yan-pierre-ribeiro-legas",
@@ -3403,20 +3491,37 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "professora": "Prof.ª Karine",
     "ano": 5,
     "nomeCompleto": "YAN PIERRE RIBEIRO LEGAS",
-    "status": "ausente",
-    "pdfUrl": null,
-    "paginas": 0,
-    "nivel": null,
-    "conceitoNivel": null,
-    "pontuacaoRubrica": null,
-    "criteriosAtendidos": null,
-    "solucoesSugeridas": [],
-    "transcricaoAproximada": null,
-    "trechoDestaque": null,
-    "analisePedagogica": null,
-    "pontosFortes": [],
-    "sugestaoIntervencao": [],
-    "imageUrls": []
+    "status": "avaliado",
+    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/5a/yan-pierre-ribeiro-legas.pdf",
+    "paginas": 1,
+    "nivel": 3,
+    "conceitoNivel": "Compreensão razoável",
+    "pontuacaoRubrica": 75,
+    "criteriosAtendidos": {
+      "c1_estrutura_carta": true,
+      "c2_identificacao_contexto": false,
+      "c3_explica_problema": true,
+      "c4_argumenta_risco": false,
+      "c5_pede_sugere_solucao": true,
+      "c6_tom_respeitoso": true
+    },
+    "solucoesSugeridas": [
+      "Faixa de pedestres"
+    ],
+    "transcricaoAproximada": "SÃO PAULO, 26 DE NOVEMBRO DE 2026\nOLÁ PREFEITO, QUERO FALAR SOBRE A FALTA DE FAIXA.\nDESEJO QUE PINTE A FAIXA. OBRIGADO POR TUDO, ATENÇÃO.\nASS: YAN",
+    "trechoDestaque": "Olá prefeito, quero falar sobre a falta de faixa. Desejo que pinte a faixa. Obrigado.",
+    "analisePedagogica": "Yan demonstra empenho autoral ao passar seu rascunho a limpo em letra bastão mais legível, garantindo local e data, vocativo ao prefeito, menção direta à falta da faixa de pedestres, pedido objetivo de pintura, agradecimento e assinatura. A carta cumpre a intenção comunicativa básica e pode avançar com a contextualização da escola e dos riscos.",
+    "pontosFortes": [
+      "Cuidado de revisar e reescrever o texto em letra bastão para garantir maior legibilidade.",
+      "Estrutura básica da carta preservada com data, vocativo, reclamação, pedido, agradecimento e assinatura."
+    ],
+    "sugestaoIntervencao": [
+      "Orientar a inclusão do nome da escola e de uma justificativa explicando o perigo dos carros para os estudantes.",
+      "Trabalhar a ortografia de palavras frequentes ('olá', 'falar', 'obrigado', 'atenção') e pontuação entre as frases."
+    ],
+    "imageUrls": [
+      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/5a/yan-pierre-ribeiro-legas-p1.jpg"
+    ]
   },
   {
     "id": "5a-30-tayla-de-almeida-santos",
@@ -3425,20 +3530,37 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "professora": "Prof.ª Karine",
     "ano": 5,
     "nomeCompleto": "TAYLA DE ALMEIDA SANTOS",
-    "status": "ausente",
-    "pdfUrl": null,
-    "paginas": 0,
-    "nivel": null,
-    "conceitoNivel": null,
-    "pontuacaoRubrica": null,
-    "criteriosAtendidos": null,
-    "solucoesSugeridas": [],
-    "transcricaoAproximada": null,
-    "trechoDestaque": null,
-    "analisePedagogica": null,
-    "pontosFortes": [],
-    "sugestaoIntervencao": [],
-    "imageUrls": []
+    "status": "avaliado",
+    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/5a/tayla-de-almeida-santos.pdf",
+    "paginas": 1,
+    "nivel": 5,
+    "conceitoNivel": "Domínio do gênero e argumentação consistente",
+    "pontuacaoRubrica": 97,
+    "criteriosAtendidos": {
+      "c1_estrutura_carta": true,
+      "c2_identificacao_contexto": true,
+      "c3_explica_problema": true,
+      "c4_argumenta_risco": true,
+      "c5_pede_sugere_solucao": true,
+      "c6_tom_respeitoso": true
+    },
+    "solucoesSugeridas": [
+      "Faixa de pedestres"
+    ],
+    "transcricaoAproximada": "São Paulo, 26 de novembro de 2026\nPrezado prefeito da cidade de São Paulo.\nSou a Tayla e venho por meio dessa expressar a minha preocupação sobre a falta da faixa de pedestre em frente à minha Escola, PEI Marisa de Mello.\nIsso afeta muito na passagem de todos, podendo causar acidentes graves como o atropelamento.\nPor isso lhe peço que tome providências rápidas.\nAss: Tayla.",
+    "trechoDestaque": "Isso afeta muito na passagem de todos, podendo causar acidentes graves como o atropelamento. Por isso lhe peço que tome providências rápidas.",
+    "analisePedagogica": "Tayla apresenta uma carta de reclamação exemplar em letra cursiva fluida e organizada em parágrafos claros. Contempla todos os elementos do gênero com registro formal ('Prezado prefeito', 'venho por meio dessa', 'lhe peço'), identifica a escola, argumenta com precisão sobre o risco de atropelamento e solicita providências urgentes com polidez.",
+    "pontosFortes": [
+      "Excelente organização em parágrafos funcionais (cabeçalho, vocativo, contextualização, argumentação de risco e pedido final).",
+      "Argumentação consistente explicitando consequências graves como atropelamento.",
+      "Domínio da linguagem formal e respeito ao interlocutor público."
+    ],
+    "sugestaoIntervencao": [
+      "Explorar o uso de vírgula antes de orações reduzidas ('todos, podendo causar...') e iniciais maiúsculas na sigla e nome próprio 'PEI Marisa de Mello'."
+    ],
+    "imageUrls": [
+      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/5a/tayla-de-almeida-santos-p1.jpg"
+    ]
   },
   {
     "id": "5a-31-mariana-andrade-rodrigues",
@@ -3447,20 +3569,37 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "professora": "Prof.ª Karine",
     "ano": 5,
     "nomeCompleto": "MARIANA ANDRADE RODRIGUES",
-    "status": "ausente",
-    "pdfUrl": null,
-    "paginas": 0,
-    "nivel": null,
-    "conceitoNivel": null,
-    "pontuacaoRubrica": null,
-    "criteriosAtendidos": null,
-    "solucoesSugeridas": [],
-    "transcricaoAproximada": null,
-    "trechoDestaque": null,
-    "analisePedagogica": null,
-    "pontosFortes": [],
-    "sugestaoIntervencao": [],
-    "imageUrls": []
+    "status": "avaliado",
+    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/5a/mariana-andrade-rodrigues.pdf",
+    "paginas": 1,
+    "nivel": 5,
+    "conceitoNivel": "Domínio do gênero e argumentação consistente",
+    "pontuacaoRubrica": 96,
+    "criteriosAtendidos": {
+      "c1_estrutura_carta": true,
+      "c2_identificacao_contexto": true,
+      "c3_explica_problema": true,
+      "c4_argumenta_risco": true,
+      "c5_pede_sugere_solucao": true,
+      "c6_tom_respeitoso": true
+    },
+    "solucoesSugeridas": [
+      "Faixa de pedestres"
+    ],
+    "transcricaoAproximada": "SÃO PAULO, 26 DE NOVEMBRO DE 2026\nQUERIDO PREFEITO DA CIDADE DE SÃO PAULO.\nSOU A MARIANA, TENHO 11 ANOS, DA ESCOLA PEI MARISA DE MELLO. E VENHO POR MEIO DESSA CARTA PRA FALAR SOBRE A FALTA DE FAIXA DE PEDESTRE EM FRENTE À MINHA ESCOLA.\nPEÇO QUE VOCÊ VENHA TOMAR PROVIDÊNCIAS SOBRE O OCORRIDO, PORQUE ISSO É MUITO SÉRIO QUE COMPROMETE A VIDA DE TODOS.\nATENCIOSAMENTE: MARIANA",
+    "trechoDestaque": "Peço que você venha tomar providências sobre o ocorrido, porque isso é muito sério que compromete a vida de todos.",
+    "analisePedagogica": "Mariana demonstra pleno domínio da carta de reclamação, articulando cabeçalho completo, vocativo, apresentação pessoal com idade e escola, descrição nítida do problema em frente à unidade escolar, argumento contundente sobre o risco à vida de todos e encerramento formal com 'Atenciosamente'.",
+    "pontosFortes": [
+      "Estrutura epistolar completa e bem distribuída em parágrafos.",
+      "Identificação precisa da autora e da Escola PEI Marisa de Mello.",
+      "Argumentação forte e pertinente ('compromete a vida de todos') aliada a fechamento formal."
+    ],
+    "sugestaoIntervencao": [
+      "Substituir formas mais coloquiais ('pra', 'querido prefeito / você') por equivalentes formais ('para', 'prezado prefeito / Vossa Senhoria ou o senhor') em cartas públicas."
+    ],
+    "imageUrls": [
+      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/5a/mariana-andrade-rodrigues-p1.jpg"
+    ]
   },
   {
     "id": "5a-32-murillo-ramos-bloise",
