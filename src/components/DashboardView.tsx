@@ -846,7 +846,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
               Mural de Vozes dos Estudantes (Trechos Reais)
             </h3>
             <p className="text-xs text-[#4c616c] dark:text-slate-400">
-              Clique em qualquer citação para abrir o manuscrito original hospedado no Supabase
+              Clique em qualquer citação para abrir o manuscrito original digitalizado
             </p>
           </div>
         </div>
