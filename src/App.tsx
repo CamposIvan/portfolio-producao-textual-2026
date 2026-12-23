@@ -13,7 +13,6 @@ import {
 } from 'lucide-react';
 import { STUDENTS_DATA } from './data/studentsData';
 import { SCHOOL_INFO } from './data/orientadorData';
-import { supabase } from './lib/supabase';
 import type { NivelProducao, StudentRecord, TurmaCodigo } from './types/portfolio';
 import { DashboardView } from './components/DashboardView';
 import { ClassesView } from './components/ClassesView';
@@ -61,41 +60,6 @@ export function App() {
     }
   }, [manual4A]);
 
-  useEffect(() => {
-    let active = true;
-    const digitalizedIds = new Set(
-      STUDENTS_DATA.filter((s) => s.turma === '4A' && s.imageUrls.length > 0).map((s) => s.id)
-    );
-    const loadCloud4A = async () => {
-      try {
-        const { data, error } = await supabase
-          .from('portfolio_producoes_2026')
-          .select('id, nivel, analise_pedagogica')
-          .eq('turma', '4A');
-        if (error || !data || !active) return;
-        const cloudEntries: Record<string, Manual4AEntry> = {};
-        for (const row of data) {
-          if (digitalizedIds.has(row.id)) continue;
-          if (row.nivel !== null || row.analise_pedagogica) {
-            cloudEntries[row.id] = {
-              nivel: row.nivel as NivelProducao | null,
-              obs: row.analise_pedagogica || '',
-            };
-          }
-        }
-        if (Object.keys(cloudEntries).length > 0) {
-          setManual4A((prev) => ({ ...cloudEntries, ...prev }));
-        }
-      } catch {
-        // offline fallback uses localStorage
-      }
-    };
-    loadCloud4A();
-    return () => {
-      active = false;
-    };
-  }, []);
-
   const mergedStudents = useMemo(() => {
     return STUDENTS_DATA.map((st) => {
       if (st.turma === '4A' && st.imageUrls.length === 0 && manual4A[st.id]) {
@@ -104,7 +68,7 @@ export function App() {
           ...st,
           status: entry.nivel ? ('avaliado' as const) : st.status,
           nivel: entry.nivel,
-          conceitoNivel: entry.nivel ? `Lançamento online (Nível ${entry.nivel})` : null,
+          conceitoNivel: entry.nivel ? `Lançamento local (Nível ${entry.nivel})` : null,
           analisePedagogica: entry.obs || null,
         };
       }
@@ -126,36 +90,10 @@ export function App() {
       ...prev,
       [studentId]: { nivel, obs },
     }));
-    supabase
-      .from('portfolio_producoes_2026')
-      .update({
-        status: nivel ? 'avaliado' : 'ausente',
-        nivel,
-        conceito_nivel: nivel ? `Lançamento online (Nível ${nivel})` : null,
-        analise_pedagogica: obs || null,
-        updated_at: new Date().toISOString(),
-      })
-      .eq('id', studentId)
-      .then(() => {});
   };
 
   const handleResetManual4A = () => {
     setManual4A({});
-    const nonDigitalizedIds = STUDENTS_DATA.filter(
-      (s) => s.turma === '4A' && s.imageUrls.length === 0
-    ).map((s) => s.id);
-    if (nonDigitalizedIds.length === 0) return;
-    supabase
-      .from('portfolio_producoes_2026')
-      .update({
-        status: 'ausente',
-        nivel: null,
-        conceito_nivel: null,
-        analise_pedagogica: null,
-        updated_at: new Date().toISOString(),
-      })
-      .in('id', nonDigitalizedIds)
-      .then(() => {});
   };
 
   const handleOpenModalFromTurma = (student: StudentRecord, list: StudentRecord[]) => {
