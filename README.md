@@ -5,7 +5,7 @@ Sistema web responsivo para acompanhamento pedagógico, visualização de manusc
 ## Funcionalidades
 - **Painel Geral & Gráficos Interativos**: KPIs dos Anos Iniciais (`3º`, `4º` e `5º` Anos), distribuição nos 5 níveis SEDUC-SP, comparativo entre todas as turmas (`3ºA`, `4ºA`, `5ºA`, `5ºB`), Radar de Competências e síntese das experiências relatadas e soluções cidadãs propostas pelos estudantes.
 - **Portfólio das Turmas & Mapa Classe**: Busca, filtro por nível, ordenação, alternância entre Cards de Portfólio e Mapa Classe oficial para `3ºA`, `4ºA`, `5ºA` e `5ºB`.
-- **Visualizador Integrado de Manuscritos**: Leitura página a página das produções originais hospedadas no Supabase com zoom, rotação, transcrição de apoio, checklist dos critérios do Documento Orientador e navegação direta entre estudantes.
+- **Visualizador Integrado de Manuscritos**: Leitura página a página das produções originais integradas diretamente ao portfólio com zoom, rotação, transcrição de apoio, checklist dos critérios do Documento Orientador e navegação direta entre estudantes.
 - **Síntese para 2027 & Exportação**: Recomendações de transição (`3º → 4º ano`, `4º → 5º ano` e `5º → 6º ano`) e exportação completa para CSV compatível com Excel.
 
 ## Executar localmente

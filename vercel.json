@@ -1,7 +1,7 @@
 {
   "rewrites": [
     {
-      "source": "/(.*)",
+      "source": "/((?!imagens/|pdfs/|assets/).*)",
       "destination": "/index.html"
     }
   ]
