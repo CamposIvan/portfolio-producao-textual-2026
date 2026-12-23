@@ -9,7 +9,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 3,
     "nomeCompleto": "ALICE PIZZO NEVES GERMANO DE OLIVEIRA",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/3a/alice-pizzo-neves-germano-de-oliveira.pdf",
+    "pdfUrl": "/pdfs/3a/alice-pizzo-neves-germano-de-oliveira.pdf",
     "paginas": 2,
     "nivel": 4,
     "conceitoNivel": "Boa compreensão e coerência",
@@ -36,8 +36,8 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Trabalhar com atividades lúdicas a grafia de encontros consonantais e dígrafos (ex.: v/f em 'corvos', nh/lh)."
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/3a/alice-pizzo-neves-germano-de-oliveira-p1.jpg",
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/3a/alice-pizzo-neves-germano-de-oliveira-p2.jpg"
+      "/imagens/3a/alice-pizzo-neves-germano-de-oliveira-p1.jpg",
+      "/imagens/3a/alice-pizzo-neves-germano-de-oliveira-p2.jpg"
     ]
   },
   {
@@ -48,7 +48,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 3,
     "nomeCompleto": "ANA LUCIA PORTO MARON",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/3a/ana-lucia-porto-maron.pdf",
+    "pdfUrl": "/pdfs/3a/ana-lucia-porto-maron.pdf",
     "paginas": 2,
     "nivel": 5,
     "conceitoNivel": "Domínio do gênero e expressividade",
@@ -75,8 +75,8 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Estimular o uso de vírgulas e conectivos variados para reduzir repetições de 'e' nas sequências de ações."
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/3a/ana-lucia-porto-maron-p1.jpg",
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/3a/ana-lucia-porto-maron-p2.jpg"
+      "/imagens/3a/ana-lucia-porto-maron-p1.jpg",
+      "/imagens/3a/ana-lucia-porto-maron-p2.jpg"
     ]
   },
   {
@@ -87,7 +87,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 3,
     "nomeCompleto": "ANNA LIVIA NORONHA DE LEONARDIS",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/3a/anna-livia-noronha-de-leonardis.pdf",
+    "pdfUrl": "/pdfs/3a/anna-livia-noronha-de-leonardis.pdf",
     "paginas": 2,
     "nivel": 5,
     "conceitoNivel": "Domínio do gênero e expressividade",
@@ -114,8 +114,8 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Praticar a segmentação de palavras (como 'amemina' -> 'a menina', 'unpouco' -> 'um pouco') e revisão ortográfica leve."
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/3a/anna-livia-noronha-de-leonardis-p1.jpg",
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/3a/anna-livia-noronha-de-leonardis-p2.jpg"
+      "/imagens/3a/anna-livia-noronha-de-leonardis-p1.jpg",
+      "/imagens/3a/anna-livia-noronha-de-leonardis-p2.jpg"
     ]
   },
   {
@@ -126,7 +126,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 3,
     "nomeCompleto": "ANTONIO LOURENÇO DA SILVA",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/3a/antonio-lourenco-da-silva.pdf",
+    "pdfUrl": "/pdfs/3a/antonio-lourenco-da-silva.pdf",
     "paginas": 2,
     "nivel": 5,
     "conceitoNivel": "Domínio do gênero e expressividade",
@@ -153,8 +153,8 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Trabalhar a ortografia de verbos no passado terminados em '-u' (ex.: 'falou', 'comeu') e a concordância plural básica."
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/3a/antonio-lourenco-da-silva-p1.jpg",
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/3a/antonio-lourenco-da-silva-p2.jpg"
+      "/imagens/3a/antonio-lourenco-da-silva-p1.jpg",
+      "/imagens/3a/antonio-lourenco-da-silva-p2.jpg"
     ]
   },
   {
@@ -165,7 +165,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 3,
     "nomeCompleto": "ARTHUR CARVALHO GOUVEIA",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/3a/arthur-carvalho-gouveia.pdf",
+    "pdfUrl": "/pdfs/3a/arthur-carvalho-gouveia.pdf",
     "paginas": 2,
     "nivel": 5,
     "conceitoNivel": "Domínio do gênero e expressividade",
@@ -192,8 +192,8 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Incentivar a revisão da terminação verbal no pretérito ('falaram', 'voltaram', 'foram' com -am em vez de -ão)."
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/3a/arthur-carvalho-gouveia-p1.jpg",
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/3a/arthur-carvalho-gouveia-p2.jpg"
+      "/imagens/3a/arthur-carvalho-gouveia-p1.jpg",
+      "/imagens/3a/arthur-carvalho-gouveia-p2.jpg"
     ]
   },
   {
@@ -204,7 +204,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 3,
     "nomeCompleto": "ARTHUR PRADO LOPES",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/3a/arthur-prado-lopes.pdf",
+    "pdfUrl": "/pdfs/3a/arthur-prado-lopes.pdf",
     "paginas": 2,
     "nivel": 5,
     "conceitoNivel": "Domínio do gênero e expressividade",
@@ -231,8 +231,8 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Praticar a pontual revisão de palavras de grafia mais complexa ('palácio', 'procura', 'último') e pontuação interrogativa."
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/3a/arthur-prado-lopes-p1.jpg",
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/3a/arthur-prado-lopes-p2.jpg"
+      "/imagens/3a/arthur-prado-lopes-p1.jpg",
+      "/imagens/3a/arthur-prado-lopes-p2.jpg"
     ]
   },
   {
@@ -243,7 +243,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 3,
     "nomeCompleto": "AYLLA SOUZA SILVA",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/3a/aylla-souza-silva.pdf",
+    "pdfUrl": "/pdfs/3a/aylla-souza-silva.pdf",
     "paginas": 2,
     "nivel": 4,
     "conceitoNivel": "Boa compreensão e coerência",
@@ -270,8 +270,8 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Incentivar a organização do texto em frases mais curtas com pontuação final e paragrafação."
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/3a/aylla-souza-silva-p1.jpg",
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/3a/aylla-souza-silva-p2.jpg"
+      "/imagens/3a/aylla-souza-silva-p1.jpg",
+      "/imagens/3a/aylla-souza-silva-p2.jpg"
     ]
   },
   {
@@ -282,7 +282,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 3,
     "nomeCompleto": "BERNARDO DE PAIVA SOUZA",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/3a/bernardo-de-paiva-souza.pdf",
+    "pdfUrl": "/pdfs/3a/bernardo-de-paiva-souza.pdf",
     "paginas": 2,
     "nivel": 5,
     "conceitoNivel": "Domínio do gênero e expressividade",
@@ -309,8 +309,8 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Praticar a paragrafação para separar os diálogos do corpo da narração."
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/3a/bernardo-de-paiva-souza-p1.jpg",
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/3a/bernardo-de-paiva-souza-p2.jpg"
+      "/imagens/3a/bernardo-de-paiva-souza-p1.jpg",
+      "/imagens/3a/bernardo-de-paiva-souza-p2.jpg"
     ]
   },
   {
@@ -321,7 +321,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 3,
     "nomeCompleto": "CAROLINA LOURENÇO DA SILVA",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/3a/carolina-lourenco-da-silva.pdf",
+    "pdfUrl": "/pdfs/3a/carolina-lourenco-da-silva.pdf",
     "paginas": 3,
     "nivel": 5,
     "conceitoNivel": "Domínio do gênero e expressividade",
@@ -348,9 +348,9 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Observar pequenas grafias específicas ('guarda-roupa', 'transformaram', 'atrás')."
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/3a/carolina-lourenco-da-silva-p1.jpg",
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/3a/carolina-lourenco-da-silva-p2.jpg",
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/3a/carolina-lourenco-da-silva-p3.jpg"
+      "/imagens/3a/carolina-lourenco-da-silva-p1.jpg",
+      "/imagens/3a/carolina-lourenco-da-silva-p2.jpg",
+      "/imagens/3a/carolina-lourenco-da-silva-p3.jpg"
     ]
   },
   {
@@ -361,7 +361,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 3,
     "nomeCompleto": "CATARINA PEREIRA LOPES",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/3a/catarina-pereira-lopes.pdf",
+    "pdfUrl": "/pdfs/3a/catarina-pereira-lopes.pdf",
     "paginas": 2,
     "nivel": 5,
     "conceitoNivel": "Domínio do gênero e expressividade",
@@ -388,8 +388,8 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Revisar a uniformidade do tempo verbal (manter todo o relato no passado) e a grafia de algumas palavras."
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/3a/catarina-pereira-lopes-p1.jpg",
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/3a/catarina-pereira-lopes-p2.jpg"
+      "/imagens/3a/catarina-pereira-lopes-p1.jpg",
+      "/imagens/3a/catarina-pereira-lopes-p2.jpg"
     ]
   },
   {
@@ -400,7 +400,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 3,
     "nomeCompleto": "DAVI ANSELMO DE SOUSA",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/3a/davi-anselmo-de-sousa.pdf",
+    "pdfUrl": "/pdfs/3a/davi-anselmo-de-sousa.pdf",
     "paginas": 2,
     "nivel": 5,
     "conceitoNivel": "Domínio do gênero e expressividade",
@@ -427,8 +427,8 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Orientar a abertura de novos parágrafos nas trocas de turno dos personagens."
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/3a/davi-anselmo-de-sousa-p1.jpg",
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/3a/davi-anselmo-de-sousa-p2.jpg"
+      "/imagens/3a/davi-anselmo-de-sousa-p1.jpg",
+      "/imagens/3a/davi-anselmo-de-sousa-p2.jpg"
     ]
   },
   {
@@ -439,7 +439,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 3,
     "nomeCompleto": "DAVY LORENZZO DE JESÚS OLIVEIRA SILVA",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/3a/davy-lorenzzo-de-jesus-oliveira-silva.pdf",
+    "pdfUrl": "/pdfs/3a/davy-lorenzzo-de-jesus-oliveira-silva.pdf",
     "paginas": 2,
     "nivel": 5,
     "conceitoNivel": "Domínio do gênero e expressividade",
@@ -466,8 +466,8 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Praticar a revisão ortográfica de palavras como 'impossível' (m antes de p/b) e o uso de '-am' no passado ('voltaram')."
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/3a/davy-lorenzzo-de-jesus-oliveira-silva-p1.jpg",
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/3a/davy-lorenzzo-de-jesus-oliveira-silva-p2.jpg"
+      "/imagens/3a/davy-lorenzzo-de-jesus-oliveira-silva-p1.jpg",
+      "/imagens/3a/davy-lorenzzo-de-jesus-oliveira-silva-p2.jpg"
     ]
   },
   {
@@ -500,7 +500,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 3,
     "nomeCompleto": "GIOVANNA ZULLO DA SILVA",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/3a/giovanna-zullo-da-silva.pdf",
+    "pdfUrl": "/pdfs/3a/giovanna-zullo-da-silva.pdf",
     "paginas": 2,
     "nivel": 5,
     "conceitoNivel": "Domínio do gênero e expressividade",
@@ -527,8 +527,8 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Praticar a divisão em parágrafos para separar as falas da narração."
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/3a/giovanna-zullo-da-silva-p1.jpg",
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/3a/giovanna-zullo-da-silva-p2.jpg"
+      "/imagens/3a/giovanna-zullo-da-silva-p1.jpg",
+      "/imagens/3a/giovanna-zullo-da-silva-p2.jpg"
     ]
   },
   {
@@ -539,7 +539,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 3,
     "nomeCompleto": "GUSTTAVO SÁ MOURA GRACIANO",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/3a/gusttavo-sa-moura-graciano.pdf",
+    "pdfUrl": "/pdfs/3a/gusttavo-sa-moura-graciano.pdf",
     "paginas": 2,
     "nivel": 4,
     "conceitoNivel": "Boa compreensão e coerência",
@@ -566,8 +566,8 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Praticar a grafia de palavras com nasalização e consoantes sonoras/surdas (ex.: 'fazendo', 'jantar', 'abraço', 'maldição')."
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/3a/gusttavo-sa-moura-graciano-p1.jpg",
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/3a/gusttavo-sa-moura-graciano-p2.jpg"
+      "/imagens/3a/gusttavo-sa-moura-graciano-p1.jpg",
+      "/imagens/3a/gusttavo-sa-moura-graciano-p2.jpg"
     ]
   },
   {
@@ -578,7 +578,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 3,
     "nomeCompleto": "HELENA COSTA DA FONSECA",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/3a/helena-costa-da-fonseca.pdf",
+    "pdfUrl": "/pdfs/3a/helena-costa-da-fonseca.pdf",
     "paginas": 2,
     "nivel": 4,
     "conceitoNivel": "Boa compreensão e coerência",
@@ -605,8 +605,8 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Revisar encontros consonantais e dígrafos em palavras frequentes ('porta', 'filha', 'escondeu', 'reconheceu')."
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/3a/helena-costa-da-fonseca-p1.jpg",
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/3a/helena-costa-da-fonseca-p2.jpg"
+      "/imagens/3a/helena-costa-da-fonseca-p1.jpg",
+      "/imagens/3a/helena-costa-da-fonseca-p2.jpg"
     ]
   },
   {
@@ -617,7 +617,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 3,
     "nomeCompleto": "IURY COCEV ARCANJO",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/3a/iury-cocev-arcanjo.pdf",
+    "pdfUrl": "/pdfs/3a/iury-cocev-arcanjo.pdf",
     "paginas": 2,
     "nivel": 4,
     "conceitoNivel": "Boa compreensão e coerência",
@@ -644,8 +644,8 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Revisar a ortografia de palavras com nasalização (anãozinho, instante, procurando)"
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/3a/iury-cocev-arcanjo-p1.jpg",
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/3a/iury-cocev-arcanjo-p2.jpg"
+      "/imagens/3a/iury-cocev-arcanjo-p1.jpg",
+      "/imagens/3a/iury-cocev-arcanjo-p2.jpg"
     ]
   },
   {
@@ -656,7 +656,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 3,
     "nomeCompleto": "JOÃO GABRIEL FERREIRA DE SOUSA",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/3a/joao-gabriel-ferreira-de-sousa.pdf",
+    "pdfUrl": "/pdfs/3a/joao-gabriel-ferreira-de-sousa.pdf",
     "paginas": 2,
     "nivel": 5,
     "conceitoNivel": "Domínio do gênero e expressividade",
@@ -683,8 +683,8 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Trabalhar a diferenciação entre 'ão' e 'am' nos verbos no passado (chegaram, comeram, viraram)"
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/3a/joao-gabriel-ferreira-de-sousa-p1.jpg",
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/3a/joao-gabriel-ferreira-de-sousa-p2.jpg"
+      "/imagens/3a/joao-gabriel-ferreira-de-sousa-p1.jpg",
+      "/imagens/3a/joao-gabriel-ferreira-de-sousa-p2.jpg"
     ]
   },
   {
@@ -695,7 +695,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 3,
     "nomeCompleto": "LÁZARO BUENO GOMES",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/3a/lazaro-bueno-gomes.pdf",
+    "pdfUrl": "/pdfs/3a/lazaro-bueno-gomes.pdf",
     "paginas": 2,
     "nivel": 5,
     "conceitoNivel": "Domínio do gênero e expressividade",
@@ -722,8 +722,8 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Revisar a grafia de palavras frequentes como 'último', 'experimentou' e 'reconheceu'"
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/3a/lazaro-bueno-gomes-p1.jpg",
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/3a/lazaro-bueno-gomes-p2.jpg"
+      "/imagens/3a/lazaro-bueno-gomes-p1.jpg",
+      "/imagens/3a/lazaro-bueno-gomes-p2.jpg"
     ]
   },
   {
@@ -734,7 +734,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 3,
     "nomeCompleto": "LETÍCIA FREITAS MAIA",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/3a/leticia-freitas-maia.pdf",
+    "pdfUrl": "/pdfs/3a/leticia-freitas-maia.pdf",
     "paginas": 2,
     "nivel": 5,
     "conceitoNivel": "Domínio do gênero e expressividade",
@@ -761,8 +761,8 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Revisar a ortografia de 'experimentou', 'último' e 'surpresa'"
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/3a/leticia-freitas-maia-p1.jpg",
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/3a/leticia-freitas-maia-p2.jpg"
+      "/imagens/3a/leticia-freitas-maia-p1.jpg",
+      "/imagens/3a/leticia-freitas-maia-p2.jpg"
     ]
   },
   {
@@ -773,7 +773,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 3,
     "nomeCompleto": "LORENA ARAÚJO DOMINGUES",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/3a/lorena-araujo-domingues.pdf",
+    "pdfUrl": "/pdfs/3a/lorena-araujo-domingues.pdf",
     "paginas": 2,
     "nivel": 4,
     "conceitoNivel": "Boa compreensão e coerência",
@@ -800,8 +800,8 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Substituir a repetição de 'aí' por outros marcadores temporais"
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/3a/lorena-araujo-domingues-p1.jpg",
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/3a/lorena-araujo-domingues-p2.jpg"
+      "/imagens/3a/lorena-araujo-domingues-p1.jpg",
+      "/imagens/3a/lorena-araujo-domingues-p2.jpg"
     ]
   },
   {
@@ -812,7 +812,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 3,
     "nomeCompleto": "LORENZO MENDES DE ANDRADE",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/3a/lorenzo-mendes-de-andrade.pdf",
+    "pdfUrl": "/pdfs/3a/lorenzo-mendes-de-andrade.pdf",
     "paginas": 1,
     "nivel": 2,
     "conceitoNivel": "Organização textual elementar",
@@ -839,7 +839,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Praticar a grafia de encontros consonantais e nasais (envenenada, desmaiou, voltou)"
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/3a/lorenzo-mendes-de-andrade-p1.jpg"
+      "/imagens/3a/lorenzo-mendes-de-andrade-p1.jpg"
     ]
   },
   {
@@ -850,7 +850,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 3,
     "nomeCompleto": "LORENZO OLIVEIRA MOTA",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/3a/lorenzo-oliveira-mota.pdf",
+    "pdfUrl": "/pdfs/3a/lorenzo-oliveira-mota.pdf",
     "paginas": 2,
     "nivel": 5,
     "conceitoNivel": "Domínio do gênero e expressividade",
@@ -877,8 +877,8 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Refinar a grafia de poucas palavras com troca de letras (prato, sede, porta, outra vez)"
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/3a/lorenzo-oliveira-mota-p1.jpg",
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/3a/lorenzo-oliveira-mota-p2.jpg"
+      "/imagens/3a/lorenzo-oliveira-mota-p1.jpg",
+      "/imagens/3a/lorenzo-oliveira-mota-p2.jpg"
     ]
   },
   {
@@ -889,7 +889,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 3,
     "nomeCompleto": "LUIZA FERNANDES DA COSTA",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/3a/luiza-fernandes-da-costa.pdf",
+    "pdfUrl": "/pdfs/3a/luiza-fernandes-da-costa.pdf",
     "paginas": 2,
     "nivel": 3,
     "conceitoNivel": "Compreensão razoável",
@@ -916,8 +916,8 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Consolidar a ortografia de palavras como 'o que', 'e', 'se desfez' e 'sempre'"
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/3a/luiza-fernandes-da-costa-p1.jpg",
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/3a/luiza-fernandes-da-costa-p2.jpg"
+      "/imagens/3a/luiza-fernandes-da-costa-p1.jpg",
+      "/imagens/3a/luiza-fernandes-da-costa-p2.jpg"
     ]
   },
   {
@@ -928,7 +928,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 3,
     "nomeCompleto": "MARIA EDUARDA LOPES CAMPOS",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/3a/maria-eduarda-lopes-campos.pdf",
+    "pdfUrl": "/pdfs/3a/maria-eduarda-lopes-campos.pdf",
     "paginas": 1,
     "nivel": 5,
     "conceitoNivel": "Domínio do gênero e expressividade",
@@ -955,7 +955,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Revisar a grafia de algumas palavras com apoio silábico (escondeu, corvo, abraço, foram)"
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/3a/maria-eduarda-lopes-campos-p1.jpg"
+      "/imagens/3a/maria-eduarda-lopes-campos-p1.jpg"
     ]
   },
   {
@@ -966,7 +966,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 3,
     "nomeCompleto": "NATALIA DA CRUZ ROCHA",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/3a/natalia-da-cruz-rocha.pdf",
+    "pdfUrl": "/pdfs/3a/natalia-da-cruz-rocha.pdf",
     "paginas": 2,
     "nivel": 5,
     "conceitoNivel": "Domínio do gênero e expressividade",
@@ -993,8 +993,8 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Atentar para o acento agudo em 'último' e o uso de travessão na fala do sétimo corvo"
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/3a/natalia-da-cruz-rocha-p1.jpg",
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/3a/natalia-da-cruz-rocha-p2.jpg"
+      "/imagens/3a/natalia-da-cruz-rocha-p1.jpg",
+      "/imagens/3a/natalia-da-cruz-rocha-p2.jpg"
     ]
   },
   {
@@ -1005,7 +1005,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 3,
     "nomeCompleto": "PEDRO MIGUEL AVEDISSIAN",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/3a/pedro-miguel-avedissian.pdf",
+    "pdfUrl": "/pdfs/3a/pedro-miguel-avedissian.pdf",
     "paginas": 2,
     "nivel": 3,
     "conceitoNivel": "Compreensão razoável",
@@ -1032,8 +1032,8 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Revisar a ortografia de palavras com 's/z' e 'u/l' (paraíso, Jesus, cinzas, calma)"
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/3a/pedro-miguel-avedissian-p1.jpg",
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/3a/pedro-miguel-avedissian-p2.jpg"
+      "/imagens/3a/pedro-miguel-avedissian-p1.jpg",
+      "/imagens/3a/pedro-miguel-avedissian-p2.jpg"
     ]
   },
   {
@@ -1044,7 +1044,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 3,
     "nomeCompleto": "SAMANTHA FLORIANO DE ARAUJO",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/3a/samantha-floriano-de-araujo.pdf",
+    "pdfUrl": "/pdfs/3a/samantha-floriano-de-araujo.pdf",
     "paginas": 2,
     "nivel": 4,
     "conceitoNivel": "Boa compreensão e coerência",
@@ -1071,8 +1071,8 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Revisar a grafia de palavras como 'então', 'experimentou', 'último' e 'atrás'"
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/3a/samantha-floriano-de-araujo-p1.jpg",
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/3a/samantha-floriano-de-araujo-p2.jpg"
+      "/imagens/3a/samantha-floriano-de-araujo-p1.jpg",
+      "/imagens/3a/samantha-floriano-de-araujo-p2.jpg"
     ]
   },
   {
@@ -1083,7 +1083,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 3,
     "nomeCompleto": "SAMUEL CANDIDO PACHECO",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/3a/samuel-candido-pacheco.pdf",
+    "pdfUrl": "/pdfs/3a/samuel-candido-pacheco.pdf",
     "paginas": 2,
     "nivel": 4,
     "conceitoNivel": "Boa compreensão e coerência",
@@ -1110,8 +1110,8 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Detalhar o momento em que a menina prova os pratos antes da chegada dos corvos"
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/3a/samuel-candido-pacheco-p1.jpg",
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/3a/samuel-candido-pacheco-p2.jpg"
+      "/imagens/3a/samuel-candido-pacheco-p1.jpg",
+      "/imagens/3a/samuel-candido-pacheco-p2.jpg"
     ]
   },
   {
@@ -1122,7 +1122,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 3,
     "nomeCompleto": "THÉO AARON GOTTARDI FERREIRA",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/3a/theo-aaron-gottardi-ferreira.pdf",
+    "pdfUrl": "/pdfs/3a/theo-aaron-gottardi-ferreira.pdf",
     "paginas": 2,
     "nivel": 5,
     "conceitoNivel": "Domínio do gênero e expressividade",
@@ -1149,8 +1149,8 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Revisar a grafia de palavras com 'u/l' e 's/ç' (anel, voltando, feitiço, abraçam)"
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/3a/theo-aaron-gottardi-ferreira-p1.jpg",
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/3a/theo-aaron-gottardi-ferreira-p2.jpg"
+      "/imagens/3a/theo-aaron-gottardi-ferreira-p1.jpg",
+      "/imagens/3a/theo-aaron-gottardi-ferreira-p2.jpg"
     ]
   },
   {
@@ -1161,7 +1161,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 3,
     "nomeCompleto": "VALENTINA PORFÍRIO CAVALCANTE",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/3a/valentina-porfirio-cavalcante.pdf",
+    "pdfUrl": "/pdfs/3a/valentina-porfirio-cavalcante.pdf",
     "paginas": 2,
     "nivel": 4,
     "conceitoNivel": "Boa compreensão e coerência",
@@ -1188,8 +1188,8 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Explorar o uso de parágrafos, dois-pontos e travessão para destacar os diálogos"
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/3a/valentina-porfirio-cavalcante-p1.jpg",
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/3a/valentina-porfirio-cavalcante-p2.jpg"
+      "/imagens/3a/valentina-porfirio-cavalcante-p1.jpg",
+      "/imagens/3a/valentina-porfirio-cavalcante-p2.jpg"
     ]
   },
   {
@@ -1200,7 +1200,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 4,
     "nomeCompleto": "ALEXIA ASHELEN VALDEZ GARECA",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/4a/alexia-ashelen-valdez-gareca.pdf",
+    "pdfUrl": "/pdfs/4a/alexia-ashelen-valdez-gareca.pdf",
     "paginas": 1,
     "nivel": 5,
     "conceitoNivel": "Domínio do gênero e expressividade",
@@ -1227,7 +1227,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Orientar a divisão do relato em parágrafos para separar os diferentes momentos do dia."
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/4a/alexia-ashelen-valdez-gareca-p1.jpg"
+      "/imagens/4a/alexia-ashelen-valdez-gareca-p1.jpg"
     ],
     "temaRelato": "Passeio / Viagem / Aniversário"
   },
@@ -1239,7 +1239,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 4,
     "nomeCompleto": "ALICIA GONZAGA DOS SANTOS",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/4a/alicia-gonzaga-dos-santos.pdf",
+    "pdfUrl": "/pdfs/4a/alicia-gonzaga-dos-santos.pdf",
     "paginas": 1,
     "nivel": 5,
     "conceitoNivel": "Domínio do gênero e expressividade",
@@ -1265,7 +1265,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Orientar a divisão do texto em parágrafos temáticos (preparativos, chegada das amigas, brincadeiras e encerramento) para dar ainda mais leveza visual à leitura."
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/4a/alicia-gonzaga-dos-santos-p1.jpg"
+      "/imagens/4a/alicia-gonzaga-dos-santos-p1.jpg"
     ],
     "temaRelato": "Passeio / Viagem / Aniversário"
   },
@@ -1277,7 +1277,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 4,
     "nomeCompleto": "ANDRÉ FELIPE RODRIGUES CAZUZÉ",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/4a/andre-felipe-rodrigues-cazuze.pdf",
+    "pdfUrl": "/pdfs/4a/andre-felipe-rodrigues-cazuze.pdf",
     "paginas": 1,
     "nivel": 5,
     "conceitoNivel": "Domínio do gênero e expressividade",
@@ -1304,7 +1304,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Revisar pontualmente o uso de inicial maiúscula no começo do texto e grafias como 'a gente' e 'toboágua'."
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/4a/andre-felipe-rodrigues-cazuze-p1.jpg"
+      "/imagens/4a/andre-felipe-rodrigues-cazuze-p1.jpg"
     ],
     "temaRelato": "Passeio / Viagem / Aniversário"
   },
@@ -1316,7 +1316,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 4,
     "nomeCompleto": "BERNARDO DOS ANJOS ACCULA",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/4a/bernardo-dos-anjos-accula.pdf",
+    "pdfUrl": "/pdfs/4a/bernardo-dos-anjos-accula.pdf",
     "paginas": 1,
     "nivel": 5,
     "conceitoNivel": "Domínio do gênero e expressividade",
@@ -1343,7 +1343,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Revisar de forma leve pequenas grafias como 'a gente' (separado) e 'de novo'."
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/4a/bernardo-dos-anjos-accula-p1.jpg"
+      "/imagens/4a/bernardo-dos-anjos-accula-p1.jpg"
     ],
     "temaRelato": "Brincadeiras em casa com amigos e família"
   },
@@ -1355,7 +1355,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 4,
     "nomeCompleto": "BERNARDO OLIVEIRA LIMA",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/4a/bernardo-oliveira-lima.pdf",
+    "pdfUrl": "/pdfs/4a/bernardo-oliveira-lima.pdf",
     "paginas": 1,
     "nivel": 4,
     "conceitoNivel": "Boa compreensão e coerência",
@@ -1380,7 +1380,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Estimular a escrita de um desfecho para a última frase ('e depois jogamos...') contando como foi a despedida e como se sentiu ao final do dia."
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/4a/bernardo-oliveira-lima-p1.jpg"
+      "/imagens/4a/bernardo-oliveira-lima-p1.jpg"
     ],
     "temaRelato": "Futebol / Queimada / Esportes"
   },
@@ -1392,7 +1392,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 4,
     "nomeCompleto": "CHIARA REGINA DIAS DA SILVA TARDIOLI",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/4a/chiara-regina-dias-da-silva-tardioli.pdf",
+    "pdfUrl": "/pdfs/4a/chiara-regina-dias-da-silva-tardioli.pdf",
     "paginas": 1,
     "nivel": 5,
     "conceitoNivel": "Domínio do gênero e expressividade",
@@ -1418,7 +1418,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Valorizar a autonomia narrativa e propor que explore ainda mais suas emoções pessoais ao longo dos passeios (por exemplo, o que sentiu ao tocar no bicho-pau)."
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/4a/chiara-regina-dias-da-silva-tardioli-p1.jpg"
+      "/imagens/4a/chiara-regina-dias-da-silva-tardioli-p1.jpg"
     ],
     "temaRelato": "Passeio / Viagem / Aniversário"
   },
@@ -1430,7 +1430,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 4,
     "nomeCompleto": "DAVI GABRIEL DA SILVA CANTON",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/4a/davi-gabriel-da-silva-canton.pdf",
+    "pdfUrl": "/pdfs/4a/davi-gabriel-da-silva-canton.pdf",
     "paginas": 1,
     "nivel": 4,
     "conceitoNivel": "Boa compreensão e coerência",
@@ -1456,7 +1456,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Trabalhar gradualmente a substituição de repetições de 'aí' por outros conectivos e pontos finais."
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/4a/davi-gabriel-da-silva-canton-p1.jpg"
+      "/imagens/4a/davi-gabriel-da-silva-canton-p1.jpg"
     ],
     "temaRelato": "Passeio / Viagem / Aniversário"
   },
@@ -1468,7 +1468,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 4,
     "nomeCompleto": "ELISA JERONYMO FERREIRA",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/4a/elisa-jeronymo-ferreira.pdf",
+    "pdfUrl": "/pdfs/4a/elisa-jeronymo-ferreira.pdf",
     "paginas": 1,
     "nivel": 5,
     "conceitoNivel": "Domínio do gênero e expressividade",
@@ -1493,7 +1493,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Orientar a separação das duas experiências em parágrafos ainda mais nítidos, reforçando o uso do ponto final entre ideias."
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/4a/elisa-jeronymo-ferreira-p1.jpg"
+      "/imagens/4a/elisa-jeronymo-ferreira-p1.jpg"
     ],
     "temaRelato": "Passeio / Viagem / Aniversário"
   },
@@ -1505,7 +1505,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 4,
     "nomeCompleto": "EMANUELLY APARECIDA MENDES DA SILVA",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/4a/emanuelly-aparecida-mendes-da-silva.pdf",
+    "pdfUrl": "/pdfs/4a/emanuelly-aparecida-mendes-da-silva.pdf",
     "paginas": 1,
     "nivel": 4,
     "conceitoNivel": "Boa compreensão e coerência",
@@ -1532,7 +1532,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Apoiar a revisão ortográfica com foco em trocas de consoantes surdas/sonoras (como p/b, f/v, c/g) e marcação de nasalidade."
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/4a/emanuelly-aparecida-mendes-da-silva-p1.jpg"
+      "/imagens/4a/emanuelly-aparecida-mendes-da-silva-p1.jpg"
     ],
     "temaRelato": "Pega-pega / Esconde-esconde"
   },
@@ -1544,7 +1544,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 4,
     "nomeCompleto": "FELIPE MOTA ABREU",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/4a/felipe-mota-abreu.pdf",
+    "pdfUrl": "/pdfs/4a/felipe-mota-abreu.pdf",
     "paginas": 1,
     "nivel": 5,
     "conceitoNivel": "Domínio do gênero e expressividade",
@@ -1571,7 +1571,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Incentivar o traçado mais firme do lápis para facilitar a leitura das produções."
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/4a/felipe-mota-abreu-p1.jpg"
+      "/imagens/4a/felipe-mota-abreu-p1.jpg"
     ],
     "temaRelato": "Futebol / Queimada / Esportes"
   },
@@ -1583,7 +1583,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 4,
     "nomeCompleto": "HELLENA DE SOUZA OLIVEIRA",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/4a/hellena-de-souza-oliveira.pdf",
+    "pdfUrl": "/pdfs/4a/hellena-de-souza-oliveira.pdf",
     "paginas": 1,
     "nivel": 5,
     "conceitoNivel": "Domínio do gênero e expressividade",
@@ -1608,7 +1608,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Sugerir o acréscimo de uma frase final de encerramento sobre a volta do passeio para arredondar ainda mais o desfecho do último parágrafo."
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/4a/hellena-de-souza-oliveira-p1.jpg"
+      "/imagens/4a/hellena-de-souza-oliveira-p1.jpg"
     ],
     "temaRelato": "Brincadeiras com amigos na escola ou rua"
   },
@@ -1620,7 +1620,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 4,
     "nomeCompleto": "HELOÍSA MOREIRA DA COSTA",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/4a/heloisa-moreira-da-costa.pdf",
+    "pdfUrl": "/pdfs/4a/heloisa-moreira-da-costa.pdf",
     "paginas": 1,
     "nivel": 5,
     "conceitoNivel": "Domínio do gênero e expressividade",
@@ -1647,7 +1647,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Revisar pontualmente a concordância verbal ('nossos pais deram boa noite', 'dormimos tranquilamente')."
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/4a/heloisa-moreira-da-costa-p1.jpg"
+      "/imagens/4a/heloisa-moreira-da-costa-p1.jpg"
     ],
     "temaRelato": "Pega-pega / Esconde-esconde"
   },
@@ -1659,7 +1659,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 4,
     "nomeCompleto": "HENRIQUE DE MESSAS RAMOS",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/4a/henrique-de-messas-ramos.pdf",
+    "pdfUrl": "/pdfs/4a/henrique-de-messas-ramos.pdf",
     "paginas": 1,
     "nivel": 4,
     "conceitoNivel": "Boa compreensão e coerência",
@@ -1686,7 +1686,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Trabalhar a concordância verbal ('nós fizemos', 'eu fui') e o uso da pontuação para diminuir a sequência contínua de 'e'."
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/4a/henrique-de-messas-ramos-p1.jpg"
+      "/imagens/4a/henrique-de-messas-ramos-p1.jpg"
     ],
     "temaRelato": "Passeio / Viagem / Aniversário"
   },
@@ -1698,7 +1698,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 4,
     "nomeCompleto": "ISABELLE SAORI BORGES PERREGIL",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/4a/isabelle-saori-borges-perregil.pdf",
+    "pdfUrl": "/pdfs/4a/isabelle-saori-borges-perregil.pdf",
     "paginas": 1,
     "nivel": 4,
     "conceitoNivel": "Boa compreensão e coerência",
@@ -1725,7 +1725,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Revisar pequenas trocas ortográficas ('durante', 'começamos', 'acolhida', 'feliz', 'acabamos')."
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/4a/isabelle-saori-borges-perregil-p1.jpg"
+      "/imagens/4a/isabelle-saori-borges-perregil-p1.jpg"
     ],
     "temaRelato": "Jogos eletrônicos / Tabuleiro"
   },
@@ -1737,7 +1737,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 4,
     "nomeCompleto": "ISAQUE ARAUJO DE OLIVEIRA",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/4a/isaque-araujo-de-oliveira.pdf",
+    "pdfUrl": "/pdfs/4a/isaque-araujo-de-oliveira.pdf",
     "paginas": 1,
     "nivel": 5,
     "conceitoNivel": "Domínio do gênero e expressividade",
@@ -1764,7 +1764,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Revisar pontualmente o uso de maiúsculas no meio das frases e a grafia de 'nuggets', 'piscina', 'lasanha' e 'mas'."
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/4a/isaque-araujo-de-oliveira-p1.jpg"
+      "/imagens/4a/isaque-araujo-de-oliveira-p1.jpg"
     ],
     "temaRelato": "Futebol / Queimada / Esportes"
   },
@@ -1776,7 +1776,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 4,
     "nomeCompleto": "LAVÍNIA OLIVEIRA DE FARIAS",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/4a/lavinia-oliveira-de-farias.pdf",
+    "pdfUrl": "/pdfs/4a/lavinia-oliveira-de-farias.pdf",
     "paginas": 1,
     "nivel": 5,
     "conceitoNivel": "Domínio do gênero e expressividade",
@@ -1801,7 +1801,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Praticar a segmentação em frases menores e parágrafos, substituindo alguns 'e aí' por pontos finais e novos marcadores de tempo."
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/4a/lavinia-oliveira-de-farias-p1.jpg"
+      "/imagens/4a/lavinia-oliveira-de-farias-p1.jpg"
     ],
     "temaRelato": "Brincadeiras com amigos na escola ou rua"
   },
@@ -1813,7 +1813,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 4,
     "nomeCompleto": "LEO SILVA SENA",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/4a/leo-silva-sena.pdf",
+    "pdfUrl": "/pdfs/4a/leo-silva-sena.pdf",
     "paginas": 1,
     "nivel": 4,
     "conceitoNivel": "Boa compreensão e coerência",
@@ -1840,7 +1840,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Apoiar a grafia padrão de palavras como 'pique-esconde', 'esconde', 'difícil' e 'brincadeira'."
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/4a/leo-silva-sena-p1.jpg"
+      "/imagens/4a/leo-silva-sena-p1.jpg"
     ],
     "temaRelato": "Pega-pega / Esconde-esconde"
   },
@@ -1852,7 +1852,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 4,
     "nomeCompleto": "LUIZ FELYPE NASCIMENTO DA SILVA",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/4a/luiz-felype-nascimento-da-silva.pdf",
+    "pdfUrl": "/pdfs/4a/luiz-felype-nascimento-da-silva.pdf",
     "paginas": 1,
     "nivel": 5,
     "conceitoNivel": "Domínio do gênero e expressividade",
@@ -1879,7 +1879,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Revisar a grafia de termos como 'carros', 'fomos', 'comeu', 'mas' e 'felizmente'."
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/4a/luiz-felype-nascimento-da-silva-p1.jpg"
+      "/imagens/4a/luiz-felype-nascimento-da-silva-p1.jpg"
     ],
     "temaRelato": "Brincadeiras com amigos na escola ou rua"
   },
@@ -1891,7 +1891,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 4,
     "nomeCompleto": "MANUELA MOREIRA LIMEIRA",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/4a/manuela-moreira-limeira.pdf",
+    "pdfUrl": "/pdfs/4a/manuela-moreira-limeira.pdf",
     "paginas": 1,
     "nivel": 5,
     "conceitoNivel": "Domínio do gênero e expressividade",
@@ -1918,7 +1918,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Explorar o uso de vírgulas em enumerações e pequenas pausas entre as ações."
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/4a/manuela-moreira-limeira-p1.jpg"
+      "/imagens/4a/manuela-moreira-limeira-p1.jpg"
     ],
     "temaRelato": "Passeio / Viagem / Aniversário"
   },
@@ -1930,7 +1930,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 4,
     "nomeCompleto": "MARIA CLARA DE LIMA VENÂNCIO",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/4a/maria-clara-de-lima-venancio.pdf",
+    "pdfUrl": "/pdfs/4a/maria-clara-de-lima-venancio.pdf",
     "paginas": 1,
     "nivel": 4,
     "conceitoNivel": "Boa compreensão e coerência",
@@ -1957,7 +1957,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Substituir gradualmente repetições de 'aí' por conectivos variados ('então', 'depois', 'em seguida') e inserir pontuação entre os períodos."
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/4a/maria-clara-de-lima-venancio-p1.jpg"
+      "/imagens/4a/maria-clara-de-lima-venancio-p1.jpg"
     ],
     "temaRelato": "Brincadeiras com amigos na escola ou rua"
   },
@@ -1969,7 +1969,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 4,
     "nomeCompleto": "MARIA LUIZA FERREIRA PERLIN",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/4a/maria-luiza-ferreira-perlin.pdf",
+    "pdfUrl": "/pdfs/4a/maria-luiza-ferreira-perlin.pdf",
     "paginas": 1,
     "nivel": 4,
     "conceitoNivel": "Boa compreensão e coerência",
@@ -1996,7 +1996,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Reforçar o uso de maiúsculas apenas em início de frase e nomes próprios, além da pontuação entre as frases."
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/4a/maria-luiza-ferreira-perlin-p1.jpg"
+      "/imagens/4a/maria-luiza-ferreira-perlin-p1.jpg"
     ],
     "temaRelato": "Brincadeiras com amigos na escola ou rua"
   },
@@ -2008,7 +2008,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 4,
     "nomeCompleto": "MARINA PEREIRA DA SILVA",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/4a/marina-pereira-da-silva.pdf",
+    "pdfUrl": "/pdfs/4a/marina-pereira-da-silva.pdf",
     "paginas": 1,
     "nivel": 4,
     "conceitoNivel": "Boa compreensão e coerência",
@@ -2035,7 +2035,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Apoiar a revisão ortográfica de palavras como 'obedecer', 'brincava', 'através', 'diversão' e 'jeito'."
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/4a/marina-pereira-da-silva-p1.jpg"
+      "/imagens/4a/marina-pereira-da-silva-p1.jpg"
     ],
     "temaRelato": "Brincadeiras com amigos na escola ou rua"
   },
@@ -2047,7 +2047,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 4,
     "nomeCompleto": "MELYSSA VICTÓRIA DOS SANTOS LIMA",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/4a/melyssa-victoria-dos-santos-lima.pdf",
+    "pdfUrl": "/pdfs/4a/melyssa-victoria-dos-santos-lima.pdf",
     "paginas": 1,
     "nivel": 3,
     "conceitoNivel": "Compreensão razoável em desenvolvimento",
@@ -2073,7 +2073,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Praticar a escrita com pressão mais firme do lápis e apoio na revisão da segmentação e legibilidade das palavras."
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/4a/melyssa-victoria-dos-santos-lima-p1.jpg"
+      "/imagens/4a/melyssa-victoria-dos-santos-lima-p1.jpg"
     ],
     "temaRelato": "Passeio / Viagem / Aniversário"
   },
@@ -2107,7 +2107,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 4,
     "nomeCompleto": "NOAH LUCAS VIANA LACERDA",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/4a/noah-lucas-viana-lacerda.pdf",
+    "pdfUrl": "/pdfs/4a/noah-lucas-viana-lacerda.pdf",
     "paginas": 1,
     "nivel": 5,
     "conceitoNivel": "Domínio do gênero e expressividade",
@@ -2132,7 +2132,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Trabalhar o uso de vírgulas, pontos finais e divisão em parágrafos para dar pausas à leitura de um texto tão rico em detalhes."
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/4a/noah-lucas-viana-lacerda-p1.jpg"
+      "/imagens/4a/noah-lucas-viana-lacerda-p1.jpg"
     ],
     "temaRelato": "Passeio / Viagem / Aniversário"
   },
@@ -2166,7 +2166,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 4,
     "nomeCompleto": "PEDRO HENRIQUE SOUZA DIAS",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/4a/pedro-henrique-souza-dias.pdf",
+    "pdfUrl": "/pdfs/4a/pedro-henrique-souza-dias.pdf",
     "paginas": 1,
     "nivel": 3,
     "conceitoNivel": "Compreensão razoável em desenvolvimento",
@@ -2192,7 +2192,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Estimular o uso de pontuação simples para separar as ideias sobre cada carta."
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/4a/pedro-henrique-souza-dias-p1.jpg"
+      "/imagens/4a/pedro-henrique-souza-dias-p1.jpg"
     ],
     "temaRelato": "Jogos eletrônicos / Tabuleiro"
   },
@@ -2204,7 +2204,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 4,
     "nomeCompleto": "PEDRO VITOR DA SILVA DE FONTE",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/4a/pedro-vitor-da-silva-de-fonte.pdf",
+    "pdfUrl": "/pdfs/4a/pedro-vitor-da-silva-de-fonte.pdf",
     "paginas": 1,
     "nivel": 5,
     "conceitoNivel": "Domínio do gênero e expressividade",
@@ -2231,7 +2231,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Refinar pontualmente grafias como 'a gente' (separado), 'lasanha à bolonhesa' e a concordância nominal."
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/4a/pedro-vitor-da-silva-de-fonte-p1.jpg"
+      "/imagens/4a/pedro-vitor-da-silva-de-fonte-p1.jpg"
     ],
     "temaRelato": "Passeio / Viagem / Aniversário"
   },
@@ -2265,7 +2265,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 4,
     "nomeCompleto": "SOFIA PEREIRA DA SILVA",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/4a/sofia-pereira-da-silva.pdf",
+    "pdfUrl": "/pdfs/4a/sofia-pereira-da-silva.pdf",
     "paginas": 1,
     "nivel": 5,
     "conceitoNivel": "Domínio do gênero e expressividade",
@@ -2292,7 +2292,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Revisar pontualmente o uso do pronome após preposição ('esperando por mim') e a grafia de 'passarinho'."
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/4a/sofia-pereira-da-silva-p1.jpg"
+      "/imagens/4a/sofia-pereira-da-silva-p1.jpg"
     ],
     "temaRelato": "Jogos eletrônicos / Tabuleiro"
   },
@@ -2304,7 +2304,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 4,
     "nomeCompleto": "THAUANY GOMES DOS SANTOS",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/4a/thauany-gomes-dos-santos.pdf",
+    "pdfUrl": "/pdfs/4a/thauany-gomes-dos-santos.pdf",
     "paginas": 1,
     "nivel": 5,
     "conceitoNivel": "Domínio do gênero e expressividade",
@@ -2331,7 +2331,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Revisar pontualmente a grafia de palavras frequentes como 'mas', 'piscina', 'versão' e 'a gente'."
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/4a/thauany-gomes-dos-santos-p1.jpg"
+      "/imagens/4a/thauany-gomes-dos-santos-p1.jpg"
     ],
     "temaRelato": "Passeio / Viagem / Aniversário"
   },
@@ -2343,7 +2343,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 4,
     "nomeCompleto": "YARA AUGUSTO SILVA",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/4a/yara-augusto-silva.pdf",
+    "pdfUrl": "/pdfs/4a/yara-augusto-silva.pdf",
     "paginas": 1,
     "nivel": 4,
     "conceitoNivel": "Boa compreensão e coerência",
@@ -2370,7 +2370,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Trabalhar gradualmente a ortografia de palavras frequentes do cotidiano infantil (como 'brincar', 'comigo', 'começou', 'esconde-esconde') e a pontuação de falas."
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/4a/yara-augusto-silva-p1.jpg"
+      "/imagens/4a/yara-augusto-silva-p1.jpg"
     ],
     "temaRelato": "Pega-pega / Esconde-esconde"
   },
@@ -2382,7 +2382,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 4,
     "nomeCompleto": "YASMIN VELOSO SOUZA DANTAS",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/4a/yasmin-veloso-souza-dantas.pdf",
+    "pdfUrl": "/pdfs/4a/yasmin-veloso-souza-dantas.pdf",
     "paginas": 1,
     "nivel": 4,
     "conceitoNivel": "Boa compreensão e coerência",
@@ -2407,7 +2407,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Propor que escolha um único episódio vivido (como o parque com o pai ou a piscina com os primos) para contar mais detalhes do que aconteceu e como terminou."
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/4a/yasmin-veloso-souza-dantas-p1.jpg"
+      "/imagens/4a/yasmin-veloso-souza-dantas-p1.jpg"
     ],
     "temaRelato": "Passeio / Viagem / Aniversário"
   },
@@ -2419,7 +2419,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 5,
     "nomeCompleto": "ALICE DOS SANTOS SIQUEIRA",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/5a/alice-dos-santos-siqueira.pdf",
+    "pdfUrl": "/pdfs/5a/alice-dos-santos-siqueira.pdf",
     "paginas": 1,
     "nivel": 4,
     "conceitoNivel": "Boa compreensão e argumentação",
@@ -2448,7 +2448,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Revisar a grafia completa da palavra 'pedestre' e o uso de pontuação e data no cabeçalho."
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/5a/alice-dos-santos-siqueira-p1.jpg"
+      "/imagens/5a/alice-dos-santos-siqueira-p1.jpg"
     ]
   },
   {
@@ -2459,7 +2459,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 5,
     "nomeCompleto": "ARTHUR SALVADOR CEZARIO SILVA",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/5a/arthur-salvador-cezario-silva.pdf",
+    "pdfUrl": "/pdfs/5a/arthur-salvador-cezario-silva.pdf",
     "paginas": 1,
     "nivel": 4,
     "conceitoNivel": "Boa compreensão e argumentação",
@@ -2489,7 +2489,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Revisar pontualmente grafias como 'prezado', 'travessia', 'também' e 'esperarei'."
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/5a/arthur-salvador-cezario-silva-p1.jpg"
+      "/imagens/5a/arthur-salvador-cezario-silva-p1.jpg"
     ]
   },
   {
@@ -2500,7 +2500,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 5,
     "nomeCompleto": "BRENDA AUGUSTO SILVA",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/5a/brenda-augusto-silva.pdf",
+    "pdfUrl": "/pdfs/5a/brenda-augusto-silva.pdf",
     "paginas": 1,
     "nivel": 5,
     "conceitoNivel": "Domínio do gênero e argumentação consistente",
@@ -2529,7 +2529,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Revisar pontualmente a grafia de palavras como 'precisam' e 'movimentação'."
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/5a/brenda-augusto-silva-p1.jpg"
+      "/imagens/5a/brenda-augusto-silva-p1.jpg"
     ]
   },
   {
@@ -2540,7 +2540,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 5,
     "nomeCompleto": "CATHARINA FURLAN",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/5a/catharina-furlan.pdf",
+    "pdfUrl": "/pdfs/5a/catharina-furlan.pdf",
     "paginas": 1,
     "nivel": 5,
     "conceitoNivel": "Domínio do gênero e argumentação consistente",
@@ -2568,7 +2568,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Refinar a concordância verbal e nominal em construções como 'passam muitos carros' e 'vocês poderiam'."
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/5a/catharina-furlan-p1.jpg"
+      "/imagens/5a/catharina-furlan-p1.jpg"
     ]
   },
   {
@@ -2579,7 +2579,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 5,
     "nomeCompleto": "CLAUDIO LUCAS SAMPAIO DE SOUZA",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/5a/claudio-lucas-sampaio-de-souza.pdf",
+    "pdfUrl": "/pdfs/5a/claudio-lucas-sampaio-de-souza.pdf",
     "paginas": 1,
     "nivel": 3,
     "conceitoNivel": "Compreensão razoável",
@@ -2606,7 +2606,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Ampliar a revisão ortográfica (ex.: 'olá', 'falar', 'machucar', 'sugiro', 'guardar') e evitar abreviações como 'q'."
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/5a/claudio-lucas-sampaio-de-souza-p1.jpg"
+      "/imagens/5a/claudio-lucas-sampaio-de-souza-p1.jpg"
     ]
   },
   {
@@ -2617,7 +2617,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 5,
     "nomeCompleto": "DAVI GUILHERME FRANCO FREIRE",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/5a/davi-guilherme-franco-freire.pdf",
+    "pdfUrl": "/pdfs/5a/davi-guilherme-franco-freire.pdf",
     "paginas": 1,
     "nivel": 3,
     "conceitoNivel": "Compreensão razoável",
@@ -2643,7 +2643,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Orientar a distinção entre 'porque' (explicação) e 'por que' nas justificativas."
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/5a/davi-guilherme-franco-freire-p1.jpg"
+      "/imagens/5a/davi-guilherme-franco-freire-p1.jpg"
     ]
   },
   {
@@ -2654,7 +2654,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 5,
     "nomeCompleto": "FABRICIO ARAMIS SPADARI DE OLIVEIRA",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/5a/fabricio-aramis-spadari-de-oliveira.pdf",
+    "pdfUrl": "/pdfs/5a/fabricio-aramis-spadari-de-oliveira.pdf",
     "paginas": 1,
     "nivel": 5,
     "conceitoNivel": "Domínio do gênero e argumentação consistente",
@@ -2682,7 +2682,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Ajustar no vocativo inicial o cargo da autoridade municipal ('Prezado Prefeito de São Paulo', em vez de 'Presidente'), mantendo a ótima referência à Prefeitura já feita no texto."
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/5a/fabricio-aramis-spadari-de-oliveira-p1.jpg"
+      "/imagens/5a/fabricio-aramis-spadari-de-oliveira-p1.jpg"
     ]
   },
   {
@@ -2693,7 +2693,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 5,
     "nomeCompleto": "GUILHERME SANTOS CASSIANO",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/5a/guilherme-santos-cassiano.pdf",
+    "pdfUrl": "/pdfs/5a/guilherme-santos-cassiano.pdf",
     "paginas": 1,
     "nivel": 3,
     "conceitoNivel": "Compreensão razoável",
@@ -2722,7 +2722,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Praticar a ortografia de termos-chave da proposta (ex.: 'prefeito', 'acidente', 'lombada', 'pedestre')."
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/5a/guilherme-santos-cassiano-p1.jpg"
+      "/imagens/5a/guilherme-santos-cassiano-p1.jpg"
     ]
   },
   {
@@ -2733,7 +2733,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 5,
     "nomeCompleto": "GUSTAVO DE OLIVEIRA BRUSETTI",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/5a/gustavo-de-oliveira-brusetti.pdf",
+    "pdfUrl": "/pdfs/5a/gustavo-de-oliveira-brusetti.pdf",
     "paginas": 1,
     "nivel": 5,
     "conceitoNivel": "Domínio do gênero e argumentação consistente",
@@ -2762,7 +2762,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Revisar a ortografia pontual de 'resultar', 'semáforos' e o uso de letras maiúsculas em nomes próprios."
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/5a/gustavo-de-oliveira-brusetti-p1.jpg"
+      "/imagens/5a/gustavo-de-oliveira-brusetti-p1.jpg"
     ]
   },
   {
@@ -2773,7 +2773,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 5,
     "nomeCompleto": "HADASSA SOPHIE NOVAES ALVES",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/5a/hadassa-sophie-novaes-alves.pdf",
+    "pdfUrl": "/pdfs/5a/hadassa-sophie-novaes-alves.pdf",
     "paginas": 1,
     "nivel": 5,
     "conceitoNivel": "Domínio do gênero e argumentação consistente",
@@ -2802,7 +2802,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Ajustar pequenos detalhes de pontuação (como o uso de dois-pontos ou vírgula antes de 'acidentes, atropelamento') e acentuação de 'rápido'."
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/5a/hadassa-sophie-novaes-alves-p1.jpg"
+      "/imagens/5a/hadassa-sophie-novaes-alves-p1.jpg"
     ]
   },
   {
@@ -2813,7 +2813,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 5,
     "nomeCompleto": "HEITOR BRENO SOUZA GERMANO",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/5a/heitor-breno-souza-germano.pdf",
+    "pdfUrl": "/pdfs/5a/heitor-breno-souza-germano.pdf",
     "paginas": 1,
     "nivel": 5,
     "conceitoNivel": "Domínio do gênero e argumentação consistente",
@@ -2842,7 +2842,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Atentar ao uso de vírgulas e pontos finais para separar as orações dentro dos parágrafos."
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/5a/heitor-breno-souza-germano-p1.jpg"
+      "/imagens/5a/heitor-breno-souza-germano-p1.jpg"
     ]
   },
   {
@@ -2853,7 +2853,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 5,
     "nomeCompleto": "HELOISA TEIXEIRA DA CRUZ",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/5a/heloisa-teixeira-da-cruz.pdf",
+    "pdfUrl": "/pdfs/5a/heloisa-teixeira-da-cruz.pdf",
     "paginas": 1,
     "nivel": 5,
     "conceitoNivel": "Domínio do gênero e argumentação consistente",
@@ -2881,7 +2881,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Revisar marcas de oralidade e ortografia pontual ('vocês façam', 'atenciosamente')."
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/5a/heloisa-teixeira-da-cruz-p1.jpg"
+      "/imagens/5a/heloisa-teixeira-da-cruz-p1.jpg"
     ]
   },
   {
@@ -2892,7 +2892,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 5,
     "nomeCompleto": "LAURA BANDEIRA BIASI",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/5a/laura-bandeira-biasi.pdf",
+    "pdfUrl": "/pdfs/5a/laura-bandeira-biasi.pdf",
     "paginas": 1,
     "nivel": 5,
     "conceitoNivel": "Domínio do gênero e argumentação consistente",
@@ -2919,7 +2919,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Detalhar brevemente o risco específico aos estudantes durante a travessia e ajustar iniciais maiúsculas após ponto."
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/5a/laura-bandeira-biasi-p1.jpg"
+      "/imagens/5a/laura-bandeira-biasi-p1.jpg"
     ]
   },
   {
@@ -2930,7 +2930,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 5,
     "nomeCompleto": "LORENA DUARTE AFONSO SANTANA",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/5a/lorena-duarte-afonso-santana.pdf",
+    "pdfUrl": "/pdfs/5a/lorena-duarte-afonso-santana.pdf",
     "paginas": 1,
     "nivel": 5,
     "conceitoNivel": "Domínio do gênero e argumentação consistente",
@@ -2958,7 +2958,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Revisar a grafia de palavras como 'faixa', 'atropelamento' e 'sugiro'."
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/5a/lorena-duarte-afonso-santana-p1.jpg"
+      "/imagens/5a/lorena-duarte-afonso-santana-p1.jpg"
     ]
   },
   {
@@ -2969,7 +2969,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 5,
     "nomeCompleto": "LUANA DA SILVA BELETATO",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/5a/luana-da-silva-beletato.pdf",
+    "pdfUrl": "/pdfs/5a/luana-da-silva-beletato.pdf",
     "paginas": 1,
     "nivel": 5,
     "conceitoNivel": "Domínio do gênero e argumentação consistente",
@@ -2998,7 +2998,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Acrescentar uma fórmula de despedida e assinatura ao final da carta e revisar concordâncias pontuais ('venho', 'muitos alunos', 'providências')."
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/5a/luana-da-silva-beletato-p1.jpg"
+      "/imagens/5a/luana-da-silva-beletato-p1.jpg"
     ]
   },
   {
@@ -3009,7 +3009,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 5,
     "nomeCompleto": "LUIZ FERNANDO DOS SANTOS PIRES THOMAZ",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/5a/luiz-fernando-dos-santos-pires-thomaz.pdf",
+    "pdfUrl": "/pdfs/5a/luiz-fernando-dos-santos-pires-thomaz.pdf",
     "paginas": 1,
     "nivel": 5,
     "conceitoNivel": "Domínio do gênero e argumentação consistente",
@@ -3039,7 +3039,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Praticar a conexão entre os parágrafos com uso de pontuação para delimitar melhor as frases"
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/5a/luiz-fernando-dos-santos-pires-thomaz-p1.jpg"
+      "/imagens/5a/luiz-fernando-dos-santos-pires-thomaz-p1.jpg"
     ]
   },
   {
@@ -3050,7 +3050,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 5,
     "nomeCompleto": "MARIA HELENA SOARES CONCEICAO",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/5a/maria-helena-soares-conceicao.pdf",
+    "pdfUrl": "/pdfs/5a/maria-helena-soares-conceicao.pdf",
     "paginas": 1,
     "nivel": 3,
     "conceitoNivel": "Compreensão razoável",
@@ -3078,7 +3078,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Revisar a grafia de palavras com S/SS e C ('solicito', 'nossa', 'assinado') e incentivar traçado um pouco mais firme do lápis."
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/5a/maria-helena-soares-conceicao-p1.jpg"
+      "/imagens/5a/maria-helena-soares-conceicao-p1.jpg"
     ]
   },
   {
@@ -3089,7 +3089,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 5,
     "nomeCompleto": "MARIA ISIS NOBRE CUSTODIO",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/5a/maria-isis-nobre-custodio.pdf",
+    "pdfUrl": "/pdfs/5a/maria-isis-nobre-custodio.pdf",
     "paginas": 1,
     "nivel": 4,
     "conceitoNivel": "Boa compreensão e argumentação",
@@ -3118,7 +3118,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Trabalhar a substituição de abreviações informais ('vc') e ajustes ortográficos ('por favor', 'obrigada') em textos dirigidos a autoridades"
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/5a/maria-isis-nobre-custodio-p1.jpg"
+      "/imagens/5a/maria-isis-nobre-custodio-p1.jpg"
     ]
   },
   {
@@ -3129,7 +3129,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 5,
     "nomeCompleto": "MARIA SOPHIA MATIAS FERNANDES",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/5a/maria-sophia-matias-fernandes.pdf",
+    "pdfUrl": "/pdfs/5a/maria-sophia-matias-fernandes.pdf",
     "paginas": 1,
     "nivel": 5,
     "conceitoNivel": "Domínio do gênero e argumentação consistente",
@@ -3157,7 +3157,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Explorar pequenas nuances de pontuação e regência (como após 'providências sobre o caso') para lapidar ainda mais a fluência"
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/5a/maria-sophia-matias-fernandes-p1.jpg"
+      "/imagens/5a/maria-sophia-matias-fernandes-p1.jpg"
     ]
   },
   {
@@ -3168,7 +3168,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 5,
     "nomeCompleto": "RUAN VAGNER TEODORO PEREIRA",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/5a/ruan-vagner-teodoro-pereira.pdf",
+    "pdfUrl": "/pdfs/5a/ruan-vagner-teodoro-pereira.pdf",
     "paginas": 1,
     "nivel": 5,
     "conceitoNivel": "Domínio do gênero e argumentação consistente",
@@ -3198,7 +3198,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Ampliar a transição para expressões mais formais no pedido (ex.: substituir 'botar' por 'colocar' ou 'instalar')"
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/5a/ruan-vagner-teodoro-pereira-p1.jpg"
+      "/imagens/5a/ruan-vagner-teodoro-pereira-p1.jpg"
     ]
   },
   {
@@ -3209,7 +3209,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 5,
     "nomeCompleto": "SAMUEL FERRI CASAL RODRIGUES",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/5a/samuel-ferri-casal-rodrigues.pdf",
+    "pdfUrl": "/pdfs/5a/samuel-ferri-casal-rodrigues.pdf",
     "paginas": 1,
     "nivel": 4,
     "conceitoNivel": "Boa compreensão e argumentação",
@@ -3239,7 +3239,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Praticar a acentuação e a grafia convencional de palavras como 'nossa', 'por favor', 'faróis' e 'semáforos'"
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/5a/samuel-ferri-casal-rodrigues-p1.jpg"
+      "/imagens/5a/samuel-ferri-casal-rodrigues-p1.jpg"
     ]
   },
   {
@@ -3250,7 +3250,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 5,
     "nomeCompleto": "SARAH DE MESSAS RAMOS",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/5a/sarah-de-messas-ramos.pdf",
+    "pdfUrl": "/pdfs/5a/sarah-de-messas-ramos.pdf",
     "paginas": 1,
     "nivel": 5,
     "conceitoNivel": "Domínio do gênero e argumentação consistente",
@@ -3280,7 +3280,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Revisar pequenos detalhes de concordância verbal e nominal (como 'Nós crianças que vamos' e 'Obrigada') para aperfeiçoamento"
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/5a/sarah-de-messas-ramos-p1.jpg"
+      "/imagens/5a/sarah-de-messas-ramos-p1.jpg"
     ]
   },
   {
@@ -3291,7 +3291,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 5,
     "nomeCompleto": "SAYURI PESTANA SILVA",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/5a/sayuri-pestana-silva.pdf",
+    "pdfUrl": "/pdfs/5a/sayuri-pestana-silva.pdf",
     "paginas": 1,
     "nivel": 5,
     "conceitoNivel": "Domínio do gênero e argumentação consistente",
@@ -3319,7 +3319,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Aprimorar o uso da pontuação entre orações e a concordância ('podem ocorrer', 'atropeladas', 'obrigada')"
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/5a/sayuri-pestana-silva-p1.jpg"
+      "/imagens/5a/sayuri-pestana-silva-p1.jpg"
     ]
   },
   {
@@ -3330,7 +3330,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 5,
     "nomeCompleto": "SOPHIA EVARISTO",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/5a/sophia-evaristo.pdf",
+    "pdfUrl": "/pdfs/5a/sophia-evaristo.pdf",
     "paginas": 1,
     "nivel": 5,
     "conceitoNivel": "Domínio do gênero e argumentação consistente",
@@ -3358,7 +3358,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Separar a despedida final ('Obrigada pela atenção.') em linha própria e revisar a grafia de 'sugiro' e uso de maiúsculas em nomes próprios"
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/5a/sophia-evaristo-p1.jpg"
+      "/imagens/5a/sophia-evaristo-p1.jpg"
     ]
   },
   {
@@ -3391,7 +3391,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 5,
     "nomeCompleto": "SOPHIE ALVES",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/5a/sophie-alves.pdf",
+    "pdfUrl": "/pdfs/5a/sophie-alves.pdf",
     "paginas": 1,
     "nivel": 5,
     "conceitoNivel": "Domínio do gênero e argumentação consistente",
@@ -3420,7 +3420,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Apenas explorar formas variadas de evitar a repetição de 'na rua da escola' em frases próximas para enriquecer ainda mais o estilo"
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/5a/sophie-alves-p1.jpg"
+      "/imagens/5a/sophie-alves-p1.jpg"
     ]
   },
   {
@@ -3453,7 +3453,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 5,
     "nomeCompleto": "VITOR GABRIEL DE SOUSA LUZ",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/5a/vitor-gabriel-de-sousa-luz.pdf",
+    "pdfUrl": "/pdfs/5a/vitor-gabriel-de-sousa-luz.pdf",
     "paginas": 1,
     "nivel": 5,
     "conceitoNivel": "Domínio do gênero e argumentação consistente",
@@ -3481,7 +3481,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Estimular o detalhamento de exemplos do cotidiano do trânsito no horário de entrada e saída para enriquecer ainda mais a argumentação."
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/5a/vitor-gabriel-de-sousa-luz-p1.jpg"
+      "/imagens/5a/vitor-gabriel-de-sousa-luz-p1.jpg"
     ]
   },
   {
@@ -3492,7 +3492,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 5,
     "nomeCompleto": "YAN PIERRE RIBEIRO LEGAS",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/5a/yan-pierre-ribeiro-legas.pdf",
+    "pdfUrl": "/pdfs/5a/yan-pierre-ribeiro-legas.pdf",
     "paginas": 1,
     "nivel": 3,
     "conceitoNivel": "Compreensão razoável",
@@ -3520,7 +3520,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Trabalhar a ortografia de palavras frequentes ('olá', 'falar', 'obrigado', 'atenção') e pontuação entre as frases."
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/5a/yan-pierre-ribeiro-legas-p1.jpg"
+      "/imagens/5a/yan-pierre-ribeiro-legas-p1.jpg"
     ]
   },
   {
@@ -3531,7 +3531,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 5,
     "nomeCompleto": "TAYLA DE ALMEIDA SANTOS",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/5a/tayla-de-almeida-santos.pdf",
+    "pdfUrl": "/pdfs/5a/tayla-de-almeida-santos.pdf",
     "paginas": 1,
     "nivel": 5,
     "conceitoNivel": "Domínio do gênero e argumentação consistente",
@@ -3559,7 +3559,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Explorar o uso de vírgula antes de orações reduzidas ('todos, podendo causar...') e iniciais maiúsculas na sigla e nome próprio 'PEI Marisa de Mello'."
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/5a/tayla-de-almeida-santos-p1.jpg"
+      "/imagens/5a/tayla-de-almeida-santos-p1.jpg"
     ]
   },
   {
@@ -3570,7 +3570,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 5,
     "nomeCompleto": "MARIANA ANDRADE RODRIGUES",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/5a/mariana-andrade-rodrigues.pdf",
+    "pdfUrl": "/pdfs/5a/mariana-andrade-rodrigues.pdf",
     "paginas": 1,
     "nivel": 5,
     "conceitoNivel": "Domínio do gênero e argumentação consistente",
@@ -3598,7 +3598,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Substituir formas mais coloquiais ('pra', 'querido prefeito / você') por equivalentes formais ('para', 'prezado prefeito / Vossa Senhoria ou o senhor') em cartas públicas."
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/5a/mariana-andrade-rodrigues-p1.jpg"
+      "/imagens/5a/mariana-andrade-rodrigues-p1.jpg"
     ]
   },
   {
@@ -3609,7 +3609,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 5,
     "nomeCompleto": "MURILLO RAMOS BLOISE",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/5a/murillo-ramos-bloise.pdf",
+    "pdfUrl": "/pdfs/5a/murillo-ramos-bloise.pdf",
     "paginas": 1,
     "nivel": 5,
     "conceitoNivel": "Domínio do gênero e argumentação consistente",
@@ -3638,7 +3638,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Revisar a construção do pedido (usando verbo de solicitação, como 'peço que construam') e acentuação básica ('está', 'ninguém')"
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/5a/murillo-ramos-bloise-p1.jpg"
+      "/imagens/5a/murillo-ramos-bloise-p1.jpg"
     ]
   },
   {
@@ -3649,7 +3649,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 5,
     "nomeCompleto": "ISADORA BARBOSA DIAS ORLANDO",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/5a/isadora-barbosa-dias-orlando.pdf",
+    "pdfUrl": "/pdfs/5a/isadora-barbosa-dias-orlando.pdf",
     "paginas": 1,
     "nivel": 5,
     "conceitoNivel": "Domínio do gênero e argumentação consistente",
@@ -3677,7 +3677,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Apenas ajustar pontualmente o uso de vírgulas (como antes do verbo após o sujeito) e sinalizar a separação entre os períodos no segundo parágrafo"
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/5a/isadora-barbosa-dias-orlando-p1.jpg"
+      "/imagens/5a/isadora-barbosa-dias-orlando-p1.jpg"
     ]
   },
   {
@@ -3688,7 +3688,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 5,
     "nomeCompleto": "AGATHA SANTOS VIANA",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/5b/agatha-santos-viana.pdf",
+    "pdfUrl": "/pdfs/5b/agatha-santos-viana.pdf",
     "paginas": 1,
     "nivel": 5,
     "conceitoNivel": "Domínio do gênero e argumentação consistente",
@@ -3720,7 +3720,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Revisar pontualmente a grafia de termos como 'em frente à' e 'pedestre'"
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/5b/agatha-santos-viana-p1.jpg"
+      "/imagens/5b/agatha-santos-viana-p1.jpg"
     ]
   },
   {
@@ -3753,7 +3753,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 5,
     "nomeCompleto": "ARTHUR SEVERIANO DA MATTA",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/5b/arthur-severiano-da-matta.pdf",
+    "pdfUrl": "/pdfs/5b/arthur-severiano-da-matta.pdf",
     "paginas": 1,
     "nivel": 4,
     "conceitoNivel": "Boa compreensão e argumentação",
@@ -3783,7 +3783,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Revisar a ortografia de palavras como 'percebi' e o uso de verbos de pedido ao introduzir as soluções"
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/5b/arthur-severiano-da-matta-p1.jpg"
+      "/imagens/5b/arthur-severiano-da-matta-p1.jpg"
     ]
   },
   {
@@ -3794,7 +3794,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 5,
     "nomeCompleto": "BERNARDO MAIA BONFIM",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/5b/bernardo-maia-bonfim.pdf",
+    "pdfUrl": "/pdfs/5b/bernardo-maia-bonfim.pdf",
     "paginas": 1,
     "nivel": 3,
     "conceitoNivel": "Compreensão razoável",
@@ -3826,7 +3826,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Apoiar o fechamento das frases finais e a segmentação/revisão ortográfica de palavras como 'atravessar' e 'lombada'"
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/5b/bernardo-maia-bonfim-p1.jpg"
+      "/imagens/5b/bernardo-maia-bonfim-p1.jpg"
     ]
   },
   {
@@ -3859,7 +3859,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 5,
     "nomeCompleto": "BRYAN LATARULLO",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/5b/bryan-latarullo.pdf",
+    "pdfUrl": "/pdfs/5b/bryan-latarullo.pdf",
     "paginas": 1,
     "nivel": 5,
     "conceitoNivel": "Domínio do gênero e argumentação consistente",
@@ -3889,7 +3889,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Detalhar brevemente os riscos causados pelo excesso de carros no horário de saída"
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/5b/bryan-latarullo-p1.jpg"
+      "/imagens/5b/bryan-latarullo-p1.jpg"
     ]
   },
   {
@@ -3900,7 +3900,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 5,
     "nomeCompleto": "BRYAN VICTOR ALVES DA SILVA",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/5b/bryan-victor-alves-da-silva.pdf",
+    "pdfUrl": "/pdfs/5b/bryan-victor-alves-da-silva.pdf",
     "paginas": 1,
     "nivel": 4,
     "conceitoNivel": "Boa compreensão e argumentação",
@@ -3932,7 +3932,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Revisar concordância verbal e ortografia pontual ('Espero que o senhor veja', 'frearem')"
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/5b/bryan-victor-alves-da-silva-p1.jpg"
+      "/imagens/5b/bryan-victor-alves-da-silva-p1.jpg"
     ]
   },
   {
@@ -3943,7 +3943,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 5,
     "nomeCompleto": "DAVI ASAFE DO NASCIMENTO SILVA",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/5b/davi-asafe-do-nascimento-silva.pdf",
+    "pdfUrl": "/pdfs/5b/davi-asafe-do-nascimento-silva.pdf",
     "paginas": 1,
     "nivel": 4,
     "conceitoNivel": "Boa compreensão e argumentação",
@@ -3976,7 +3976,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Ajustar o vocabulário formal ('agente de trânsito' em vez de 'juiz de trânsito') e o tratamento ('o senhor' no lugar de 'você')"
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/5b/davi-asafe-do-nascimento-silva-p1.jpg"
+      "/imagens/5b/davi-asafe-do-nascimento-silva-p1.jpg"
     ]
   },
   {
@@ -3987,7 +3987,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 5,
     "nomeCompleto": "DAVI LUCAS MENDES SILVA",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/5b/davi-lucas-mendes-silva.pdf",
+    "pdfUrl": "/pdfs/5b/davi-lucas-mendes-silva.pdf",
     "paginas": 1,
     "nivel": 5,
     "conceitoNivel": "Domínio do gênero e argumentação consistente",
@@ -4020,7 +4020,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Adequar a despedida final ao registro formal da carta à prefeitura (mantendo até 'muito obrigado pela atenção')"
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/5b/davi-lucas-mendes-silva-p1.jpg"
+      "/imagens/5b/davi-lucas-mendes-silva-p1.jpg"
     ]
   },
   {
@@ -4031,7 +4031,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 5,
     "nomeCompleto": "DAVI LUIZ SILVA PRATES",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/5b/davi-luiz-silva-prates.pdf",
+    "pdfUrl": "/pdfs/5b/davi-luiz-silva-prates.pdf",
     "paginas": 1,
     "nivel": 5,
     "conceitoNivel": "Domínio do gênero e argumentação consistente",
@@ -4062,7 +4062,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Acrescentar uma expressão curta de despedida ('Atenciosamente') antes da assinatura"
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/5b/davi-luiz-silva-prates-p1.jpg"
+      "/imagens/5b/davi-luiz-silva-prates-p1.jpg"
     ]
   },
   {
@@ -4073,7 +4073,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 5,
     "nomeCompleto": "EMANUELLE BEZERRA DE SOUZA GUELFI",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/5b/emanuelle-bezerra-de-souza-guelfi.pdf",
+    "pdfUrl": "/pdfs/5b/emanuelle-bezerra-de-souza-guelfi.pdf",
     "paginas": 1,
     "nivel": 5,
     "conceitoNivel": "Domínio do gênero e argumentação consistente",
@@ -4104,7 +4104,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Manter o estímulo à revisão final para eliminar repetições próximas da palavra 'riscos'"
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/5b/emanuelle-bezerra-de-souza-guelfi-p1.jpg"
+      "/imagens/5b/emanuelle-bezerra-de-souza-guelfi-p1.jpg"
     ]
   },
   {
@@ -4115,7 +4115,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 5,
     "nomeCompleto": "GABRIELLY ANTONIO DE ARAUJO",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/5b/gabrielly-antonio-de-araujo.pdf",
+    "pdfUrl": "/pdfs/5b/gabrielly-antonio-de-araujo.pdf",
     "paginas": 1,
     "nivel": 4,
     "conceitoNivel": "Boa compreensão e argumentação",
@@ -4146,7 +4146,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Substituir marcas da oralidade ('o que que', 'tipo') por expressões mais formais na escrita"
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/5b/gabrielly-antonio-de-araujo-p1.jpg"
+      "/imagens/5b/gabrielly-antonio-de-araujo-p1.jpg"
     ]
   },
   {
@@ -4157,7 +4157,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 5,
     "nomeCompleto": "ISABEL CRISTINA AGUIDA PEREIRA",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/5b/isabel-cristina-aguida-pereira.pdf",
+    "pdfUrl": "/pdfs/5b/isabel-cristina-aguida-pereira.pdf",
     "paginas": 1,
     "nivel": 3,
     "conceitoNivel": "Compreensão razoável",
@@ -4190,7 +4190,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Trabalhar a pontuação para separar ideias e a ortografia de termos como 'também' e 'faixa'"
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/5b/isabel-cristina-aguida-pereira-p1.jpg"
+      "/imagens/5b/isabel-cristina-aguida-pereira-p1.jpg"
     ]
   },
   {
@@ -4201,7 +4201,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 5,
     "nomeCompleto": "JOÃO GABRIEL SANTOS OLIVEIRA",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/5b/joao-gabriel-santos-oliveira.pdf",
+    "pdfUrl": "/pdfs/5b/joao-gabriel-santos-oliveira.pdf",
     "paginas": 1,
     "nivel": 5,
     "conceitoNivel": "Domínio do gênero e argumentação consistente",
@@ -4232,7 +4232,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Evitar o uso repetido de 'então' no início dos dois últimos parágrafos e formalizar 'não dá para' como 'não é possível'"
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/5b/joao-gabriel-santos-oliveira-p1.jpg"
+      "/imagens/5b/joao-gabriel-santos-oliveira-p1.jpg"
     ]
   },
   {
@@ -4243,7 +4243,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 5,
     "nomeCompleto": "KAUA CEZAR MIOLA MAIA",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/5b/kaua-cezar-miola-maia.pdf",
+    "pdfUrl": "/pdfs/5b/kaua-cezar-miola-maia.pdf",
     "paginas": 1,
     "nivel": 5,
     "conceitoNivel": "Domínio do gênero e argumentação consistente",
@@ -4276,7 +4276,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Evitar o uso de caixa alta integral na despedida e na palavra 'MULTA', mantendo a uniformidade formal do texto"
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/5b/kaua-cezar-miola-maia-p1.jpg"
+      "/imagens/5b/kaua-cezar-miola-maia-p1.jpg"
     ]
   },
   {
@@ -4287,7 +4287,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 5,
     "nomeCompleto": "LARISSA CAMARGO SOMERA",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/5b/larissa-camargo-somera.pdf",
+    "pdfUrl": "/pdfs/5b/larissa-camargo-somera.pdf",
     "paginas": 1,
     "nivel": 5,
     "conceitoNivel": "Domínio do gênero e argumentação consistente",
@@ -4318,7 +4318,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Substituir marcas coloquiais como 'pros' e 'botar' por formas mais formais ('para os', 'instalar')"
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/5b/larissa-camargo-somera-p1.jpg"
+      "/imagens/5b/larissa-camargo-somera-p1.jpg"
     ]
   },
   {
@@ -4329,7 +4329,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 5,
     "nomeCompleto": "LAUREN DOMINGUES DE OLIVEIRA",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/5b/lauren-domingues-de-oliveira.pdf",
+    "pdfUrl": "/pdfs/5b/lauren-domingues-de-oliveira.pdf",
     "paginas": 1,
     "nivel": 5,
     "conceitoNivel": "Domínio do gênero e argumentação consistente",
@@ -4359,7 +4359,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Valorizar a autonomia e incentivar a leitura do texto como modelo para a turma"
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/5b/lauren-domingues-de-oliveira-p1.jpg"
+      "/imagens/5b/lauren-domingues-de-oliveira-p1.jpg"
     ]
   },
   {
@@ -4392,7 +4392,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 5,
     "nomeCompleto": "LORENZO FLORIO SPADONI VALEZINI",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/5b/lorenzo-florio-spadoni-valezini.pdf",
+    "pdfUrl": "/pdfs/5b/lorenzo-florio-spadoni-valezini.pdf",
     "paginas": 1,
     "nivel": 5,
     "conceitoNivel": "Domínio do gênero e argumentação consistente",
@@ -4423,7 +4423,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Ampliar a identificação inicial citando o nome da escola para situar melhor o destinatário"
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/5b/lorenzo-florio-spadoni-valezini-p1.jpg"
+      "/imagens/5b/lorenzo-florio-spadoni-valezini-p1.jpg"
     ]
   },
   {
@@ -4434,7 +4434,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 5,
     "nomeCompleto": "LUCAS DA SILVA OLIVEIRA",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/5b/lucas-da-silva-oliveira.pdf",
+    "pdfUrl": "/pdfs/5b/lucas-da-silva-oliveira.pdf",
     "paginas": 1,
     "nivel": 4,
     "conceitoNivel": "Boa compreensão e argumentação",
@@ -4464,7 +4464,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Revisar a grafia de termos como 'vão', 'colocasse', 'espero' e a concordância no encerramento"
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/5b/lucas-da-silva-oliveira-p1.jpg"
+      "/imagens/5b/lucas-da-silva-oliveira-p1.jpg"
     ]
   },
   {
@@ -4475,7 +4475,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 5,
     "nomeCompleto": "MARIA HELOYSA DE SOUZA MONTEIRO",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/5b/maria-heloysa-de-souza-monteiro.pdf",
+    "pdfUrl": "/pdfs/5b/maria-heloysa-de-souza-monteiro.pdf",
     "paginas": 1,
     "nivel": 5,
     "conceitoNivel": "Domínio do gênero e argumentação consistente",
@@ -4507,7 +4507,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Evitar a repetição de palavras próximas ('na minha opinião, eu acho', 'então senhora prefeita') para dar ainda mais fluidez"
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/5b/maria-heloysa-de-souza-monteiro-p1.jpg"
+      "/imagens/5b/maria-heloysa-de-souza-monteiro-p1.jpg"
     ]
   },
   {
@@ -4518,7 +4518,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 5,
     "nomeCompleto": "MARIA LAURA CARNEIRO MOINO",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/5b/maria-laura-carneiro-moino.pdf",
+    "pdfUrl": "/pdfs/5b/maria-laura-carneiro-moino.pdf",
     "paginas": 1,
     "nivel": 5,
     "conceitoNivel": "Domínio do gênero e argumentação consistente",
@@ -4547,7 +4547,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Manter consistência no tratamento ao destinatário (evitar alternar entre 'lhe' no singular e 'vocês'/'tomem' no plural)"
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/5b/maria-laura-carneiro-moino-p1.jpg"
+      "/imagens/5b/maria-laura-carneiro-moino-p1.jpg"
     ]
   },
   {
@@ -4558,7 +4558,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 5,
     "nomeCompleto": "MARIA LUIZA BUENO GOMES",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/5b/maria-luiza-bueno-gomes.pdf",
+    "pdfUrl": "/pdfs/5b/maria-luiza-bueno-gomes.pdf",
     "paginas": 1,
     "nivel": 3,
     "conceitoNivel": "Compreensão razoável",
@@ -4584,7 +4584,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Trabalhar a pontuação de frases, a distinção entre 'mas' e 'mais' e o uso de despedida formal adequada ao prefeito(a)"
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/5b/maria-luiza-bueno-gomes-p1.jpg"
+      "/imagens/5b/maria-luiza-bueno-gomes-p1.jpg"
     ]
   },
   {
@@ -4595,7 +4595,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 5,
     "nomeCompleto": "MATHEUS DE MESSAS RAMOS",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/5b/matheus-de-messas-ramos.pdf",
+    "pdfUrl": "/pdfs/5b/matheus-de-messas-ramos.pdf",
     "paginas": 1,
     "nivel": 4,
     "conceitoNivel": "Boa compreensão e argumentação",
@@ -4626,7 +4626,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Expandir um pouco mais a explicação de quem é afetado na comunidade escolar além do termo 'a gente'"
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/5b/matheus-de-messas-ramos-p1.jpg"
+      "/imagens/5b/matheus-de-messas-ramos-p1.jpg"
     ]
   },
   {
@@ -4637,7 +4637,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 5,
     "nomeCompleto": "MURYLO MIGUEL DE MELO",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/5b/murylo-miguel-de-melo.pdf",
+    "pdfUrl": "/pdfs/5b/murylo-miguel-de-melo.pdf",
     "paginas": 1,
     "nivel": 4,
     "conceitoNivel": "Boa compreensão e argumentação",
@@ -4668,7 +4668,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Reforçar a identificação correta do destinatário da carta (Prefeito, responsável pelo trânsito municipal) e a revisão de concordância verbal"
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/5b/murylo-miguel-de-melo-p1.jpg"
+      "/imagens/5b/murylo-miguel-de-melo-p1.jpg"
     ]
   },
   {
@@ -4679,7 +4679,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 5,
     "nomeCompleto": "NANDA LOPES BRASILEIRO",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/5b/nanda-lopes-brasileiro.pdf",
+    "pdfUrl": "/pdfs/5b/nanda-lopes-brasileiro.pdf",
     "paginas": 1,
     "nivel": 5,
     "conceitoNivel": "Domínio do gênero e argumentação consistente",
@@ -4711,7 +4711,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Incentivar o compartilhamento da produção como referência positiva de organização textual para os colegas"
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/5b/nanda-lopes-brasileiro-p1.jpg"
+      "/imagens/5b/nanda-lopes-brasileiro-p1.jpg"
     ]
   },
   {
@@ -4722,7 +4722,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 5,
     "nomeCompleto": "NATHAN MORGADO CARNEVALE",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/5b/nathan-morgado-carnevale.pdf",
+    "pdfUrl": "/pdfs/5b/nathan-morgado-carnevale.pdf",
     "paginas": 1,
     "nivel": 5,
     "conceitoNivel": "Domínio do gênero e argumentação consistente",
@@ -4753,7 +4753,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Revisar a ortografia e concordância de palavras como 'atravessar', 'semáforo', 'farol' e 'atenciosamente'"
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/5b/nathan-morgado-carnevale-p1.jpg"
+      "/imagens/5b/nathan-morgado-carnevale-p1.jpg"
     ]
   },
   {
@@ -4786,7 +4786,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 5,
     "nomeCompleto": "STEFANNY BELASCO BORGES",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/5b/stefanny-belasco-borges.pdf",
+    "pdfUrl": "/pdfs/5b/stefanny-belasco-borges.pdf",
     "paginas": 1,
     "nivel": 5,
     "conceitoNivel": "Domínio do gênero e argumentação consistente",
@@ -4816,7 +4816,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Praticar a distinção entre 'mas' (oposição) e 'mais' (quantidade) e o uso da vírgula antes do vocativo"
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/5b/stefanny-belasco-borges-p1.jpg"
+      "/imagens/5b/stefanny-belasco-borges-p1.jpg"
     ]
   },
   {
@@ -4827,7 +4827,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
     "ano": 5,
     "nomeCompleto": "STEPHANY CRISTINA DA SILVA FARIA FERREIRA",
     "status": "avaliado",
-    "pdfUrl": "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/pdfs/5b/stephany-cristina-da-silva-faria-ferreira.pdf",
+    "pdfUrl": "/pdfs/5b/stephany-cristina-da-silva-faria-ferreira.pdf",
     "paginas": 1,
     "nivel": 5,
     "conceitoNivel": "Domínio do gênero e argumentação consistente",
@@ -4857,7 +4857,7 @@ export const STUDENTS_DATA: StudentRecord[] = [
       "Incentivar o acréscimo do nome da escola na identificação para dar mais precisão à solicitação"
     ],
     "imageUrls": [
-      "https://vgbxeorhfmggcafochpz.supabase.co/storage/v1/object/public/portfolio-textos-2026/imagens/5b/stephany-cristina-da-silva-faria-ferreira-p1.jpg"
+      "/imagens/5b/stephany-cristina-da-silva-faria-ferreira-p1.jpg"
     ]
   },
   {
